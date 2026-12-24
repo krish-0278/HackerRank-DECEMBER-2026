@@ -1,0 +1,203 @@
+{
+  "case_id": "case_620",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "decision_deadline": "2026-09-18",
+  "retrieved_scope_ids": [
+    "scope_1068",
+    "scope_1069"
+  ],
+  "eligible_scope_ids": [
+    "scope_1068",
+    "scope_1069"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_620",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "spend_usd": 700.8,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "spend_usd": 700.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 920
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "spend_usd": 744.56,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 424
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "ad_copy",
+        "proposed_change": "Maintain current copy as it is the top performer for first app opens.",
+        "reference": "ad_64",
+        "reason": "Ad_64 demonstrates a significantly lower cost per outcome ($5.84) compared to ad_63 ($9.73) in designated area A while maintaining a healthy eligibility rejection rate.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_620",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-09-16, secondary install_eligibility_rejection_rate <= 5%"
+      },
+      {
+        "source_id": "scope_1068",
+        "detail": "Designated area A supports the allocation of $70 to ad_64."
+      },
+      {
+        "source_id": "scope_1069",
+        "detail": "Designated area B supports the allocation of $35 to ad_64."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Candidate ad variant in scope_1068"
+      },
+      {
+        "source_id": "delivery_1942",
+        "detail": "Delivery for ad_63 in scope_1068 ($700.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_4082",
+        "detail": "Qualifying outcome snapshot for ad_63"
+      },
+      {
+        "source_id": "secondary-report_2011",
+        "detail": "Secondary metric snapshot for ad_63"
+      },
+      {
+        "source_id": "ad-limit_473",
+        "detail": "Active ad limit for ad_63 in scope_1068"
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad_64 achieved a cost per outcome of $5.84 in scope_1068, outperforming ad_63."
+      },
+      {
+        "source_id": "delivery_1943",
+        "detail": "Delivery for ad_64 in scope_1068 ($700.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_4084",
+        "detail": "Qualifying outcome snapshot for ad_64"
+      },
+      {
+        "source_id": "secondary-report_2012",
+        "detail": "Secondary metric snapshot for ad_64"
+      },
+      {
+        "source_id": "ad-limit_474",
+        "detail": "Active ad limit for ad_64 in scope_1068"
+      },
+      {
+        "source_id": "delivery_1944",
+        "detail": "Delivery for ad_64 in scope_1069 ($744.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_4086",
+        "detail": "Qualifying outcome snapshot for ad_64"
+      },
+      {
+        "source_id": "secondary-report_2013",
+        "detail": "Secondary metric snapshot for ad_64"
+      }
+    ],
+    "rationale": "Ad_64 is the clear performance leader, delivering a cost per outcome of $5.84 in designated area A compared to $9.73 for ad_63. We have allocated the remaining $105 budget to ad_64 across designated area A ($70) and designated area B ($35) to maximize eligible first app opens. Both scopes meet the secondary metric requirement of an install eligibility rejection rate below 5%."
+  }
+}

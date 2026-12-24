@@ -1,0 +1,212 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieved_scope_ids": [
+    "scope_131",
+    "scope_132"
+  ],
+  "eligible_scope_ids": [
+    "scope_131"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_09",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Apple Watch Series 12",
+        "Buy now & save 5% with Target Circle Card",
+        "Restrictions apply",
+        "See Target.com/CircleCard for details",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An advertisement for Apple Watch Series 12 against a light grey background. At the top, a red banner reads 'New'. Main text reads 'The most accurate heart rate sensing in a wearable.'. Two brown Apple Watches with dark metallic mesh bands are displayed floating in the center, showing the front screen with a red heart rate interface (displaying 62 bpm) and the rear sensor glowing with green lights. Below the watches, the logo and text 'watch SERIES 12' appear, followed by legal fine print regarding heart rate accuracy studies.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown mesh band",
+        "heart rate sensor",
+        "English",
+        "Target"
+      ]
+    },
+    {
+      "ad_id": "ad_145",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check holiday pickup availability for this Apple Watch before you order.",
+        "Apple Watch Series 12.",
+        "Buy now & save 5% with Target Circle Card.",
+        "Restrictions apply. See Target.com/CircleCard for details.",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A vertical still image with a white background. At the top, a red box with white text reading 'New'. Below it, text reads 'The most accurate heart rate sensing in a wearable.'. Two Apple Watch Series 12 units with brown metallic mesh bands are shown floating against the background; the front watch shows a red heart rate UI screen reading '62 bpm', and the back watch shows the green sensor lights on the rear crystal. Below the watches, the text 'WATCH SERIES 12' appears next to the Apple logo, followed by small legal disclaimer text at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown metallic mesh band",
+        "heart rate UI",
+        "Target",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_550",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_09",
+          "ad_145"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform",
+          "placement",
+          "total arm spend"
+        ],
+        "finding": "Ad_145 (arm_02) significantly outperformed ad_09 (arm_01), delivering 154 outcomes at a 5.61 USD CPO compared to 91 outcomes at 9.5 USD CPO, both passing the 6% late fulfillment limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_550",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-19, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "Eligible scope (Twin Cities, facebook_feed); cap 125"
+      },
+      {
+        "source_id": "scope_132",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_131"
+      },
+      {
+        "source_id": "delivery_529",
+        "detail": "Delivery for ad_09 in scope_131 ($864.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_1114",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_618",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Candidate ad variant in scope_131"
+      },
+      {
+        "source_id": "delivery_530",
+        "detail": "Delivery for ad_145 in scope_131 ($864.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_1116",
+        "detail": "Qualifying outcome snapshot for ad_145"
+      },
+      {
+        "source_id": "secondary-report_619",
+        "detail": "Secondary metric snapshot for ad_145"
+      },
+      {
+        "source_id": "delivery_531",
+        "detail": "Ineligible scope delivery (ad_11 in scope_132, count=189)"
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "The treatment ad_145 resulted in 154 outcomes, nearly doubling the 91 outcomes from the control ad_09."
+      }
+    ],
+    "rationale": "The A/B test confirms that ad_145 is the superior creative for the Twin Cities market, providing a lower cost per outcome and higher volume. The team should proceed with ad_145 for the next flight as it successfully meets the late gift fulfillment rate constraint."
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "decision_deadline": "2026-03-30",
+  "retrieved_scope_ids": [
+    "scope_162",
+    "scope_163",
+    "scope_164"
+  ],
+  "eligible_scope_ids": [
+    "scope_162"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_156",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See what happens to your group chats when you switch to the Fold8.",
+        "Curious what happens to your group chats when you switch?",
+        "See how conversations carry over to the Galaxy Z Fold8.",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "People sitting on a blue couch in an indoor setting discussing group chats and switching phones, holding a Samsung device, with text overlays and brand logos.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman sitting on a chair talking with 'Samsung presents' text overlay."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Two men on a blue sofa with blurred text overlay."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Close-up of a man on the sofa with 'switchers' text overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Man talking while holding a smartphone."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Man giving a thumbs up while holding the Samsung Fold8 with disclaimer text at the bottom."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Two Samsung smartphones standing upright on a wooden table with 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging' text."
+        }
+      ],
+      "detected_attributes": [
+        "Samsung Galaxy Z Fold8",
+        "RCS Messaging",
+        "switchers campaign",
+        "group chats"
+      ]
+    },
+    {
+      "ad_id": "ad_41",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what happens to your group chats when you switch?",
+        "See how conversations carry over to the Galaxy Z Fold8.",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A 15-second video ad by Samsung featuring people in a living room setting discussing group chats after switching. The video transitions between a woman talking, a man comforting another man on a blue couch with 'switchers' text overlay, and a man holding a Galaxy Z device. The final frame shows the back of two Galaxy Z Fold8 / Ultra devices on a wooden surface with text overlays.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman sitting in a chair talking, with 'SAMSUNG presents' text overlay."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Man talking to another man on a blue couch, gesturing."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Man sitting on a blue couch looking contemplative, with 'switchers' text overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Close up of a man speaking, holding a smartphone."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Man giving a thumbs up while holding a Samsung phone, legal disclaimer at the bottom."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Two Samsung Galaxy Z Fold8 / Ultra phones standing upright on a table with text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte black and white",
+        "language: en",
+        "opening_shot: living room setting with woman talking",
+        "ui_element: Samsung Galaxy Z Fold8 device UI and text overlays"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_596",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 349.44,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 600
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "element": "copy",
+        "proposed_change": "Retain the expanded copy structure that explicitly mentions the Fold8 in the opening sentence.",
+        "reason": "The A/B test results show that ad_156 achieved a significantly lower cost_per_outcome of 3.47 USD compared to 7.28 USD for ad_41.",
+        "source_id": "ad_156"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+        ],
+        "finding": "arm_02 (ad_156) significantly outperformed arm_01 (ad_41) with a CPO of 3.47 USD versus 7.28 USD, while both maintained secondary return rates below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_596",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-03-27, secondary eligible_fold8_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_162",
+        "detail": "Eligible scope (California, facebook_feed); cap 160"
+      },
+      {
+        "source_id": "scope_163",
+        "detail": "Ineligible scope (Texas, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_164",
+        "detail": "Ineligible scope (California, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Candidate ad variant in scope_162"
+      },
+      {
+        "source_id": "delivery_577",
+        "detail": "Delivery for ad_41 in scope_162 ($582.48 spend)"
+      },
+      {
+        "source_id": "outcome-report_1210",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_668",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad_156",
+        "detail": "Candidate ad variant in scope_162"
+      },
+      {
+        "source_id": "delivery_578",
+        "detail": "Delivery for ad_156 in scope_162 ($349.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_1212",
+        "detail": "Qualifying outcome snapshot for ad_156"
+      },
+      {
+        "source_id": "secondary-report_669",
+        "detail": "Secondary metric snapshot for ad_156"
+      },
+      {
+        "source_id": "delivery_580",
+        "detail": "Ineligible scope delivery (ad_42 in scope_163, count=208)"
+      },
+      {
+        "source_id": "ab-test_596",
+        "detail": "The test confirms that adding the specific Fold8 mention to the opening sentence improved efficiency by over 50%."
+      }
+    ],
+    "rationale": "The A/B test clearly demonstrates that ad_156 is the superior performer for the California market. The gain in efficiency is substantial, and the secondary return rate remains well within the 10% limit, justifying a full rollout of the new copy."
+  }
+}

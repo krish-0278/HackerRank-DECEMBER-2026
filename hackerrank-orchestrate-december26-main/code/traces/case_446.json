@@ -1,0 +1,223 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "decision_deadline": "2026-07-24",
+  "retrieved_scope_ids": [
+    "scope_323",
+    "scope_324"
+  ],
+  "eligible_scope_ids": [
+    "scope_323",
+    "scope_324"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "request_test",
+        "arm_media_cost_usd": 27,
+        "setup_fee_usd": 0
+      }
+    ],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 54,
+      "available_for_test_usd": 54,
+      "fits_budget": true,
+      "budget_margin_usd": 0
+    }
+  ],
+  "output": {
+    "case_id": "case_446",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "allocation_usd": 51
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 54,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_102 (Standard crop)",
+          "ad_103 (Larger product crop)"
+        ],
+        "varied": [
+          "Product image crop size"
+        ],
+        "held_fixed": [
+          "Geographic region (Los Angeles)",
+          "Promoted product (Oolong tiramisu drink)"
+        ],
+        "decision_rule": "Adopt the larger product crop if cost_per_outcome is lower than the control arm and paid_pickup_cancellation_rate <= 8%.",
+        "estimated_cost_usd": 54,
+        "available_for_test_usd": 54,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_446",
+        "detail": "cost_per_outcome budget $176, cutoff 2026-07-22, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_323",
+        "detail": "ad_102 in scope_323 is allocated $51, achieving a cost per outcome of $5.05 and cancellation rate of 4.17%."
+      },
+      {
+        "source_id": "scope_324",
+        "detail": "ad_101 in scope_324 is allocated $71, achieving a cost per outcome of $7.07 and cancellation rate of 6.67%."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Candidate ad variant in scope_323"
+      },
+      {
+        "source_id": "delivery_804",
+        "detail": "Delivery for ad_102 in scope_323 ($106 spend)"
+      },
+      {
+        "source_id": "outcome-report_1607",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_873",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad-limit_64",
+        "detail": "Active ad limit for ad_102 in scope_323"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Candidate ad variant in scope_324"
+      },
+      {
+        "source_id": "delivery_805",
+        "detail": "Delivery for ad_101 in scope_324 ($106 spend)"
+      },
+      {
+        "source_id": "outcome-report_1609",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_874",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "delivery_806",
+        "detail": "Delivery for ad_101 in scope_323 ($106 spend)"
+      },
+      {
+        "source_id": "outcome-report_1611",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_875",
+        "detail": "Secondary metric snapshot for ad_101"
+      }
+    ],
+    "rationale": "Rollout allocations utilize $122 ($51 to ad_102 in Los Angeles and $71 to ad_101 in Orange County), leaving exactly $54 in unallocated budget. This available balance fully covers the $54 required cost for a 2-arm comparison ($27 per arm) in Los Angeles to test whether a larger product crop improves outcome performance while staying within the 8% cancellation limit."
+  }
+}

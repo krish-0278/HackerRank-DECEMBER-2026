@@ -1,0 +1,358 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "decision_deadline": "2026-10-11",
+  "retrieved_scope_ids": [
+    "scope_1268",
+    "scope_1269"
+  ],
+  "eligible_scope_ids": [
+    "scope_1268"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Northeast Cursor starter exercise promo follow-up A/B test",
+        "arm_media_cost_usd": 62,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-10-09",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1268",
+        "limit_id": "ad-limit_862",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop."
+      },
+      {
+        "scope_id": "scope_1268",
+        "limit_id": "ad-limit_861",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_206",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Open the assigned starter repository",
+        "run the tests",
+        "submit your first review"
+      ],
+      "cta": "Open the starter exercise",
+      "visual_summary": "A young man wearing an olive green sweater sits at a wooden table in an office setting. In the background, there is a framed artwork and a blackboard with diagrams.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A man in an olive green sweater is sitting at a wooden table talking."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The man continues speaking, looking slightly downward and to the right."
+        },
+        {
+          "timestamp": "00:00.7",
+          "description": "The man speaks with a slight smile in an indoor office setting."
+        },
+        {
+          "timestamp": "00:01.1",
+          "description": "Medium shot of the man gesturing slightly while talking."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The man maintains his posture and continues talking at the desk."
+        },
+        {
+          "timestamp": "00:01.9",
+          "description": "Close-up of the man's expression while he speaks."
+        },
+        {
+          "timestamp": "00:02.3",
+          "description": "The man nods slightly as he continues his explanation."
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Final view of the man sitting at the table in front of a blackboard and framed picture."
+        }
+      ],
+      "detected_attributes": [
+        "man",
+        "olive green sweater",
+        "office setting",
+        "table",
+        "talking"
+      ]
+    },
+    {
+      "ad_id": "ad_207",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Open the assigned starter repository",
+        "run the tests",
+        "submit your first review"
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a dark sweater sitting at a wooden table in front of a laptop, in a room with a chalkboard and framed art on the wall.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Man talking while looking at his laptop."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Man speaking and gesturing slightly towards the laptop."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "Man continuing explanation in front of the laptop."
+        },
+        {
+          "timestamp": "00:01.2",
+          "description": "Close view of the man speaking."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Man moving hands while talking."
+        },
+        {
+          "timestamp": "00:01.9",
+          "description": "Man maintaining focus on the screen and speaking."
+        },
+        {
+          "timestamp": "00:02.3",
+          "description": "Man gesturing with hand near the laptop."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Man nodding slightly while explaining."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "talking head",
+        "laptop",
+        "office setting",
+        "software developer demo"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 124,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -124
+    }
+  ],
+  "output": {
+    "case_id": "case_379",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "CTA and opening visual framing",
+        "proposed_change": "Maintain the 'Sign Up' CTA and the open laptop framing at timestamp 00:00.2 for the rollout-ready variant ad_207, and test a variation on the presenter's introductory gesture in a follow-up A/B test.",
+        "reference": "delivery_2220",
+        "reason": "ad_207 outperformed ad_206 with a lower CPO of $11.27 versus $15.26 while meeting the failure rate limit.",
+        "source_id": "ad_207"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation and CTA (ad_206 used 'Open the starter exercise' CTA with an olive green sweater visual; ad_207 used 'Sign Up' CTA with an open laptop visual)."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_206) achieved $473.16 spend, 31 outcomes at $15.26 CPO, with 8.96% secondary failure rate; arm_02 (ad_207) achieved $473.16 spend, 42 outcomes at $11.27 CPO, with 8.7% secondary failure rate."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presenter introductory hand gestures at timestamp 00:00.5 while holding fixed the 'Sign Up' CTA and open laptop production clearance."
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and CTA ('Sign Up')."
+        ],
+        "decision_rule": "Proceed if follow-up test feasibility meets projected engagement lifts within available budget limits.",
+        "estimated_cost_usd": 124,
+        "available_for_test_usd": 0,
+        "fits_budget": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_379",
+        "detail": "Campaign budget is $125 with secondary metric first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 125"
+      },
+      {
+        "source_id": "scope_1269",
+        "detail": "Ineligible scope (West Coast, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_206",
+        "detail": "Ad variant ad_206 produced 31 qualifying outcomes at $15.26 CPO and 8.96% failure rate."
+      },
+      {
+        "source_id": "delivery_2219",
+        "detail": "Delivery for ad_206 in scope_1268 ($473.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_5248",
+        "detail": "Qualifying outcome snapshot for ad_206"
+      },
+      {
+        "source_id": "secondary-report_2248",
+        "detail": "Secondary metric snapshot for ad_206"
+      },
+      {
+        "source_id": "ad-limit_861",
+        "detail": "Active ad limit for ad_206 in scope_1268"
+      },
+      {
+        "source_id": "ad_207",
+        "detail": "Winning ad variant ad_207 produced 42 qualifying outcomes at $11.27 CPO and 8.7% failure rate."
+      },
+      {
+        "source_id": "delivery_2220",
+        "detail": "Delivery for ad_207 in scope_1268 ($473.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_5249",
+        "detail": "Qualifying outcome snapshot for ad_207"
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "Secondary metric snapshot for ad_207"
+      },
+      {
+        "source_id": "ad-limit_862",
+        "detail": "Active ad limit for ad_207 in scope_1268"
+      },
+      {
+        "source_id": "delivery_2221",
+        "detail": "Ineligible scope delivery (ad_137 in scope_1269, count=68)"
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed A/B test comparing arm_01 (ad_206) and arm_02 (ad_207)."
+      },
+      {
+        "source_id": "video-segment_597",
+        "detail": "Segment 0-933ms: 7363->5816 playbacks, 21 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_598",
+        "detail": "Segment 933-2071ms: 5816->4565 playbacks, 35 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_599",
+        "detail": "Segment 2071-2900ms: 4565->4049 playbacks, 28 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_600",
+        "detail": "Segment 0-960ms: 8375->6616 playbacks, 28 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_601",
+        "detail": "Segment 960-2131ms: 6616->5192 playbacks, 48 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_602",
+        "detail": "Segment 2131-3000ms: 5192->4606 playbacks, 38 CTA clicks"
+      }
+    ],
+    "rationale": "The Northeast Cursor account evaluated two starter exercise promos in experiment ab-test_379. Variant ad_207 outperformed ad_206, delivering 42 outcomes at a lower cost per outcome of $11.27 and an 8.7% secondary failure rate that satisfies the <= 12% limit. Variant ad_207 can go live today, featuring the 'Sign Up' CTA and the required open laptop framing at timestamp 00:00.2. A follow-up A/B test is proposed on the rollout-ready creative with an estimated cost of $124."
+  }
+}

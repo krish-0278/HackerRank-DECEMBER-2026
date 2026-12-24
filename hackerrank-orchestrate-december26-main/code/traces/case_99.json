@@ -1,0 +1,254 @@
+{
+  "case_id": "case_99",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieved_scope_ids": [
+    "scope_1110",
+    "scope_1111",
+    "scope_1112"
+  ],
+  "eligible_scope_ids": [
+    "scope_1111"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_67",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Getting together over the holidays?",
+        "Look for the featured Red Bull multipack at a participating retailer.",
+        "Red Bull gives you wiiings."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "Animated cartoon-style video featuring holiday characters (reindeer, festive people with angel wings) dancing and holding Red Bull cans against a white background with fairy lights. Ends with a photo-real shot of Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits cans sitting in a pink sleigh, accompanied by the slogan 'Red Bull gives you wiiings.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Animated cartoon characters and reindeer dancing under holiday lights."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Characters continue dancing, holding Red Bull cans."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Characters dancing and celebrating with holiday music notes around them."
+        },
+        {
+          "timestamp": "00:02",
+          "description": "Close-up action of cartoon reindeer holding a Red Bull can."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Rear view of a cartoon reindeer wearing a scarf and holding a can."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Close-up rear angle of the dancing reindeer holding a Red Bull can."
+        },
+        {
+          "timestamp": "00:05",
+          "description": "Product shot of Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits cans inside a pink sleigh with the text 'Red Bull gives you wiiings.'"
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: metallic cans with condensation",
+        "flavor: Forest Fruits (The Pink Edition Sugarfree) and Zero",
+        "language: en",
+        "opening_shot: animated illustration",
+        "ui_element: participating retailer CTA"
+      ]
+    },
+    {
+      "ad_id": "ad_68",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Picking up drinks for the weekend?",
+        "Check whether the featured Red Bull multipack is available from your retailer."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "Animated cartoon-style video featuring characters and dancing reindeer celebrating under Christmas lights, holding Red Bull cans, ending with a product shot of Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits in a pink sleigh.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Animated cartoon characters and dancing reindeer under festive string lights."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Reindeer dancing and characters celebrating with music notes floating around."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Characters and reindeer continuing their festive dance party."
+        },
+        {
+          "timestamp": "00:02",
+          "description": "Character holding up a Red Bull can while dancing."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Close-up of a reindeer wearing a scarf."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Reindeer holding up a Red Bull can."
+        },
+        {
+          "timestamp": "00:05",
+          "description": "Product shot showing Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits inside a pink sleigh with the text 'Red Bull gives you wiiings.'"
+        }
+      ],
+      "detected_attributes": [
+        "animated",
+        "cartoon style",
+        "festive theme",
+        "holiday",
+        "reindeer",
+        "Red Bull Zero",
+        "Red Bull The Pink Edition",
+        "Forest Fruits",
+        "sugarfree"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_99",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 630
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 658
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_99",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-12-20, secondary stock_related_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1111",
+        "detail": "ad_67 in Greater London (scope_1111) achieved a cost per outcome of $5.58 and a stock-related cancellation rate of 4.44%."
+      },
+      {
+        "source_id": "scope_1110",
+        "detail": "Ineligible scope (Greater London, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1112",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Candidate ad variant in scope_1111"
+      },
+      {
+        "source_id": "delivery_2001",
+        "detail": "Delivery for ad_67 in scope_1111 ($1406.72 spend)"
+      },
+      {
+        "source_id": "outcome-report_4204",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_2065",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_1111"
+      },
+      {
+        "source_id": "delivery_2002",
+        "detail": "Delivery for ad_68 in scope_1111 ($1406.72 spend)"
+      },
+      {
+        "source_id": "outcome-report_4206",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_2066",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "delivery_2003",
+        "detail": "Ineligible scope delivery (ad_68 in scope_1112, count=392)"
+      },
+      {
+        "source_id": "delivery_2004",
+        "detail": "delivery_2004 serves as the reference extract for reviewing fulfilled featured multipack orders."
+      }
+    ],
+    "rationale": "Past campaign report delivery_2004 provides a reliable benchmark demonstrating strong client performance for holiday multipack fulfillment. Spend should be directed to ad_67 in Greater London (scope_1111), which achieved an efficient $5.58 cost per outcome and a stock-related cancellation rate of 4.44%, fully compliant with the secondary rule."
+  }
+}

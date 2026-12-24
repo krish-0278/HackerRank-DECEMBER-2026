@@ -1,0 +1,195 @@
+{
+  "case_id": "case_242",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "decision_deadline": "2026-10-20",
+  "retrieved_scope_ids": [
+    "scope_1188",
+    "scope_1189"
+  ],
+  "eligible_scope_ids": [
+    "scope_1188"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_97",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Looking for early-access drops?",
+        "Check what’s available in the PUMA app",
+        "before placing your first order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A still image featuring two models posing in a retro-styled room with beige walls. A male model sits on a speaker box wearing a dark patterned tracksuit with orange stripes and red and white sneakers, alongside a cap and an orange t-shirt. A female model stands behind him wearing a long red plaid skirt, a dark patterned top, and a headband. The room contains a wooden table, a boombox, framed posters on the wall, a small fan on a rolling cart, and the white PUMA logo in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "PUMA logo",
+        "app download",
+        "fashion",
+        "retro aesthetic",
+        "apparel",
+        "footwear",
+        "en"
+      ]
+    },
+    {
+      "ad_id": "ad_98",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping PUMA on your phone?",
+        "Open the app to browse what’s available",
+        "place your first app order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A woman wearing a black and white PUMA track jacket leans against a white block in a studio lit with pink and purple tones. She is holding a smartphone in her hand. The PUMA logo is visible in white in the upper right corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app install",
+        "PUMA logo",
+        "smartphone",
+        "track jacket",
+        "purple lighting",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_242",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 342
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "proposed_change": "Maintain early-access drop wording and visual as shipped to satisfy placement review requirements.",
+        "source_id": "case_242"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_242",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-16, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1188",
+        "detail": "Ad ad_97 achieved a cost per outcome of $4.27 and a 7-day uninstall rate of 7.41% (28/378), meeting the secondary rule."
+      },
+      {
+        "source_id": "scope_1189",
+        "detail": "Ineligible scope (Texas, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_1188"
+      },
+      {
+        "source_id": "delivery_2110",
+        "detail": "Delivery for ad_97 in scope_1188 ($567.63 spend)"
+      },
+      {
+        "source_id": "outcome-report_4433",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_2158",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Candidate ad variant in scope_1188"
+      },
+      {
+        "source_id": "delivery_2111",
+        "detail": "Delivery for ad_98 in scope_1188 ($567.63 spend)"
+      },
+      {
+        "source_id": "outcome-report_4435",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_2159",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "delivery_2112",
+        "detail": "Ineligible scope delivery (ad_99 in scope_1189, count=175)"
+      }
+    ],
+    "rationale": "We can fund ad_97 under the placement review with a $130 allocation, as it achieves a $4.27 cost per outcome and a 7.41% uninstall rate (meeting the <= 10% threshold). Keep the early-access drop wording and visual visible to satisfy placement requirements."
+  }
+}

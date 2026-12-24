@@ -1,0 +1,158 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "decision_deadline": "2026-07-26",
+  "retrieved_scope_ids": [
+    "scope_564",
+    "scope_565"
+  ],
+  "eligible_scope_ids": [
+    "scope_564"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_102",
+        "scope_id": "scope_564",
+        "quote_usd": 135,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_101",
+        "scope_id": "scope_564",
+        "quote_usd": 135,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_470",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_470",
+        "detail": "net_value budget $135, cutoff 2026-07-24, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_564",
+        "detail": "Eligible scope (Los Angeles, instagram_feed); cap 135"
+      },
+      {
+        "source_id": "scope_565",
+        "detail": "Ineligible scope (Ho Chi Minh City, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "ad_102 has an unavailable primary metric status, making it ineligible for booking reservation."
+      },
+      {
+        "source_id": "delivery_1172",
+        "detail": "Delivery for ad_102 in scope_564 ($988.47 spend)"
+      },
+      {
+        "source_id": "outcome-report_2452",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_1241",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Active ad limit for ad_102 in scope_564"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "ad_101 has an unavailable primary metric status, making it ineligible for booking reservation."
+      },
+      {
+        "source_id": "delivery_1173",
+        "detail": "Delivery for ad_101 in scope_564 ($988.47 spend)"
+      },
+      {
+        "source_id": "outcome-report_2451",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_1242",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Active ad limit for ad_101 in scope_564"
+      },
+      {
+        "source_id": "delivery_1174",
+        "detail": "Ineligible scope delivery (ad_102 in scope_565, count=243)"
+      }
+    ],
+    "rationale": "Both ad_101 and ad_102 have unavailable primary net value metrics and are marked ineligible. Because neither reservation alternative demonstrates a confirmed positive net value, the entire $135 budget remains unallocated as instructed."
+  }
+}

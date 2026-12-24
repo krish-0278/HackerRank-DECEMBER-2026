@@ -1,0 +1,281 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "decision_deadline": "2026-05-11",
+  "retrieved_scope_ids": [
+    "scope_594",
+    "scope_595"
+  ],
+  "eligible_scope_ids": [
+    "scope_594"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_127",
+        "value_usd": 8.15,
+        "effective_on": "2026-05-06"
+      },
+      {
+        "ad_id": "ad_128",
+        "value_usd": 6.1,
+        "effective_on": "2026-05-06"
+      }
+    ],
+    "block_quotes": [
+      {
+        "ad_id": "ad_127",
+        "scope_id": "scope_594",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_128",
+        "scope_id": "scope_594",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_127",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order",
+        "Check availability at a participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A 15-second video set inside a moving subway train featuring multiple stylish women in trendy outfits dancing and holding/eating Hershey's Creme Bars. The final frame shows two hands holding up different Hershey's Creme Bars with text overlay reading 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A blonde woman in a yellow top and black skirt pulls a Hershey's Creme Bar out of her black bag inside a subway car."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The blonde woman looks at the HERSHEY'S chocolate bar in her hand."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up shot of the blonde woman taking a bite of the chocolate bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "The blonde woman dances while holding the opened chocolate bar in the subway."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to a brunette woman with bangs wearing a white top and black jacket dancing inside the subway."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Low-angle shot of a woman looking down toward the camera in the subway train."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A woman with dark hair and a black leather jacket poses on a subway platform with a train passing by."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Two hands hold up two different Hershey's Creme Bars with text overlay 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: glossy wrappers",
+        "flavor: Affogato HERSHEY'S Creme Bar",
+        "language: en",
+        "opening_shot: subway train interior",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_128",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "HERSHEY’S Creme Bars",
+        "Salted Caramel",
+        "Affogato",
+        "participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A close-up shot of a hand holding a Hershey's Salted Caramel Creme bar, followed by a hand holding an Affogato flavor bar, transitioning to multiple young women dancing inside a moving subway train, with a final text overlay displaying 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Hand holding a Hershey's Salted Caramel Creme King Size bar."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the Salted Caramel Creme bar packaging."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Hand switching to display the Hershey's Affogato King Size bar."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "Close-up of the Affogato flavor bar packaging."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Group of women dancing inside a subway train car."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Continuation of the group dancing in the subway car."
+        },
+        {
+          "timestamp": "00:05.0",
+          "description": "Final frame with text overlay reading 'NEW HERSHEY'S Creme Bars' over the dancing women."
+        }
+      ],
+      "detected_attributes": [
+        "food product",
+        "chocolate bar",
+        "Salted Caramel Creme",
+        "Affogato",
+        "King Size",
+        "English",
+        "subway setting",
+        "dancing"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_518",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "net_value",
+          "value": 308.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 572
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 201.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_518",
+        "detail": "net_value budget $160, cutoff 2026-05-07, secondary featured_bar_substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_594",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 160"
+      },
+      {
+        "source_id": "scope_595",
+        "detail": "Ineligible scope (Toronto, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Candidate ad variant in scope_594"
+      },
+      {
+        "source_id": "delivery_1218",
+        "detail": "Ad_127 generated a net value of $308.56 with a substitution rate of 7.69%."
+      },
+      {
+        "source_id": "outcome-report_2551",
+        "detail": "Qualifying outcome snapshot for ad_127"
+      },
+      {
+        "source_id": "secondary-report_1287",
+        "detail": "Secondary metric snapshot for ad_127"
+      },
+      {
+        "source_id": "ad-limit_764",
+        "detail": "Active ad limit for ad_127 in scope_594"
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Candidate ad variant in scope_594"
+      },
+      {
+        "source_id": "delivery_1219",
+        "detail": "Delivery for ad_128 in scope_594 ($630.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_2550",
+        "detail": "Qualifying outcome snapshot for ad_128"
+      },
+      {
+        "source_id": "secondary-report_1288",
+        "detail": "Secondary metric snapshot for ad_128"
+      },
+      {
+        "source_id": "ad-limit_766",
+        "detail": "Active ad limit for ad_128 in scope_594"
+      },
+      {
+        "source_id": "delivery_1220",
+        "detail": "Ineligible scope delivery (ad_127 in scope_595, count=231)"
+      }
+    ],
+    "rationale": "Ad_127 is the superior placement, offering a net value of $308.56 compared to $201.46 for ad_128. Both placements satisfy the substitution rate requirement of 10% or less, making ad_127 the optimal choice for the $160 budget."
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "case_id": "case_473",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "decision_deadline": "2026-11-09",
+  "retrieved_scope_ids": [
+    "scope_951",
+    "scope_952"
+  ],
+  "eligible_scope_ids": [
+    "scope_951",
+    "scope_952"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_37",
+        "scope_id": "scope_951",
+        "quote_usd": 155,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_38",
+        "scope_id": "scope_952",
+        "quote_usd": 77,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_37",
+        "scope_id": "scope_951",
+        "quote_usd": 0,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_37",
+        "scope_id": "scope_951",
+        "quote_usd": 155,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_473",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_951"
+        },
+        "spend_usd": 789.53,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 609
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "spend_usd": 789.53,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 646
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_473",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-11-05, secondary invalid_estimate_rate <= 8%"
+      },
+      {
+        "source_id": "scope_951",
+        "detail": "Eligible scope (California, instagram_feed); cap 70"
+      },
+      {
+        "source_id": "scope_952",
+        "detail": "ad_38 in scope_952 achieved a CPO of $14.10 USD and an invalid estimate rate of 5.26%."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "Candidate ad variant in scope_951"
+      },
+      {
+        "source_id": "delivery_1769",
+        "detail": "Delivery for ad_37 in scope_951 ($789.53 spend)"
+      },
+      {
+        "source_id": "outcome-report_3718",
+        "detail": "Qualifying outcome snapshot for ad_37"
+      },
+      {
+        "source_id": "secondary-report_1838",
+        "detail": "Secondary metric snapshot for ad_37"
+      },
+      {
+        "source_id": "ad-limit_371",
+        "detail": "ad_37 in scope_951 is ineligible due to zero ad capacity (ad_capacity_zero)."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Candidate ad variant in scope_952"
+      },
+      {
+        "source_id": "delivery_1770",
+        "detail": "Delivery for ad_38 in scope_952 ($789.53 spend)"
+      },
+      {
+        "source_id": "outcome-report_3720",
+        "detail": "Qualifying outcome snapshot for ad_38"
+      },
+      {
+        "source_id": "secondary-report_1839",
+        "detail": "Secondary metric snapshot for ad_38"
+      },
+      {
+        "source_id": "ad-limit_373",
+        "detail": "Active ad limit for ad_38 in scope_952"
+      }
+    ],
+    "rationale": "No additional unallocated budget ($0 of the remaining $78) can be used. Ad variant ad_38 in New York (scope_952) is the only active eligible ad, confirmed with a CPO of $14.10 and an invalid estimate rate of 5.26% (<= 8%), receiving its full available allocation of $77. Ad variant ad_37 in California (scope_951) is blocked due to zero ad capacity."
+  }
+}

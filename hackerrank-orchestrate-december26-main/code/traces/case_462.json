@@ -1,0 +1,219 @@
+{
+  "case_id": "case_462",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_938",
+    "scope_939"
+  ],
+  "eligible_scope_ids": [
+    "scope_938",
+    "scope_939"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_09",
+        "scope_id": "scope_938",
+        "quote_usd": 125,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_11",
+        "scope_id": "scope_939",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_09",
+        "scope_id": "scope_938",
+        "quote_usd": 0,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_09",
+        "scope_id": "scope_938",
+        "quote_usd": 125,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_09",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Apple Watch Series 12",
+        "Buy now & save 5% with Target Circle Card",
+        "Restrictions apply",
+        "See Target.com/CircleCard for details",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An advertisement for Apple Watch Series 12 against a light grey background. At the top, a red banner reads 'New'. Main text reads 'The most accurate heart rate sensing in a wearable.'. Two brown Apple Watches with dark metallic mesh bands are displayed floating in the center, showing the front screen with a red heart rate interface (displaying 62 bpm) and the rear sensor glowing with green lights. Below the watches, the logo and text 'watch SERIES 12' appear, followed by legal fine print regarding heart rate accuracy studies.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown mesh band",
+        "heart rate sensor",
+        "English",
+        "Target"
+      ]
+    },
+    {
+      "ad_id": "ad_11",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Listening. Remastered.",
+        "Shop AirPods Max 2 and save 5% with Target Circle Card.",
+        "Restrictions apply.",
+        "See Target.com/CircleCard for details.",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A still image on a white background showing multiple pairs of Apple AirPods Max 2 headphones nested inside one another in a wave-like arch formation, in colors beige/gold, peach, white, and dark blue/grey. The text 'Apple AirPods Max 2' with the Apple logo appears centered above the headphones.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apple airpods max 2",
+        "headphones",
+        "multi-color",
+        "nested arches",
+        "white background",
+        "target circle card offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_462",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_938"
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 176,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 110,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 711
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_462",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-17, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_938",
+        "detail": "Eligible scope (Twin Cities, instagram_feed); cap 10"
+      },
+      {
+        "source_id": "scope_939",
+        "detail": "Ad variant ad_11 in scope_939 delivered 110 confirmed outcomes with a late gift fulfillment rate of 2.53%, satisfying the <= 6% limit."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_938"
+      },
+      {
+        "source_id": "delivery_1751",
+        "detail": "Delivery for ad_09 in scope_938 ($994.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_3680",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_1820",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad-limit_355",
+        "detail": "Ad variant ad_09 in scope_938 is ineligible due to ad_limit_zero and ad_capacity_zero constraints on ad-limit_355."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_939"
+      },
+      {
+        "source_id": "delivery_1752",
+        "detail": "Delivery for ad_11 in scope_939 ($994.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_3682",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1821",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "ad-limit_357",
+        "detail": "Active ad limit for ad_11 in scope_939"
+      }
+    ],
+    "rationale": "Ad variant ad_11 in scope_939 (Chicago) is the only eligible candidate, achieving 110 confirmed outcomes with a 2.53% late gift fulfillment rate against the <= 6% rule. Ad variant ad_09 in scope_938 is restricted by capacity constraints via ad-limit_355. Consequently, the unallocated $63 budget should be directed to ad_11 in scope_939."
+  }
+}

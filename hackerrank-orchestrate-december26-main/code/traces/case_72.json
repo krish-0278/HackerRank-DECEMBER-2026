@@ -1,0 +1,290 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "decision_deadline": "2026-11-24",
+  "retrieved_scope_ids": [
+    "scope_1097",
+    "scope_1098"
+  ],
+  "eligible_scope_ids": [
+    "scope_1097"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_85",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black Nike short-sleeve polo shirt and dark trousers against a plain light gray background, viewed from the waist up.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "male model",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_86",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with something for your home.",
+        "Check delivery to your PIN code",
+        "review the first-order offer in the Flipkart app."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A red plastic waist twist disc board for exercise, featuring textured footprints on the surface, magnetic nodes, and a white base against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "red",
+        "fitness equipment",
+        "twist disc",
+        "white background",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_88",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Prices too good to scroll away",
+        "Come back and shop your favourite items starting at just Rs.99",
+        "COD",
+        "Easy returns"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A cluster of metallic glossy balloons in purple and gold colors against a white background, with text code s-100891401 visible at the bottom left.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "metallic finish",
+        "balloons",
+        "purple and gold",
+        "product image"
+      ]
+    },
+    {
+      "ad_id": "ad_91",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Another reason to try Meesho?",
+        "Get up to 35% off on your first order!",
+        "Free Delivery",
+        "Cash-on-delivery",
+        "Easy returns"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A still image showing a traditional children's lehenga set laid out flat against a white background. The outfit consists of a white flared skirt with a gold and red border, a red short-sleeved top (choli) with intricate gold embroidery in the center, a matching folded dupatta or shawl with gold borders, and a product code 's-10022669' in the bottom left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "traditional wear",
+        "kids clothing",
+        "red and white",
+        "gold border"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_72",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "offer detail",
+        "proposed_change": "Incorporate a specific discount or benefit callout inspired by the peer creative, such as 'Get up to 35% off on your first order! Free Delivery'.",
+        "reference": "ad_91",
+        "reason": "Peer benchmark ad_91 on Meesho effectively uses percentage off and free delivery messaging.",
+        "source_id": "scope_1096"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_72",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-21, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1097",
+        "detail": "Ad ad_85 achieved a confirmed cost per outcome of $5.23 USD and a first-order delivery failure rate of 6.25%."
+      },
+      {
+        "source_id": "scope_1098",
+        "detail": "Ineligible scope (Pune, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_1097"
+      },
+      {
+        "source_id": "delivery_1981",
+        "detail": "Delivery for ad_85 in scope_1097 ($768.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_4163",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_2047",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_1097"
+      },
+      {
+        "source_id": "delivery_1982",
+        "detail": "Delivery for ad_86 in scope_1097 ($768.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_4165",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_2048",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "delivery_1983",
+        "detail": "Ineligible scope delivery (ad_86 in scope_1098, count=217)"
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer benchmark ad (Meesho)"
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Confirmed delivery reference extract for the review period."
+      },
+      {
+        "source_id": "scope_1096",
+        "detail": "Peer benchmark scope (Hyderabad)"
+      },
+      {
+        "source_id": "delivery_2187",
+        "detail": "Peer benchmark delivery in scope_1242"
+      },
+      {
+        "source_id": "scope_1242",
+        "detail": "Peer benchmark scope (Hyderabad)"
+      },
+      {
+        "source_id": "ad_88",
+        "detail": "Peer benchmark ad (Meesho)"
+      },
+      {
+        "source_id": "delivery_734",
+        "detail": "Peer benchmark delivery in scope_271"
+      },
+      {
+        "source_id": "scope_271",
+        "detail": "Peer benchmark scope (Hyderabad)"
+      },
+      {
+        "source_id": "delivery_735",
+        "detail": "Peer benchmark delivery in scope_272"
+      },
+      {
+        "source_id": "scope_272",
+        "detail": "Peer benchmark scope (Pune)"
+      },
+      {
+        "source_id": "delivery_736",
+        "detail": "Peer benchmark delivery in scope_273"
+      },
+      {
+        "source_id": "scope_273",
+        "detail": "Peer benchmark scope (Hyderabad)"
+      },
+      {
+        "source_id": "delivery_737",
+        "detail": "Peer benchmark delivery in scope_274"
+      },
+      {
+        "source_id": "scope_274",
+        "detail": "Peer benchmark scope (Pune)"
+      }
+    ],
+    "rationale": "We cannot directly use Meesho engagement targets since Meesho benchmarks reflect different brand campaigns, but ad_85 remains the optimal allocation choice with a strong cost per outcome of $5.23 USD and a delivery failure rate of 6.25%, meeting our secondary rule. Client spend should continue on ad_85 in scope_1097 for first paid delivered eligible app orders. Inspired by peer creative ad_91, we recommend adding a clear discount or delivery perk to further optimize engagement."
+  }
+}

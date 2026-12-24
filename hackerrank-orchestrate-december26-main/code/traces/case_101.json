@@ -1,0 +1,217 @@
+{
+  "case_id": "case_101",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "decision_deadline": "2026-07-26",
+  "retrieved_scope_ids": [
+    "scope_1113",
+    "scope_1114"
+  ],
+  "eligible_scope_ids": [
+    "scope_1113"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1113",
+        "limit_id": "ad-limit_653",
+        "requirement_summary": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement."
+      },
+      {
+        "scope_id": "scope_1113",
+        "limit_id": "ad-limit_650",
+        "requirement_summary": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement."
+      },
+      {
+        "scope_id": "scope_1113",
+        "limit_id": "ad-limit_652",
+        "requirement_summary": "Preliminary art request was for a matcha comparison card, subject to pickup inventory."
+      },
+      {
+        "scope_id": "scope_1113",
+        "limit_id": "ad-limit_649",
+        "requirement_summary": "Preliminary art request was for a matcha comparison card, subject to pickup inventory."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_101",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "A promotional still image for CHAGEE featuring two plastic cups of tiramisu tea inside a polaroid-style frame. Top text says 'CHAGEE' with logo. Inside the frame, cup 1 shows a matcha tea base with a tiramisu base. Cup 2 shows a layered drink with a silky cap. Hand-written style text annotations point to 'tiramisu base', 'Matcha tea base', and 'silky cap'. Outside the frame, text lists '1 tea’ramisu Matcha Latte (earthy, creamy, smooth)' and '2 tea’ramisu Matcha Latte with Cap (layered, creamy, indulgent)'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "matcha",
+        "Da Hong Pao oolong",
+        "beverage",
+        "still image",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_101",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 357
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "beverage and cup count",
+        "proposed_change": "Show a single served cocoa-topped cup of Da Hong Pao with Cap only, removing any matcha hero elements or multi-drink displays.",
+        "reference": "ad-limit_650",
+        "reason": "LA store ops pickup availability requires showing only the Da Hong Pao with Cap using a single served cocoa-topped cup.",
+        "source_id": "scope_1113"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_101",
+        "detail": "Request for LA store ops pickup availability note for CHAGEE."
+      },
+      {
+        "source_id": "scope_1113",
+        "detail": "Eligible scope (Los Angeles, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_1114",
+        "detail": "Ineligible scope (Orange County, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad variant ad_102 features the Tiramisu Da Hong Pao Milk Tea with cocoa dusting and a silky cap."
+      },
+      {
+        "source_id": "delivery_2005",
+        "detail": "Delivery for ad_102 in scope_1113 ($709.17 spend)"
+      },
+      {
+        "source_id": "outcome-report_4213",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_2068",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad-limit_650",
+        "detail": "Participating shops can safely show the Da Hong Pao with Cap only using a single served cocoa-topped cup."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad variant ad_101 features matcha tea bases which are outside the current pickup placement rules."
+      },
+      {
+        "source_id": "delivery_2006",
+        "detail": "Delivery for ad_101 in scope_1113 ($709.17 spend)"
+      },
+      {
+        "source_id": "outcome-report_4215",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_2069",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "ad-limit_653",
+        "detail": "Active ad limit for ad_101 in scope_1113"
+      },
+      {
+        "source_id": "delivery_2007",
+        "detail": "Ineligible scope delivery (ad_106 in scope_1114, count=203)"
+      }
+    ],
+    "rationale": "Based on the LA store ops pickup availability rules, you can put ad variant ad_102 into the placement today because it features the Da Hong Pao milk tea with a cocoa dusting and silky cap. For a refresh, you should carry over the single served cocoa-topped cup element of the Da Hong Pao with Cap while excluding any matcha hero elements or multi-drink layouts, as required by the current placement constraints."
+  }
+}

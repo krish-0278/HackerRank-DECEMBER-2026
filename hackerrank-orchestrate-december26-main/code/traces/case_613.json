@@ -1,0 +1,277 @@
+{
+  "case_id": "case_613",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "decision_deadline": "2026-02-10",
+  "retrieved_scope_ids": [
+    "scope_225",
+    "scope_226"
+  ],
+  "eligible_scope_ids": [
+    "scope_225"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_113",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Ready to share your first Lovable project?",
+        "Verify that the required workflow works, then publish it and check the URL."
+      ],
+      "cta": null,
+      "visual_summary": "A 15-second video demonstrating the creation of a shift scheduling web application using Lovable. The video starts with text 'Still sorting shifts in the group chat?' over a mock group chat message bubble. It transitions to a prompt typing interface where 'Create a shared shift schedule with attendance and leave' is typed in. It then shows a fully rendered app UI ('Damson & Rye Shifts') with weekly schedules for employees like Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair. Final frame displays 'Build what you need with [Lovable logo]'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay: 'Still sorting shifts in' with a group chat preview box showing messages from Maya, Sam, and Priya."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay completes to: 'Still sorting shifts in the group chat?'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "An input text bar appears with the cursor typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input text bar continues typing: 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Full prompt text entered: 'Create a shared shift schedule with attendance and leave' with the send arrow highlighted."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Transition to a dashboard interface 'Damson & Rye Shifts' showing weekly schedule grid and time-off requests."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Dashboard view with text overlay: 'One schedule the whole team can see'."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text: 'Build what you need with' and a white heart/Lovable logo."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: digital app",
+        "language: en",
+        "opening_shot: group chat overlay",
+        "ui_element: shift schedule builder"
+      ]
+    },
+    {
+      "ad_id": "ad_180",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run the required workflow before publishing your first project.",
+        "Ready to share your first Lovable project?",
+        "Verify that the required workflow works, then publish it and check the URL."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A 15-second video ad demonstrating the creation of a team shift schedule web app using an AI assistant interface. It transitions from a group chat view to an interactive schedule dashboard showing crew availability, attendance tracking, and time-off requests.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'Still sorting shifts in' above a group chat box showing messages about schedule changes."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text changes to 'Still sorting shifts in the group chat?' with the same message interface."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Chat interface replaced by a text input box with the user typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input box autocompletes text to 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Full prompt typed: 'Create a shared shift schedule with attendance and leave' with cursor on send button."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Dashboard interface for 'Damson & Rye Shifts' appears, showing a weekly calendar, crew members, and today's attendance/time off."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Top overlay text reads 'One schedule the whole team can see' above the updated dashboard."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text 'Build what you need with' and a white heart icon."
+        }
+      ],
+      "detected_attributes": [
+        "software",
+        "scheduling app",
+        "UI demo",
+        "AI prompt",
+        "webapp builder"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_613",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 875
+        }
+      },
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 896
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_180",
+        "element": "copy",
+        "proposed_change": "Apply the 'Run the required workflow before publishing your first project' opening line and 'Learn More' CTA to other regional campaigns.",
+        "reference": "ab-test_613",
+        "reason": "The treatment (ad_180) significantly outperformed the control (ad_113) by reducing the cost per verified first published project from $10.17 to $4.48 while maintaining a secondary failure rate below the 10% threshold.",
+        "source_id": "ad_180"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_613",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line and CTA button"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform, placement, media asset, and total spend"
+        ],
+        "finding": "The treatment (ad_180) achieved 175 outcomes at a $4.48 CPO compared to 77 outcomes at $10.17 CPO for the control (ad_113), with both arms meeting the secondary verification failure rate limit of <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_613",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-02-07, secondary post_publish_verification_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_225",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 145"
+      },
+      {
+        "source_id": "scope_226",
+        "detail": "Ineligible scope (West Coast, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Candidate ad variant in scope_225"
+      },
+      {
+        "source_id": "delivery_672",
+        "detail": "Delivery for ad_113 in scope_225 ($783.37 spend)"
+      },
+      {
+        "source_id": "outcome-report_1400",
+        "detail": "Qualifying outcome snapshot for ad_113"
+      },
+      {
+        "source_id": "secondary-report_767",
+        "detail": "Secondary metric snapshot for ad_113"
+      },
+      {
+        "source_id": "ad_180",
+        "detail": "Ad 180 achieved 175 verified outcomes at $4.48 CPO with a 9.38% failure rate."
+      },
+      {
+        "source_id": "delivery_673",
+        "detail": "Delivery for ad_180 in scope_225 ($783.37 spend)"
+      },
+      {
+        "source_id": "outcome-report_1402",
+        "detail": "Qualifying outcome snapshot for ad_180"
+      },
+      {
+        "source_id": "secondary-report_768",
+        "detail": "Secondary metric snapshot for ad_180"
+      },
+      {
+        "source_id": "delivery_674",
+        "detail": "Ineligible scope delivery (ad_114 in scope_226, count=210)"
+      },
+      {
+        "source_id": "ab-test_613",
+        "detail": "A/B test confirmed that adding a workflow-specific opening line and a 'Learn More' CTA improved CPO by 56%."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_613) confirms that the creative edit in ad_180—specifically adding the instructional opening line and the 'Learn More' CTA—drove a 127% increase in verified first published projects compared to the control. Because this variant maintained a secondary failure rate of 9.38% (below the 10% limit), it is highly recommended to roll out this copy structure to other active regions."
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "decision_deadline": "2026-01-19",
+  "retrieved_scope_ids": [
+    "scope_527",
+    "scope_528"
+  ],
+  "eligible_scope_ids": [
+    "scope_527"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_389",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 80
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75,
+          "meets_limit": false,
+          "numerator": 72,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "ad_copy",
+        "proposed_change": "Update ad copy to target companies with at least two supported AI providers and an attending budget owner identified at booking to improve the company share from 72% to the required 75%.",
+        "source_id": "case_389"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_389",
+        "detail": "Ad ad_54 achieved a cost per outcome of 4.17 USD and met the secondary target company share of 75%."
+      },
+      {
+        "source_id": "scope_527",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 130"
+      },
+      {
+        "source_id": "scope_528",
+        "detail": "Ineligible scope (Singapore, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Candidate ad variant in scope_527"
+      },
+      {
+        "source_id": "delivery_1116",
+        "detail": "Delivery for ad_54 in scope_527 ($187.77 spend)"
+      },
+      {
+        "source_id": "outcome-report_2327",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_2509",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Candidate ad variant in scope_527"
+      },
+      {
+        "source_id": "delivery_1117",
+        "detail": "Delivery for ad_55 in scope_527 ($187.77 spend)"
+      },
+      {
+        "source_id": "outcome-report_2326",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_2510",
+        "detail": "Secondary metric snapshot for ad_55"
+      },
+      {
+        "source_id": "delivery_1118",
+        "detail": "Ineligible scope delivery (ad_54 in scope_528, count=90)"
+      }
+    ],
+    "rationale": "Ad ad_54 should receive the next budget as it meets the secondary target company share rule of at least 75% with a cost per outcome of 4.17 USD. Ad ad_55 achieved a lower cost per outcome of 3.29 USD but failed the secondary limit with a 72% share."
+  }
+}

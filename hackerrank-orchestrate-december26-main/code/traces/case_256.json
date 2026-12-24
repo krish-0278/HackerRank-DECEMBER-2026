@@ -1,0 +1,216 @@
+{
+  "case_id": "case_256",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "decision_deadline": "2026-11-21",
+  "retrieved_scope_ids": [
+    "scope_800",
+    "scope_801"
+  ],
+  "eligible_scope_ids": [
+    "scope_800",
+    "scope_801"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_85",
+        "scope_id": "scope_800",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_86",
+        "scope_id": "scope_800",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_256",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1680
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 156,
+          "denominator": 2040
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "spend_usd": 1091.88,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "element": "Ad Copy",
+        "proposed_change": "Keep ad_86 active with the copy focusing on starting with something for your home and checking delivery to the PIN code.",
+        "reference": "ad_86",
+        "reason": "ad_86 achieved a superior cost per outcome of 4.08 USD in Hyderabad and 7.58 USD in Pune while meeting the failure rate limit.",
+        "source_id": "scope_800"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_256",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-18, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_800",
+        "detail": "Ad_86 in Hyderabad delivered outcomes at 4.08 USD with a 7.14% first-order delivery failure rate."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Ad_86 in Pune delivered outcomes at 7.58 USD with a 7.41% first-order delivery failure rate."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_800"
+      },
+      {
+        "source_id": "delivery_1545",
+        "detail": "Delivery for ad_86 in scope_800 ($1027.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_3248",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1614",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "ad-limit_230",
+        "detail": "Active ad limit for ad_86 in scope_800"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_800"
+      },
+      {
+        "source_id": "delivery_1546",
+        "detail": "Delivery for ad_85 in scope_800 ($1027.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_3250",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_1615",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad-limit_231",
+        "detail": "Active ad limit for ad_85 in scope_800"
+      },
+      {
+        "source_id": "delivery_1547",
+        "detail": "Delivery for ad_86 in scope_801 ($1091.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_3252",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1616",
+        "detail": "Secondary metric snapshot for ad_86"
+      }
+    ],
+    "rationale": "We fund ad_86 in Hyderabad with 60.00 USD and in Pune with 35.00 USD, as its delivery-level results support these allocations under the 10% failure rate threshold."
+  }
+}

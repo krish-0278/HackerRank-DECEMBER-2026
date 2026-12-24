@@ -1,0 +1,152 @@
+{
+  "case_id": "case_81",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "decision_deadline": "2026-06-20",
+  "retrieved_scope_ids": [
+    "scope_355"
+  ],
+  "eligible_scope_ids": [
+    "scope_355"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_124",
+        "value_usd": 42,
+        "effective_on": null
+      }
+    ],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_355",
+        "limit_id": "ad-limit_75",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_81",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "net_value",
+          "value": 785.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 72
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 407.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_81",
+        "detail": "Ad variant ad_123 generated a confirmed net value of $785.86 with a return rate of 5.56%."
+      },
+      {
+        "source_id": "scope_355",
+        "detail": "Eligible scope (New York, instagram_feed); cap 155"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Candidate ad variant in scope_355"
+      },
+      {
+        "source_id": "delivery_853",
+        "detail": "Delivery for ad_123 in scope_355 ($96.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_1720",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_922",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Candidate ad variant in scope_355"
+      },
+      {
+        "source_id": "delivery_854",
+        "detail": "Delivery for ad_124 in scope_355 ($96.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_1718",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_923",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "ad-limit_75",
+        "detail": "Active ad limit for ad_124 in scope_355"
+      }
+    ],
+    "rationale": "We can fully commit the remaining $155 today to ad_123 in New York scope_355. Ad_123 has proven itself with 72 confirmed outcomes exceeding our minimum 10 outcome threshold and a compliant coastal collection return rate of 5.56%."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_387",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "decision_deadline": "2026-07-08",
+  "retrieved_scope_ids": [
+    "scope_892",
+    "scope_893",
+    "scope_894"
+  ],
+  "eligible_scope_ids": [
+    "scope_892"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_387",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "spend_usd": 694.16,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "spend_usd": 694.16,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 756
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "ad_copy",
+        "proposed_change": "Refine the call to action to emphasize immediate delivery check for Atlanta ZIP codes.",
+        "source_id": "scope_892"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_387",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-07-04, secondary substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_892",
+        "detail": "ad_81 achieves a cost per outcome of $4.57 with a substitution rate of 7.27% in Atlanta."
+      },
+      {
+        "source_id": "scope_893",
+        "detail": "Ineligible scope (Atlanta, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_894",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Candidate ad variant in scope_892"
+      },
+      {
+        "source_id": "delivery_1681",
+        "detail": "Delivery for ad_81 in scope_892 ($694.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_3534",
+        "detail": "Qualifying outcome snapshot for ad_81"
+      },
+      {
+        "source_id": "secondary-report_1750",
+        "detail": "Secondary metric snapshot for ad_81"
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Candidate ad variant in scope_892"
+      },
+      {
+        "source_id": "delivery_1682",
+        "detail": "Delivery for ad_82 in scope_892 ($694.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_3536",
+        "detail": "Qualifying outcome snapshot for ad_82"
+      },
+      {
+        "source_id": "secondary-report_1751",
+        "detail": "Secondary metric snapshot for ad_82"
+      },
+      {
+        "source_id": "delivery_1686",
+        "detail": "Ineligible scope delivery (ad_82 in scope_894, count=248)"
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_81 in scope_892, which delivers the most efficient qualified delivery for first grocery orders at $4.57 per outcome. The regional breakdown for Atlanta matters as it isolates the eligible customer cohort and fulfillment performance."
+  }
+}

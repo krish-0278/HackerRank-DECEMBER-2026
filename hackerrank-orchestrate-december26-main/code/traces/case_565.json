@@ -1,0 +1,218 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "decision_deadline": "2026-08-31",
+  "retrieved_scope_ids": [
+    "scope_239",
+    "scope_240"
+  ],
+  "eligible_scope_ids": [
+    "scope_239"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_131",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to LinkedIn Campaign Manager?",
+        "Use the sandbox exercise to take your first campaign from draft to published."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A man wearing a red sweater and dark trousers is sitting comfortably inside a unique, curved light-green cushioned seat in an office setting. He has his feet propped up on the edge of the seat and is holding a laptop. Large white text overlay reads 'Cut the bull$pend.' with the LinkedIn logo positioned below it.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "man",
+        "red sweater",
+        "laptop",
+        "green chair",
+        "office setting",
+        "text overlay",
+        "LinkedIn logo"
+      ]
+    },
+    {
+      "ad_id": "ad_184",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Create a draft in the sandbox, then publish your first test campaign.",
+        "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person sitting in a large, curved green armchair wearing a red sweater and dark trousers, resting their feet up while holding a laptop. Text overlay reads 'Cut the bull$pend.' with the LinkedIn logo underneath.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "person",
+        "laptop",
+        "green armchair",
+        "red sweater",
+        "text overlay",
+        "LinkedIn logo"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_565",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm_02 (ad_184) outperformed arm_01 (ad_131) with a CPO of $5.6 versus $11.2, while both variants successfully met the secondary failure rate threshold of <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_565",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-28, secondary first_sandbox_publish_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_239",
+        "detail": "Eligible scope (Texas, linkedin_feed); cap 120"
+      },
+      {
+        "source_id": "scope_240",
+        "detail": "Ineligible scope (New York, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Candidate ad variant in scope_239"
+      },
+      {
+        "source_id": "delivery_693",
+        "detail": "Delivery for ad_131 in scope_239 ($615.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_1442",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_791",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad_184",
+        "detail": "Ad_184 met the secondary failure rate requirement of 8.77%, which is below the 10% limit."
+      },
+      {
+        "source_id": "delivery_694",
+        "detail": "Delivery for ad_184 in scope_239 ($615.9 spend)"
+      },
+      {
+        "source_id": "delivery_695",
+        "detail": "Delivery for ad_184 in scope_239 ($615.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_1444",
+        "detail": "Qualifying outcome snapshot for ad_184"
+      },
+      {
+        "source_id": "outcome-report_1446",
+        "detail": "Qualifying outcome snapshot for ad_184"
+      },
+      {
+        "source_id": "secondary-report_792",
+        "detail": "Secondary metric snapshot for ad_184"
+      },
+      {
+        "source_id": "secondary-report_793",
+        "detail": "Secondary metric snapshot for ad_184"
+      },
+      {
+        "source_id": "delivery_696",
+        "detail": "Ineligible scope delivery (ad_132 in scope_240, count=135)"
+      },
+      {
+        "source_id": "ab-test_565",
+        "detail": "Completed A/B comparison confirms ad_184 achieved a lower CPO of $5.6 compared to $11.2 for ad_131."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_565) confirms that ad_184 is the superior variant, achieving a cost-per-outcome of $5.6 compared to $11.2 for the incumbent. Both variants passed the first-publication verification check with failure rates below the 10% threshold. Given the performance data, Texas should proceed with financing ad_184 for the next enrollment period."
+  }
+}

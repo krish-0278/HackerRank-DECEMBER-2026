@@ -1,0 +1,175 @@
+{
+  "case_id": "case_467",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "decision_deadline": "2026-06-05",
+  "retrieved_scope_ids": [
+    "scope_945",
+    "scope_946"
+  ],
+  "eligible_scope_ids": [
+    "scope_945",
+    "scope_946"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_13",
+        "scope_id": "scope_945",
+        "quote_usd": 130,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_12",
+        "scope_id": "scope_946",
+        "quote_usd": 65,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_13",
+        "scope_id": "scope_945",
+        "quote_usd": 130,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_13",
+        "scope_id": "scope_945",
+        "quote_usd": 130,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_467",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "spend_usd": 1320.44,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 729
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_946"
+        },
+        "spend_usd": 1320.44,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 341
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_467",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-06-03, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_945",
+        "detail": "ad_13 receives $130 in Seattle with a cost per outcome of $6.32 USD and a 7.41% seven-day uninstall rate."
+      },
+      {
+        "source_id": "scope_946",
+        "detail": "ad_12 in Boston delivered a CPO of $9.23 USD and a 6.45% seven-day uninstall rate."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Candidate ad variant in scope_945"
+      },
+      {
+        "source_id": "delivery_1762",
+        "detail": "Delivery for ad_13 in scope_945 ($1320.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3703",
+        "detail": "Qualifying outcome snapshot for ad_13"
+      },
+      {
+        "source_id": "secondary-report_1831",
+        "detail": "Secondary metric snapshot for ad_13"
+      },
+      {
+        "source_id": "ad-limit_361",
+        "detail": "Active ad limit for ad_13 in scope_945"
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Candidate ad variant in scope_946"
+      },
+      {
+        "source_id": "delivery_1763",
+        "detail": "Delivery for ad_12 in scope_946 ($1320.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3705",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_1832",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "ad-limit_363",
+        "detail": "Active ad limit for ad_12 in scope_946"
+      }
+    ],
+    "rationale": "All $130 of the budget is allocated to ad_13 in scope_945 (Seattle), which achieved the lowest cost per outcome at $6.32 USD while satisfying the 10% seven-day uninstall limit (7.41%). Although ad_12 in scope_946 (Boston) also met the secondary rule with a 6.45% uninstall rate, its higher CPO of $9.23 USD makes ad_13 the optimal allocation choice. There is $0 in unallocated budget remaining."
+  }
+}

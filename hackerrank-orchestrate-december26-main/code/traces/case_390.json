@@ -1,0 +1,153 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "decision_deadline": "2026-07-17",
+  "retrieved_scope_ids": [
+    "scope_529"
+  ],
+  "eligible_scope_ids": [
+    "scope_529"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_529",
+        "limit_id": "ad-limit_107",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_390",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "element": "ad_copy",
+        "proposed_change": "Highlight everyday lifestyle settings to maintain return rates below 10% while scaling confirmed outcomes to meet the 9-order minimum.",
+        "source_id": "case_390"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_390",
+        "detail": "Ad ad_118 has a confirmed cost per outcome of 7.46 USD and a return rate of 8%."
+      },
+      {
+        "source_id": "scope_529",
+        "detail": "Eligible scope (California, instagram_feed); cap 150"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_529"
+      },
+      {
+        "source_id": "delivery_1119",
+        "detail": "Delivery for ad_117 in scope_529 ($82.11 spend)"
+      },
+      {
+        "source_id": "outcome-report_2333",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_1188",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Candidate ad variant in scope_529"
+      },
+      {
+        "source_id": "delivery_1120",
+        "detail": "Delivery for ad_118 in scope_529 ($82.11 spend)"
+      },
+      {
+        "source_id": "outcome-report_2332",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_1189",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "ad-limit_107",
+        "detail": "Active ad limit for ad_118 in scope_529"
+      }
+    ],
+    "rationale": "Ad ad_118 is the only eligible option with confirmed metrics, achieving a cost per outcome of 7.46 USD and an eligible return rate of 8%, which satisfies the 10% ceiling. Ad ad_117 remains pending and ineligible for further commitment today."
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "decision_deadline": "2026-07-19",
+  "retrieved_scope_ids": [
+    "scope_1161",
+    "scope_1162"
+  ],
+  "eligible_scope_ids": [
+    "scope_1161"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Rollout-ready creative A/B test",
+        "arm_media_cost_usd": 150,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-07-16",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1161",
+        "limit_id": "ad-limit_826",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "scope_id": "scope_1161",
+        "limit_id": "ad-limit_825",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "scope_id": "scope_1161",
+        "limit_id": "ad-limit_823",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement."
+      },
+      {
+        "scope_id": "scope_1161",
+        "limit_id": "ad-limit_821",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_200",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A woman wearing a pink athletic outfit and a running vest is walking outside on a sunny residential street, talking to the camera while wearing JBL open-ear clip headphones.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walking outdoors wearing activewear and a running vest, text overlay reads: Signed up for a 5K with my runner sister... accidentally joined training camp"
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The woman continues walking down the residential street, holding her phone and glasses."
+        },
+        {
+          "timestamp": "00:00.6",
+          "description": "Close-up profile angle showing her talking while walking past houses and trees."
+        },
+        {
+          "timestamp": "00:01",
+          "description": "Camera tracks her movement as she walks on the sidewalk in daylight."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "She speaks to the camera while adjusting her running gear."
+        },
+        {
+          "timestamp": "00:01.9",
+          "description": "Passing by a house with an American flag and manicured lawn."
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Walking past large leafy trees with yellow autumn foliage."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Continuing her walk through the neighborhood while maintaining conversation."
+        }
+      ],
+      "detected_attributes": [
+        "earphones",
+        "JBL Soundgear Clips",
+        "workout",
+        "open-ear",
+        "english",
+        "video ad"
+      ]
+    },
+    {
+      "ad_id": "ad_201",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "Signed up for a 5K with my runner sister... accidentally joined training camp"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A woman in activewear talks to the camera while walking and running outside, showing JBL Soundgear open-ear headphones on her ears. Later, she appears indoors with her sister, comparing or holding the earbud case.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walking outside wearing a pink athletic set and running vest, talking to the camera with text overlay 'Signed up for a 5K with my runner sister... accidentally joined training camp'."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Continuing walking outside holding sunglasses and a phone."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Walking past suburban houses with trees."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Profile view walking along the street."
+        },
+        {
+          "timestamp": "00:09.5",
+          "description": "Indoor scene in a bedroom; a woman in a black jacket talks while her sister stands in the background."
+        },
+        {
+          "timestamp": "00:18.5",
+          "description": "Indoor scene with both sisters; one in pink activewear holding the small JBL charging case."
+        },
+        {
+          "timestamp": "00:27.5",
+          "description": "Outdoor running shot, close-up on the speaker/runner moving quickly."
+        },
+        {
+          "timestamp": "00:31.9",
+          "description": "Group of people running across a street during an outdoor training session."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: open-ear clip",
+        "flavor: none",
+        "language: en",
+        "opening_shot: outdoor walking",
+        "ui_element: none"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 300,
+      "available_for_test_usd": 150,
+      "fits_budget": false,
+      "budget_margin_usd": -150
+    }
+  ],
+  "output": {
+    "case_id": "case_192",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the winning copy 'See how JBL Soundgear Clips sit on the ear during an everyday workout.' and use delivery_2073 variant.",
+        "source_id": "ad_201"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_201, deliveries delivery_2073): $685.71 spend, 69 outcomes ($9.94 CPO), secondary 6.35% (20/315, passes <= 10%) | arm_02 (ad_200, deliveries delivery_2072): $685.71 spend, 51 outcomes ($13.45 CPO), secondary 6.67% (20/300, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_192",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-07-16, secondary eligible_soundgear_clips_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1161",
+        "detail": "Eligible scope (California, instagram_feed); cap 150"
+      },
+      {
+        "source_id": "scope_1162",
+        "detail": "Ineligible scope (Florida, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_200",
+        "detail": "Candidate ad variant in scope_1161"
+      },
+      {
+        "source_id": "delivery_2072",
+        "detail": "Delivery for ad_200 in scope_1161 ($685.71 spend)"
+      },
+      {
+        "source_id": "outcome-report_5236",
+        "detail": "Qualifying outcome snapshot for ad_200"
+      },
+      {
+        "source_id": "secondary-report_2125",
+        "detail": "Secondary metric snapshot for ad_200"
+      },
+      {
+        "source_id": "ad-limit_825",
+        "detail": "Active ad limit for ad_200 in scope_1161"
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "ad_201 achieved a lower CPO of $9.94 with an eligible return rate of 6.35%."
+      },
+      {
+        "source_id": "delivery_2073",
+        "detail": "Delivery for ad_201 in scope_1161 ($685.71 spend)"
+      },
+      {
+        "source_id": "outcome-report_5237",
+        "detail": "Qualifying outcome snapshot for ad_201"
+      },
+      {
+        "source_id": "secondary-report_2126",
+        "detail": "Secondary metric snapshot for ad_201"
+      },
+      {
+        "source_id": "ad-limit_826",
+        "detail": "Active ad limit for ad_201 in scope_1161"
+      },
+      {
+        "source_id": "delivery_2074",
+        "detail": "Ineligible scope delivery (ad_181 in scope_1162, count=108)"
+      },
+      {
+        "source_id": "ab-test_192",
+        "detail": "Completed A/B test ab-test_192 established arm_01 (ad_201) as the superior performer compared to ad_200."
+      },
+      {
+        "source_id": "video-segment_564",
+        "detail": "Segment 400-1679ms: 13555->10708 playbacks, 49 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_565",
+        "detail": "Segment 1679-3239ms: 10708->8404 playbacks, 82 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_566",
+        "detail": "Segment 3239-4400ms: 8404->7455 playbacks, 66 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_561",
+        "detail": "Segment 31700-33011ms: 14913->11781 playbacks, 47 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_562",
+        "detail": "Segment 33011-34610ms: 11781->9246 playbacks, 78 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_563",
+        "detail": "Segment 34610-35800ms: 9246->8202 playbacks, 63 CTA clicks"
+      }
+    ],
+    "rationale": "We can buy ad_201 for the California open-ear placement as established by completed trial ab-test_192, which achieved a cost per outcome of $9.94 and a secondary return rate of 6.35%. A proposed follow-up test is currently infeasible as the estimated cost of $300 exceeds our available test budget of $150. Therefore, rollout-ready creative ad_201 should be run today."
+  }
+}

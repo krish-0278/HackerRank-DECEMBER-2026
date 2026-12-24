@@ -1,0 +1,276 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "decision_deadline": "2026-06-04",
+  "retrieved_scope_ids": [
+    "scope_293",
+    "scope_294"
+  ],
+  "eligible_scope_ids": [
+    "scope_293",
+    "scope_294"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_293",
+        "limit_id": "ad-limit_19",
+        "requirement_summary": "Signed placement clearance for the current rollout."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_12",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store"
+      ],
+      "cta": "Install Now",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "starbucks app",
+        "mobile ordering"
+      ]
+    },
+    {
+      "ad_id": "ad_13",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A video featuring a smiling woman holding a green iced beverage in a plastic cup with a straw, transitioning to a scene of hands holding a smartphone and car keys outdoors. White text overlays include 'STARBUCKS REWARDS', '[FUNKY MUSIC]', 'Coffee', 'Coffee break? We've got you.', and 'Order ahead in the app'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Smiling woman holding a green iced Starbucks cup, with text 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Coffee' overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'Coffee break? We've'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Coffee break? We've got you.'"
+        },
+        {
+          "timestamp": "00:02.2",
+          "description": "Scene cuts to a person holding a smartphone and car keys outdoors in front of a natural background."
+        },
+        {
+          "timestamp": "00:02.8",
+          "description": "Text overlay 'Order ahead in the app' appears over the outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Continuation of outdoor phone scene with 'Order ahead in the app' text."
+        },
+        {
+          "timestamp": "00:03.2",
+          "description": "Continuation of outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Final frame of outdoor phone scene with text overlay."
+        }
+      ],
+      "detected_attributes": [
+        "green iced beverage",
+        "smartphone",
+        "car keys",
+        "outdoor setting",
+        "app promotion",
+        "English language"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_442",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 23,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 30,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 58
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_442",
+        "detail": "max_confirmed_outcomes budget $120, cutoff 2026-06-02, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_293",
+        "detail": "Seattle market scope evaluated under ad_13."
+      },
+      {
+        "source_id": "scope_294",
+        "detail": "Boston market scope evaluated under ad_12."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "ad_13 in scope_293 (Seattle) generates 23 confirmed outcomes with an 8.00% uninstall rate (4/50)."
+      },
+      {
+        "source_id": "delivery_759",
+        "detail": "Delivery for ad_13 in scope_293 ($105 spend)"
+      },
+      {
+        "source_id": "outcome-report_1517",
+        "detail": "Qualifying outcome snapshot for ad_13"
+      },
+      {
+        "source_id": "secondary-report_828",
+        "detail": "Secondary metric snapshot for ad_13"
+      },
+      {
+        "source_id": "ad-limit_19",
+        "detail": "Active ad limit for ad_13 in scope_293"
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "ad_12 in scope_294 (Boston) generates 18 confirmed outcomes with an 8.33% uninstall rate (4/48)."
+      },
+      {
+        "source_id": "delivery_760",
+        "detail": "Delivery for ad_12 in scope_294 ($105 spend)"
+      },
+      {
+        "source_id": "outcome-report_1519",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_829",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "delivery_761",
+        "detail": "Delivery for ad_12 in scope_293 ($105 spend)"
+      },
+      {
+        "source_id": "outcome-report_1521",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_830",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "video-segment_447",
+        "detail": "Segment 0-3000ms: 651->377 playbacks, 10 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_448",
+        "detail": "Segment 3000-4000ms: 377->331 playbacks, 20 CTA clicks"
+      }
+    ],
+    "rationale": "Funding ad_13 in Seattle ($62) and ad_12 in Boston ($58) utilizes the full $120 budget. Seattle ad_13 yields 23 confirmed outcomes with an 8.00% uninstall rate, while Boston ad_12 yields 18 confirmed outcomes with an 8.33% uninstall rate. Both meet the overall 10% secondary uninstall rate limit and the 12% per-market cap."
+  }
+}

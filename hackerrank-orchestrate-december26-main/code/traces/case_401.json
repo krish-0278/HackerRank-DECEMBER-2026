@@ -1,0 +1,228 @@
+{
+  "case_id": "case_401",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "decision_deadline": "2026-08-22",
+  "retrieved_scope_ids": [
+    "scope_1423",
+    "scope_1424"
+  ],
+  "eligible_scope_ids": [
+    "scope_1423",
+    "scope_1424"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_46",
+          "ad_47"
+        ],
+        "max_spend_usd": 120,
+        "effective_on": "2026-08-18"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_46",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning an AI factory?",
+        "Read the NVIDIA DGX guide",
+        "overview of the systems and infrastructure choices you’ll need to make"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A woman with long reddish-brown box braids and a black shirt is standing in a server room, opening or adjusting a large server rack unit with NVIDIA branding visible on the vertical handle. The server units are light-colored with a textured metallic finish, set against rows of dark server racks.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "server infrastructure",
+        "NVIDIA DGX",
+        "data center",
+        "AI factory",
+        "technology"
+      ]
+    },
+    {
+      "ad_id": "ad_47",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Sizing your next AI deployment?",
+        "Download the NVIDIA DGX guide",
+        "explore cost and capacity considerations for your infrastructure team"
+      ],
+      "cta": "Download",
+      "visual_summary": "A modern data center aisle with rows of server racks, light-colored raised flooring, and bright overhead lighting. The server racks feature distinct gold-toned front panels.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "data center",
+        "server racks",
+        "infrastructure",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_401",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 132
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "proposed_change": "Make the sizing guide audience more explicit as requested by the draft creative question.",
+        "source_id": "case_401"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "ad_copy",
+          "cta"
+        ],
+        "held_fixed": [
+          "objective"
+        ],
+        "decision_rule": "Test awaiting approval; do not reallocate active spend until approved."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_401",
+        "detail": "The shared cap is $120, with ad_46 allocated $70 and ad_47 allocated $50."
+      },
+      {
+        "source_id": "scope_1423",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1424",
+        "detail": "Eligible scope (West Coast, facebook_feed); cap 85"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Candidate ad variant in scope_1423"
+      },
+      {
+        "source_id": "delivery_2428",
+        "detail": "Delivery for ad_46 in scope_1423 ($434.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5092",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_2439",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad-limit_570",
+        "detail": "Active ad limit for ad_46 in scope_1423"
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Candidate ad variant in scope_1424"
+      },
+      {
+        "source_id": "delivery_2429",
+        "detail": "Delivery for ad_47 in scope_1424 ($434.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5094",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_2440",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "ad-limit_571",
+        "detail": "Active ad limit for ad_47 in scope_1424"
+      }
+    ],
+    "rationale": "With the updated budget cap of $120, rollout allocation is set at $70 for ad_46 and $50 for ad_47. The test comparing variants is currently awaiting approval and should not alter today's spend. Ad_46 achieves a lower cost per outcome of $4.52 compared to ad_47's $6.03, while both meet the secondary rule limit of <= 8%."
+  }
+}

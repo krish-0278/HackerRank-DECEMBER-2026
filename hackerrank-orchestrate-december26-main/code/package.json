@@ -1,0 +1,27 @@
+{
+  "name": "orchestrate-campaign-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "generate": "tsx src/cli.ts",
+    "diff:samples": "tsx src/utils/sample_diff.ts",
+    "evaluate": "tsx evaluation/main.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "csv-parse": "^5.6.0",
+    "ffmpeg-static": "^5.2.0",
+    "p-limit": "^6.2.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "case_id": "case_460",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "decision_deadline": "2026-06-23",
+  "retrieved_scope_ids": [
+    "scope_935",
+    "scope_936",
+    "scope_937"
+  ],
+  "eligible_scope_ids": [
+    "scope_935",
+    "scope_936"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_123",
+        "value_usd": 42,
+        "effective_on": null
+      },
+      {
+        "ad_id": "ad_124",
+        "value_usd": 42,
+        "effective_on": null
+      },
+      {
+        "ad_id": "ad_125",
+        "value_usd": 42,
+        "effective_on": null
+      },
+      {
+        "ad_id": "ad_126",
+        "value_usd": 42,
+        "effective_on": null
+      },
+      {
+        "ad_id": "ad_182",
+        "value_usd": 42,
+        "effective_on": null
+      }
+    ],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_460",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 10758.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 1092
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 6390.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 816
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 169,
+        "primary": {
+          "name": "net_value",
+          "value": 5844.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 338,
+        "primary": {
+          "name": "net_value",
+          "value": 12942.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_460",
+        "detail": "net_value budget $155, cutoff 2026-06-20, secondary coastal_collection_return_rate <= 8%"
+      },
+      {
+        "source_id": "scope_935",
+        "detail": "scope_935 is the active eligible scope allocated the full $155 budget."
+      },
+      {
+        "source_id": "scope_936",
+        "detail": "Eligible scope (New York, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_937",
+        "detail": "Ineligible scope (Massachusetts, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "ad_123 in scope_935 delivered $10,758.02 USD in net value with a 5.77% return rate."
+      },
+      {
+        "source_id": "delivery_1745",
+        "detail": "Delivery for ad_123 in scope_935 ($1253.98 spend)"
+      },
+      {
+        "source_id": "outcome-report_3668",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1814",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "ad_124 in scope_935 generated lower net value of $6,390.02 USD with a 4.41% return rate."
+      },
+      {
+        "source_id": "delivery_1746",
+        "detail": "Delivery for ad_124 in scope_935 ($1253.98 spend)"
+      },
+      {
+        "source_id": "outcome-report_3670",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_1815",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "delivery_1747",
+        "detail": "Delivery for ad_123 in scope_936 ($1253.98 spend)"
+      },
+      {
+        "source_id": "outcome-report_3672",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1816",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "delivery_1748",
+        "detail": "Delivery for ad_124 in scope_936 ($1253.98 spend)"
+      },
+      {
+        "source_id": "outcome-report_3674",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_1817",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "delivery_1750",
+        "detail": "Ineligible scope delivery (ad_124 in scope_937, count=442)"
+      }
+    ],
+    "rationale": "The next $155 spend is backed by ad_123 in scope_935, yielding the highest qualified net contribution of $10,758.02 USD while maintaining a return rate of 5.77% (under the 8% cap). The scope breakdown is critical here because scope_936 has a zero max spend limit, rendering its higher individual variant figures ineligible for allocation."
+  }
+}

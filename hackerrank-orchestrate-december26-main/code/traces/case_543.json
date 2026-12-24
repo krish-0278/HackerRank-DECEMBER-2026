@@ -1,0 +1,150 @@
+{
+  "case_id": "case_543",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "decision_deadline": "2026-11-23",
+  "retrieved_scope_ids": [
+    "scope_1003",
+    "scope_1004",
+    "scope_1005"
+  ],
+  "eligible_scope_ids": [
+    "scope_1003"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_543",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 976
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 533
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_543",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-20, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1003",
+        "detail": "Eligible scope (Hyderabad, app_acquisition); cap 120"
+      },
+      {
+        "source_id": "scope_1004",
+        "detail": "Ineligible scope (Hyderabad, app_acquisition); excluded from booking"
+      },
+      {
+        "source_id": "scope_1005",
+        "detail": "Ineligible scope (Pune, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Ad_85 is the most efficient choice with a $5.01 CPO, significantly lower than ad_86's $8.65 CPO."
+      },
+      {
+        "source_id": "delivery_1841",
+        "detail": "Delivery for ad_85 in scope_1003 ($761.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_3870",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_1910",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_1003"
+      },
+      {
+        "source_id": "delivery_1842",
+        "detail": "Delivery for ad_86 in scope_1003 ($761.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_3872",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1911",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "delivery_1846",
+        "detail": "Ineligible scope delivery (ad_86 in scope_1005, count=248)"
+      }
+    ],
+    "rationale": "The next spend should be allocated to ad_85, which delivers a $5.01 CPO compared to $8.65 for ad_86. The primary breakdown that matters is the cost per outcome, as both variants successfully meet the 10% first-order delivery failure rate threshold."
+  }
+}

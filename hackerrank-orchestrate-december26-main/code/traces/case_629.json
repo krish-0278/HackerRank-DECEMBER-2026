@@ -1,0 +1,150 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "decision_deadline": "2026-04-27",
+  "retrieved_scope_ids": [
+    "scope_1077",
+    "scope_1078"
+  ],
+  "eligible_scope_ids": [
+    "scope_1077",
+    "scope_1078"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_629",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 384
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_629",
+        "detail": "Total budget is $155 with an unallocated balance of $78."
+      },
+      {
+        "source_id": "scope_1077",
+        "detail": "Eligible scope (Greater London, instagram_stories); cap 120"
+      },
+      {
+        "source_id": "scope_1078",
+        "detail": "Eligible scope (West Midlands, instagram_stories); cap 130"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_1077"
+      },
+      {
+        "source_id": "delivery_1955",
+        "detail": "Delivery for ad_75 in scope_1077 ($290.96 spend)"
+      },
+      {
+        "source_id": "outcome-report_4109",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_2024",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad-limit_484",
+        "detail": "Ad variant ad_75 has a max spend limit of $0, rendering it ineligible for further spend."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_1078"
+      },
+      {
+        "source_id": "delivery_1956",
+        "detail": "Delivery for ad_76 in scope_1078 ($290.96 spend)"
+      },
+      {
+        "source_id": "outcome-report_4111",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_2025",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "ad-limit_486",
+        "detail": "Ad variant ad_76 has a max spend limit of $77, which is already fully allocated."
+      }
+    ],
+    "rationale": "There is no additional spend available for eligible Kangoo E-Tech test drives. While $78 remains unallocated in the total budget, all eligible ad variants (ad_75 and ad_76) have reached their respective spending caps or have zero capacity."
+  }
+}

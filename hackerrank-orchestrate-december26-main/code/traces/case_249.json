@@ -1,0 +1,334 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "decision_deadline": "2026-06-07",
+  "retrieved_scope_ids": [
+    "scope_792",
+    "scope_793",
+    "scope_794"
+  ],
+  "eligible_scope_ids": [
+    "scope_792"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Order-ahead message with visible working pickup-time selector",
+        "arm_media_cost_usd": 130,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-06-04",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_792",
+        "limit_id": "ad-limit_772",
+        "requirement_summary": "The played portion must fit the slot and show the order-ahead message."
+      },
+      {
+        "scope_id": "scope_792",
+        "limit_id": "ad-limit_771",
+        "requirement_summary": "The played portion must fit the slot and show the order-ahead message."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_192",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A video featuring a smiling woman holding a green iced beverage in a Starbucks cup. Text overlays read \"STARBUCKS REWARDS\" and \"Coffee break? We've got you.\" Subsequent frames show her holding a smartphone with car keys attached.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman smiling, holding a green iced beverage in a clear cup with the Starbucks logo; text overlay says 'STARBUCKS REWARDS' and 'Coffee'."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'Coffee break? We've'."
+        },
+        {
+          "timestamp": "00:01.0",
+          "description": "Text overlay updates to 'Coffee break? We've got you.'"
+        },
+        {
+          "timestamp": "00:02.2",
+          "description": "Close-up of a person holding a smartphone and a key fob outside, wearing a denim jacket."
+        }
+      ],
+      "detected_attributes": [
+        "green iced beverage",
+        "Starbucks Rewards",
+        "app ordering",
+        "smartphone",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_193",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store"
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A video ad featuring a smiling woman holding a green iced beverage in a plastic cup with the Starbucks logo, wearing a green mesh sweater and denim jacket. Text overlays state 'STARBUCKS REWARDS', 'Coffee', 'Coffee break? We've got you.', and 'Order ahead in the app'. She is also seen holding a smartphone with car keys attached.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman smiling and holding out a green iced drink with Starbucks logo; text overlay 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Coffee'."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'Coffee break? We've'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Coffee break? We've got you.'"
+        },
+        {
+          "timestamp": "00:02.2",
+          "description": "Shot shifts to woman holding a smartphone and car keys outdoors in a denim jacket."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Text overlay appears: 'Order ahead in the app'."
+        }
+      ],
+      "detected_attributes": [
+        "iced beverage",
+        "green color scheme",
+        "english",
+        "app interface",
+        "smartphone",
+        "lifestyle"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 260,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -260
+    }
+  ],
+  "output": {
+    "case_id": "case_249",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "CTA",
+        "proposed_change": "Test changing the CTA from 'Install Now' to 'Learn More' while keeping the currently approved copy and video assets fixed.",
+        "reference": "ad_192 vs ad_193",
+        "reason": "Arm 2 (ad_193) delivered a lower cost per outcome ($15.62 vs $21.19) while maintaining a safe secondary uninstall rate of 6.54%.",
+        "source_id": "ab-test_249"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_192, deliveries delivery_1531): $593.44 spend, 28 outcomes ($21.19 CPO), secondary 5.13% (16/312, passes <= 10%) | arm_02 (ad_193, deliveries delivery_1532): $593.44 spend, 38 outcomes ($15.62 CPO), secondary 6.54% (35/535, passes <= 10%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "Approved cue, audience, placement, offer, destination, and baseline copy."
+        ],
+        "decision_rule": "Run follow-up test only if budgeted and feasible.",
+        "estimated_cost_usd": 260,
+        "available_for_test_usd": 0,
+        "fits_budget": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_249",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-06-05, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_792",
+        "detail": "Eligible scope (Seattle, facebook_feed); cap 130"
+      },
+      {
+        "source_id": "scope_793",
+        "detail": "Ineligible scope (Seattle, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_794",
+        "detail": "Ineligible scope (Boston, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_192",
+        "detail": "Candidate ad variant in scope_792"
+      },
+      {
+        "source_id": "delivery_1531",
+        "detail": "Delivery for ad_192 in scope_792 ($593.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5218",
+        "detail": "Qualifying outcome snapshot for ad_192"
+      },
+      {
+        "source_id": "secondary-report_1600",
+        "detail": "Secondary metric snapshot for ad_192"
+      },
+      {
+        "source_id": "ad-limit_771",
+        "detail": "Active ad limit for ad_192 in scope_792"
+      },
+      {
+        "source_id": "ad_193",
+        "detail": "Candidate ad variant in scope_792"
+      },
+      {
+        "source_id": "delivery_1532",
+        "detail": "Delivery playback and delivery details confirm ad_193 performance in Seattle."
+      },
+      {
+        "source_id": "outcome-report_5219",
+        "detail": "Qualifying outcome snapshot for ad_193"
+      },
+      {
+        "source_id": "secondary-report_1601",
+        "detail": "Secondary metric snapshot for ad_193"
+      },
+      {
+        "source_id": "ad-limit_772",
+        "detail": "Active ad limit for ad_193 in scope_792"
+      },
+      {
+        "source_id": "delivery_1536",
+        "detail": "Ineligible scope delivery (ad_12 in scope_794, count=248)"
+      },
+      {
+        "source_id": "ab-test_249",
+        "detail": "Analyzed A/B test established that ad_193 achieved a $15.62 CPO with a 6.54% secondary uninstall rate compared to ad_192's $21.19 CPO."
+      },
+      {
+        "source_id": "video-segment_507",
+        "detail": "Segment 0-1247ms: 9931->7845 playbacks, 34 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_508",
+        "detail": "Segment 1247-2768ms: 7845->6157 playbacks, 57 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_509",
+        "detail": "Segment 2768-3900ms: 6157->5462 playbacks, 45 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_510",
+        "detail": "Segment 0-3201ms: 10505->8298 playbacks, 46 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_511",
+        "detail": "Segment 3201-7102ms: 8298->6513 playbacks, 78 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_512",
+        "detail": "Segment 7102-10005ms: 6513->5777 playbacks, 62 CTA clicks"
+      }
+    ],
+    "rationale": "Seattle should run ad_193 next as it achieved a superior cost per outcome of $15.62 with a 6.54% secondary uninstall rate, which complies with the 10% threshold. The comparison established that modifying the CTA and presentation details successfully improved outcomes. A follow-up test on the rollout-ready creative is currently infeasible given the available budget of $0 versus the $260 estimated cost."
+  }
+}

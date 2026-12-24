@@ -1,0 +1,152 @@
+{
+  "case_id": "case_226",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "decision_deadline": "2026-04-30",
+  "retrieved_scope_ids": [
+    "scope_433",
+    "scope_434"
+  ],
+  "eligible_scope_ids": [
+    "scope_433"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_226",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false,
+          "numerator": 95,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 68,
+          "denominator": 425
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the winning copy focusing on small fleets and test drive bookings, which achieved a compliant dealer no-show rate of 16%.",
+        "source_id": "case_226"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_226",
+        "detail": "ad_76 earns the $155 allocation with a confirmed cost per outcome of $5.71 and a dealer no-show rate of 16% (meeting the <=18% cap)."
+      },
+      {
+        "source_id": "scope_433",
+        "detail": "Eligible scope (Greater London, google_display); cap 155"
+      },
+      {
+        "source_id": "scope_434",
+        "detail": "Ineligible scope (West Midlands, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_433"
+      },
+      {
+        "source_id": "delivery_972",
+        "detail": "Delivery for ad_75 in scope_433 ($485.05 spend)"
+      },
+      {
+        "source_id": "outcome-report_1992",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_1041",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_433"
+      },
+      {
+        "source_id": "delivery_973",
+        "detail": "Delivery for ad_76 in scope_433 ($485.05 spend)"
+      },
+      {
+        "source_id": "outcome-report_1994",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_1042",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "delivery_974",
+        "detail": "Ineligible scope delivery (ad_75 in scope_434, count=140)"
+      }
+    ],
+    "rationale": "Ad variant ad_76 earns the next $155 allocation with a confirmed cost per outcome of $5.71 and a compliant dealer no-show rate of 16%. Ad_75 is ineligible due to failing the secondary limit with a 19% no-show rate."
+  }
+}

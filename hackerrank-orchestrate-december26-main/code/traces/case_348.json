@@ -1,0 +1,146 @@
+{
+  "case_id": "case_348",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "decision_deadline": "2026-05-15",
+  "retrieved_scope_ids": [
+    "scope_506"
+  ],
+  "eligible_scope_ids": [
+    "scope_506"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_506",
+        "limit_id": "ad-limit_105",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_348",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "spend_usd": 135.61,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "spend_usd": 135.61,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_348",
+        "detail": "Commitment of $150 budget for retained eligible Stack Leatherette orders in Mumbai."
+      },
+      {
+        "source_id": "scope_506",
+        "detail": "Ad variant ad_33 meets the 11 confirmed outcomes requirement with a confirmed CPO of $6.16 and an eligible return rate of 7.41%."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Candidate ad variant in scope_506"
+      },
+      {
+        "source_id": "delivery_1084",
+        "detail": "Delivery for ad_33 in scope_506 ($135.61 spend)"
+      },
+      {
+        "source_id": "outcome-report_2254",
+        "detail": "Qualifying outcome snapshot for ad_33"
+      },
+      {
+        "source_id": "secondary-report_1153",
+        "detail": "Secondary metric snapshot for ad_33"
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Candidate ad variant in scope_506"
+      },
+      {
+        "source_id": "delivery_1085",
+        "detail": "Delivery for ad_34 in scope_506 ($135.61 spend)"
+      },
+      {
+        "source_id": "outcome-report_2252",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_1154",
+        "detail": "Secondary metric snapshot for ad_34"
+      },
+      {
+        "source_id": "ad-limit_105",
+        "detail": "Active ad limit for ad_34 in scope_506"
+      }
+    ],
+    "rationale": "Ad variant ad_33 qualifies for the remaining $150 budget allocation in Mumbai, meeting the requirement of at least 11 confirmed outcomes with a cost per outcome of $6.16 and a return rate of 7.41%."
+  }
+}

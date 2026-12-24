@@ -1,0 +1,158 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "decision_deadline": "2026-07-07",
+  "retrieved_scope_ids": [
+    "scope_649",
+    "scope_650"
+  ],
+  "eligible_scope_ids": [
+    "scope_649"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_81",
+        "scope_id": "scope_649",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_82",
+        "scope_id": "scope_649",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_626",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_626",
+        "detail": "net_value budget $160, cutoff 2026-07-03, secondary substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_649",
+        "detail": "Both ad_81 and ad_82 are currently ineligible due to unavailable primary net_value metrics."
+      },
+      {
+        "source_id": "scope_650",
+        "detail": "Ineligible scope (Monterrey, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Candidate ad variant in scope_649"
+      },
+      {
+        "source_id": "delivery_1304",
+        "detail": "Delivery for ad_81 in scope_649 ($589.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_2748",
+        "detail": "Qualifying outcome snapshot for ad_81"
+      },
+      {
+        "source_id": "secondary-report_1373",
+        "detail": "Secondary metric snapshot for ad_81"
+      },
+      {
+        "source_id": "ad-limit_758",
+        "detail": "Active ad limit for ad_81 in scope_649"
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Candidate ad variant in scope_649"
+      },
+      {
+        "source_id": "delivery_1305",
+        "detail": "Delivery for ad_82 in scope_649 ($589.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_2747",
+        "detail": "Qualifying outcome snapshot for ad_82"
+      },
+      {
+        "source_id": "secondary-report_1374",
+        "detail": "Secondary metric snapshot for ad_82"
+      },
+      {
+        "source_id": "ad-limit_760",
+        "detail": "Active ad limit for ad_82 in scope_649"
+      },
+      {
+        "source_id": "delivery_1306",
+        "detail": "Ineligible scope delivery (ad_81 in scope_650, count=216)"
+      }
+    ],
+    "rationale": "Both candidate placements (ad_81 and ad_82) are currently ineligible because their primary net_value metrics are unavailable. Consequently, the $160 budget remains unallocated to avoid breaching the objective of positive net value."
+  }
+}

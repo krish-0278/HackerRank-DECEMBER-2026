@@ -1,0 +1,203 @@
+{
+  "case_id": "case_444",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "decision_deadline": "2026-11-21",
+  "retrieved_scope_ids": [
+    "scope_925",
+    "scope_926"
+  ],
+  "eligible_scope_ids": [
+    "scope_925",
+    "scope_926"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_444",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_926"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "spend_usd": 562.73,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 756
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "spend_usd": 562.73,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 91,
+          "denominator": 1190
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_926"
+        },
+        "spend_usd": 597.94,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 567
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate introductory user framing similar to ad_85 to drive higher outcome conversions.",
+        "reference": "ad_85 copy",
+        "reason": "ad_85 achieved a lower cost per outcome ($3.83) in Hyderabad compared to ad_86 ($5.36).",
+        "source_id": "ad_85"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_444",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-18, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_925",
+        "detail": "ad_85 in Hyderabad (scope_925) achieved a cost per outcome of $3.83 with a failure rate of 7.65%."
+      },
+      {
+        "source_id": "scope_926",
+        "detail": "ad_86 in Pune (scope_926) achieved a cost per outcome of $7.12 with a failure rate of 7.41%."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_925"
+      },
+      {
+        "source_id": "delivery_1727",
+        "detail": "Delivery for ad_86 in scope_925 ($562.73 spend)"
+      },
+      {
+        "source_id": "outcome-report_3630",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1796",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "ad-limit_350",
+        "detail": "Active ad limit for ad_86 in scope_925"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_925"
+      },
+      {
+        "source_id": "delivery_1728",
+        "detail": "Delivery for ad_85 in scope_925 ($562.73 spend)"
+      },
+      {
+        "source_id": "outcome-report_3632",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_1797",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad-limit_351",
+        "detail": "Active ad limit for ad_85 in scope_925"
+      },
+      {
+        "source_id": "delivery_1729",
+        "detail": "Delivery for ad_86 in scope_926 ($597.94 spend)"
+      },
+      {
+        "source_id": "outcome-report_3634",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1798",
+        "detail": "Secondary metric snapshot for ad_86"
+      }
+    ],
+    "rationale": "We should fund ad_85 in Hyderabad (scope_925) with $85 total ($60 deterministic allocation plus the remaining $25 unallocated budget) because it yields the lowest cost per outcome ($3.83) while satisfying the delivery failure rate cap (7.65% <= 10%). Additionally, ad_86 in Pune (scope_926) is funded with its $35 allocation as it satisfies all secondary constraints."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "case_id": "case_177",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieved_scope_ids": [
+    "scope_408"
+  ],
+  "eligible_scope_ids": [
+    "scope_408"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_51",
+        "value_usd": 26,
+        "effective_on": null
+      }
+    ],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_177",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "net_value",
+          "value": 452.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 218.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_177",
+        "detail": "net_value budget $125, cutoff 2026-12-16, secondary late_gift_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_408",
+        "detail": "Confirmed net value of $452.32 for ad_50 with a late gift delivery rate of 6.06% (6 numerator out of 99 denominator)."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_408"
+      },
+      {
+        "source_id": "delivery_935",
+        "detail": "Delivery for ad_50 in scope_408 ($119.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_1911",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1004",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_408"
+      },
+      {
+        "source_id": "delivery_936",
+        "detail": "Delivery for ad_51 in scope_408 ($119.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_1909",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1005",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "ad-limit_89",
+        "detail": "Active ad limit for ad_51 in scope_408"
+      }
+    ],
+    "rationale": "Yes, we can commit the last $125 today to ad_50 in scope_408 as it generates $452.32 in net value and satisfies the secondary rule with a late gift delivery rate of 6.06%. Ad_50 comfortably exceeds the requirement of at least 11 confirmed outcomes, making it the optimal choice before the booking deadline."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "decision_deadline": "2026-12-14",
+  "retrieved_scope_ids": [
+    "scope_1000",
+    "scope_998",
+    "scope_999"
+  ],
+  "eligible_scope_ids": [
+    "scope_998",
+    "scope_999"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_538",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_538",
+        "detail": "Ad_23 in scope_999 achieved the lowest CPO of $3.18 with a 3.51% rejection rate."
+      },
+      {
+        "source_id": "scope_998",
+        "detail": "Eligible scope (Greater London, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_999",
+        "detail": "Eligible scope (Greater London, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_1000",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Candidate ad variant in scope_998"
+      },
+      {
+        "source_id": "delivery_1832",
+        "detail": "Delivery for ad_21 in scope_998 ($533.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_3851",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_1901",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Candidate ad variant in scope_998"
+      },
+      {
+        "source_id": "delivery_1833",
+        "detail": "Delivery for ad_23 in scope_998 ($533.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_3853",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1902",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "delivery_1834",
+        "detail": "Delivery for ad_21 in scope_999 ($533.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_3855",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_1903",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "delivery_1835",
+        "detail": "Delivery for ad_23 in scope_999 ($533.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_3857",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1904",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "delivery_1837",
+        "detail": "Ineligible scope delivery (ad_23 in scope_1000, count=232)"
+      }
+    ],
+    "rationale": "Ad_23 in scope_999 is the most efficient option, delivering a $3.18 CPO. This breakdown is critical as it demonstrates the lowest cost per outcome while remaining well within the 8% rejection rate limit."
+  }
+}

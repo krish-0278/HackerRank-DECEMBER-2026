@@ -1,0 +1,147 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieved_scope_ids": [
+    "scope_453"
+  ],
+  "eligible_scope_ids": [
+    "scope_453"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_68",
+        "scope_id": "scope_453",
+        "quote_usd": 72,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_253",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_253",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-12-16, secondary stock_related_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_453",
+        "detail": "Greater London scope allocated $145 to ad variant ad_67."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "ad_67 achieved a confirmed cost per outcome of $4.75 and a stock-related cancellation rate of 6.25%, meeting the requirement of <=8% with 96 outcomes."
+      },
+      {
+        "source_id": "delivery_1003",
+        "detail": "Delivery for ad_67 in scope_453 ($104.45 spend)"
+      },
+      {
+        "source_id": "outcome-report_2066",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_1072",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_453"
+      },
+      {
+        "source_id": "delivery_1004",
+        "detail": "Delivery for ad_68 in scope_453 ($104.45 spend)"
+      },
+      {
+        "source_id": "outcome-report_2064",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1073",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "ad-limit_96",
+        "detail": "Active ad limit for ad_68 in scope_453"
+      }
+    ],
+    "rationale": "Yes, we can commit the last $145 today to ad variant ad_67 in Greater London because it meets all criteria with a confirmed cost per outcome of $4.75 and a stock-related cancellation rate of 6.25% (well under the 8% limit across 96 denominator outcomes)."
+  }
+}

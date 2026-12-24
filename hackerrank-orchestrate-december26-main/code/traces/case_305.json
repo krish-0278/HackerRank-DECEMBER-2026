@@ -1,0 +1,246 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "decision_deadline": "2026-02-01",
+  "retrieved_scope_ids": [
+    "scope_1229",
+    "scope_1230"
+  ],
+  "eligible_scope_ids": [
+    "scope_1229"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1229",
+        "limit_id": "ad-limit_892",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA."
+      },
+      {
+        "scope_id": "scope_1229",
+        "limit_id": "ad-limit_891",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA."
+      },
+      {
+        "scope_id": "scope_1229",
+        "limit_id": "ad-limit_889",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers."
+      },
+      {
+        "scope_id": "scope_1229",
+        "limit_id": "ad-limit_887",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_212",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your dresser model",
+        "request IKEA’s free wall-anchoring kit"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A woman stands next to a tilted white dresser with multiple drawers open, pointing at it with a warning gesture. The dresser has items on top including a lamp, photo frame, and decorative objects, while the drawers contain clothes, toys, and textiles. The woman wears a red cardigan over a floral top and dark pants.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white dresser",
+        "safety campaign",
+        "english",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_213",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your dresser model",
+        "IKEA’s free wall-anchoring kit"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An adult woman wearing a red cardigan and dark pants stands with arms crossed, holding a cordless drill. In the background, a young child plays with colorful blocks on the floor near a white dresser and a lit lamp on a surface. Text overlay at the top reads: \"Anchoring furniture keeps homes safer\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "english",
+        "still image",
+        "family context",
+        "safety kit",
+        "furniture anchoring"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_305",
+    "allocations_json": [],
+    "unallocated_budget_usd": 120,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "visual",
+        "proposed_change": "Keep the family context image showing an adult woman holding a cordless drill with a child playing near a white dresser and text overlay 'Anchoring furniture keeps homes safer'.",
+        "reference": "ad_213",
+        "reason": "Achieved a lower cost per outcome of $14.07 compared to ad_212.",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_213, deliveries delivery_2166): $689.43 spend, 49 outcomes ($14.07 CPO), secondary 8.82% (42/476, passes <= 12%) | arm_02 (ad_212, deliveries delivery_2167): $689.43 spend, 36 outcomes ($19.15 CPO), secondary 9.8% (35/357, passes <= 12%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control",
+          "treatment"
+        ],
+        "varied": [
+          "Add a prominent warning banner highlighting specific dresser model verification steps."
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA."
+        ],
+        "decision_rule": "Deploy treatment if kit eligibility rejection rate decreases below 8.0% without increasing cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_305",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-01-29, secondary kit_eligibility_rejection_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1229",
+        "detail": "Eligible scope (New York City, google_display); cap 120"
+      },
+      {
+        "source_id": "scope_1230",
+        "detail": "Ineligible scope (Chicago, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Candidate ad variant in scope_1229"
+      },
+      {
+        "source_id": "delivery_2166",
+        "detail": "Delivery for ad_213 in scope_1229 ($689.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_5258",
+        "detail": "Qualifying outcome snapshot for ad_213"
+      },
+      {
+        "source_id": "secondary-report_2206",
+        "detail": "Secondary metric snapshot for ad_213"
+      },
+      {
+        "source_id": "ad-limit_891",
+        "detail": "Active ad limit for ad_213 in scope_1229"
+      },
+      {
+        "source_id": "ad_212",
+        "detail": "Candidate ad variant in scope_1229"
+      },
+      {
+        "source_id": "delivery_2167",
+        "detail": "Delivery for ad_212 in scope_1229 ($689.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_5259",
+        "detail": "Qualifying outcome snapshot for ad_212"
+      },
+      {
+        "source_id": "secondary-report_2207",
+        "detail": "Secondary metric snapshot for ad_212"
+      },
+      {
+        "source_id": "ad-limit_892",
+        "detail": "Active ad limit for ad_212 in scope_1229"
+      },
+      {
+        "source_id": "delivery_2168",
+        "detail": "Ineligible scope delivery (ad_02 in scope_1230, count=161)"
+      },
+      {
+        "source_id": "ab-test_305",
+        "detail": "Analyzed test showed ad_213 outperformed ad_212 with a $14.07 CPO and 8.82% kit eligibility rejection rate."
+      }
+    ],
+    "rationale": "The analyzed A/B test (ab-test_305) supports that ad_213 delivered superior performance with a $14.07 cost per outcome and an 8.82% rejection rate (42/476) compared to ad_212's $19.15 CPO. Ad_213 can go live today, utilizing the visual featuring an adult woman with a cordless drill and the text overlay 'Anchoring furniture keeps homes safer'. A follow-up A/B test is proposed to test an added warning banner on the rollout-ready creative."
+  }
+}

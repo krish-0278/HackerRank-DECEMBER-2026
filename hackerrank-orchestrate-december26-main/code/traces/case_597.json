@@ -1,0 +1,140 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieved_scope_ids": [
+    "scope_642"
+  ],
+  "eligible_scope_ids": [
+    "scope_642"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_597",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "spend_usd": 87.76,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": null,
+          "unit": "outcomes",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 135
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "spend_usd": 87.76,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 12,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 113
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_597",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-16, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_642",
+        "detail": "Ad_11 is the only proven option with 12 confirmed outcomes and a late_gift_fulfillment_rate of 3.54%, which is below the 6% limit."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_642"
+      },
+      {
+        "source_id": "delivery_1293",
+        "detail": "Delivery for ad_09 in scope_642 ($87.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_2720",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_1362",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_642"
+      },
+      {
+        "source_id": "delivery_1294",
+        "detail": "Delivery for ad_11 in scope_642 ($87.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_2719",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1363",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "ad-limit_125",
+        "detail": "Active ad limit for ad_11 in scope_642"
+      }
+    ],
+    "rationale": "Ad_11 is the only candidate that meets the requirement of at least 10 confirmed outcomes. Given the budget constraints and the need for proven performance, the remaining funds should be allocated to ad_11."
+  }
+}

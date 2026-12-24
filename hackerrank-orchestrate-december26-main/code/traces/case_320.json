@@ -1,0 +1,384 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "decision_deadline": "2026-07-17",
+  "retrieved_scope_ids": [
+    "scope_1407",
+    "scope_1408"
+  ],
+  "eligible_scope_ids": [
+    "scope_1407",
+    "scope_1408"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_117",
+        "scope_id": "scope_1407",
+        "quote_usd": 150,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_118",
+        "scope_id": "scope_1408",
+        "quote_usd": 85,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_117",
+        "scope_id": "scope_1407",
+        "quote_usd": 55,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_117",
+        "scope_id": "scope_1407",
+        "quote_usd": 70,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_117",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what open-ear clips look like on?",
+        "Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 43-second video featuring two women on a trip together, visiting an airport, driving at night, dancing in a restaurant, hanging out in a hotel room, and attending an outdoor concert/event featuring JBL branding.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman with curly hair walking through a bright airport terminal."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks in the airport."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging happily indoors."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Interior view from a car driving at night through a lit bridge/tunnel."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "The women dancing inside a room with patterned floral wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "One woman sitting on a hotel bed wearing a green and yellow Brazil crop top."
+        },
+        {
+          "timestamp": "00:22",
+          "description": "A photo of the two women posing in front of fireworks with a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "An outdoor daytime event with a DJ and a red JBL branded canopy tent."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway"
+      ]
+    },
+    {
+      "ad_id": "ad_118",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Heading out for a walk or a workout?",
+        "See how JBL Soundgear Clips sit on the ear in an everyday setting."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "Two women in workout attire featuring activewear, outdoor walking settings, and indoor room settings. The video demonstrates the JBL Soundgear Clips being worn on the ears during daily routines and workouts.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walking outside talking to the camera wearing activewear and JBL ear clips."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Continuing outdoor walking shot with text overlay about signing up for a 5K."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Walking down a residential suburban street with trees and houses in the background."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Close-up profile of the woman walking under sunny skies."
+        },
+        {
+          "timestamp": "00:09.5",
+          "description": "Indoor shot in a bedroom setting with two women talking and gesturing."
+        },
+        {
+          "timestamp": "00:18.5",
+          "description": "Both women indoors showcasing the product case and discussing workouts."
+        },
+        {
+          "timestamp": "00:27.5",
+          "description": "Cut back to outdoor running/walking scene with energetic movement."
+        },
+        {
+          "timestamp": "00:36.5",
+          "description": "First-person perspective walking a small dog on a sidewalk."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: blue/black",
+        "opening_shot: outdoor",
+        "ui_element: text overlay"
+      ]
+    },
+    {
+      "ad_id": "ad_121",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Long distance sisters",
+        "saying yes to any excuse to be together",
+        "Grateful she’s always down for the adventure"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A video ad showing two sisters meeting at an airport, embracing, driving at night, dancing in a patterned room, relaxing in a hotel room, attending a fireworks show, and enjoying an outdoor party with JBL branding.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman with curly hair excitedly runs through a brightly lit airport terminal."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The woman continues running and smiling towards the camera inside the terminal."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two sisters embrace tightly in a warm airport reunion hug."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Interior view from a car driving at night across a bridge."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "The sisters dancing in a room with vibrant pink floral patterned wallpaper and an open door to the outside."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "One sister sitting on a hotel bed wearing a Brazil crop top, reacting playfully."
+        },
+        {
+          "timestamp": "00:22.0",
+          "description": "A photo or frame showing the two sisters posing together in front of a colorful fireworks display, with a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "An outdoor daytime party or DJ set featuring a crowd of people and a red JBL branded canopy tent."
+        }
+      ],
+      "detected_attributes": [
+        "product: Soundgear Clips",
+        "brand: JBL",
+        "setting: Airport, travel, vacation, outdoor party",
+        "people: Two sisters",
+        "opening_shot: Airport terminal running"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_320",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 155
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 65,
+          "denominator": 435
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "element": "opening_shot",
+        "proposed_change": "Show the ear fit in the opening shot while holding the use case fixed.",
+        "reference": "ad_118",
+        "reason": "Addresses whether showing the ear fit first impacts retained Soundgear Clips orders.",
+        "source_id": "ad_118"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_320",
+        "detail": "Current rollout allocation is $55 for ad_117 in California (scope_1407) and $85 for ad_118 in Florida (scope_1408), with $10 unallocated."
+      },
+      {
+        "source_id": "scope_1407",
+        "detail": "Eligible scope (California, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_1408",
+        "detail": "Eligible scope (Florida, instagram_feed); cap 130"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "ad_117 achieves a cost per outcome of $3.18 USD and a return rate of 6.45%."
+      },
+      {
+        "source_id": "delivery_2410",
+        "detail": "Delivery for ad_117 in scope_1407 ($349.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_5056",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_2421",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad-limit_538",
+        "detail": "Active ad limit for ad_117 in scope_1407"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "ad_118 achieves a cost per outcome of $4.66 USD and a return rate of 6.67%."
+      },
+      {
+        "source_id": "delivery_2411",
+        "detail": "Delivery for ad_118 in scope_1408 ($349.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_5058",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_2422",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "ad-limit_539",
+        "detail": "Active ad limit for ad_118 in scope_1408"
+      },
+      {
+        "source_id": "ad_121",
+        "detail": "Candidate ad variant in scope_1407"
+      },
+      {
+        "source_id": "delivery_2412",
+        "detail": "Delivery for ad_121 in scope_1407 ($349.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_5060",
+        "detail": "Qualifying outcome snapshot for ad_121"
+      },
+      {
+        "source_id": "secondary-report_2423",
+        "detail": "Secondary metric snapshot for ad_121"
+      }
+    ],
+    "rationale": "The budget of $150 is split with $55 to ad_117 in California (scope_1407) and $85 to ad_118 in Florida (scope_1408), leaving $10 unallocated. The proposed creative comparison is awaiting approval, so it should not alter today's spend."
+  }
+}

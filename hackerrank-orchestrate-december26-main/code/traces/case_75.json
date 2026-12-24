@@ -1,0 +1,213 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "decision_deadline": "2026-01-19",
+  "retrieved_scope_ids": [
+    "scope_1102",
+    "scope_1103"
+  ],
+  "eligible_scope_ids": [
+    "scope_1102"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1102",
+        "limit_id": "ad-limit_641",
+        "requirement_summary": "Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "scope_id": "scope_1102",
+        "limit_id": "ad-limit_638",
+        "requirement_summary": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "scope_id": "scope_1102",
+        "limit_id": "ad-limit_640",
+        "requirement_summary": "The first quote was for the connected-provider demo slot with a direct demo action."
+      },
+      {
+        "scope_id": "scope_1102",
+        "limit_id": "ad-limit_637",
+        "requirement_summary": "The first quote was for the connected-provider demo slot with a direct demo action."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_54",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Need to know which teams own your AI spend?",
+        "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A still image with a blurred gradient green background. White text overlays at the top read \"AI costs. Clearer ownership.\" and \"See spend by team, project or key where available.\". The Ramp logo appears in the top left. In the lower portion, a white UI dashboard card displays \"$884K spent this week\" and a progress bar for \"Claude Opus 4.6\" showing \"$598,400\". Two floating white cards overlap the main card: one showing \"Opus 4.6 Highest spend\" and the other showing \"984M Total tokens consumed\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "dashboard UI",
+        "finance software",
+        "green gradient background",
+        "Ramp branding",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_55",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management",
+        "Explore it in a demo"
+      ],
+      "cta": "Request a demo",
+      "visual_summary": "An ad image showing the Ramp logo and text overlays reading 'AI spend changed. Know why.' and 'Trace changes by provider and model.' Below, a dashboard UI overlay shows 'AI token spend', 'Total spend', 'Price per million tokens', and floating cards for 'Cursor' and '2.46B Output tokens' against a green blurred background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "dashboard UI",
+        "financial software",
+        "AI spend management",
+        "green background",
+        "ramp logo"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_75",
+    "allocations_json": [],
+    "unallocated_budget_usd": 130,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "CTA and Ad Copy",
+        "proposed_change": "Use variant ad_55 which achieved a confirmed cost per outcome of $12.58 and a qualified demo no-show rate of 16.98%, meeting the secondary limit.",
+        "reference": "ad_55",
+        "reason": "Meets all secondary rules and delivers the required demo outcomes.",
+        "source_id": "scope_1102"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_75",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-01-15, secondary qualified_demo_no_show_rate <= 20%"
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Ad variant ad_55 achieved $12.58 CPO and a 16.98% qualified demo no-show rate."
+      },
+      {
+        "source_id": "scope_1103",
+        "detail": "Ineligible scope (West Coast, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Candidate ad variant in scope_1102"
+      },
+      {
+        "source_id": "delivery_1989",
+        "detail": "Delivery for ad_54 in scope_1102 ($503.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_4180",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_2053",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Active ad limit for ad_54 in scope_1102"
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Candidate ad variant in scope_1102"
+      },
+      {
+        "source_id": "delivery_1990",
+        "detail": "Delivery for ad_55 in scope_1102 ($503.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_4182",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_2054",
+        "detail": "Secondary metric snapshot for ad_55"
+      },
+      {
+        "source_id": "ad-limit_641",
+        "detail": "Active ad limit for ad_55 in scope_1102"
+      },
+      {
+        "source_id": "delivery_1991",
+        "detail": "Ineligible scope delivery (ad_161 in scope_1103, count=70)"
+      }
+    ],
+    "rationale": "For the Northeast Ramp account, ad variant ad_55 is selected with a cost per outcome of $12.58 and a 16.98% no-show rate, which successfully satisfies the secondary rule limit of 20%. The visual cue of the dashboard UI and green gradient background must survive any refresh."
+  }
+}

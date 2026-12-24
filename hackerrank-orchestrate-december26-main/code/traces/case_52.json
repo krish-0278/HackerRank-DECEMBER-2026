@@ -1,0 +1,221 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "decision_deadline": "2026-05-24",
+  "retrieved_scope_ids": [
+    "scope_191",
+    "scope_192",
+    "scope_193"
+  ],
+  "eligible_scope_ids": [
+    "scope_191"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_191",
+        "limit_id": "ad-limit_704",
+        "requirement_summary": "Only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded."
+      },
+      {
+        "scope_id": "scope_191",
+        "limit_id": "ad-limit_703",
+        "requirement_summary": "Only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_167",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Visit the Panchvati parlour in Nashik for this campaign.",
+        "In Panchvati, Nashik?",
+        "Visit the Amul Scooping Parlour and pick a flavour at the counter."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A still image showing the storefront and interior of an Amul Scooping Parlour with blue and orange branding, text overlays reading 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.', and address details at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "brand storefront",
+        "ice cream parlour",
+        "en",
+        "location-based",
+        "blue and orange color scheme"
+      ]
+    },
+    {
+      "ad_id": "ad_71",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "In Panchvati, Nashik?",
+        "Visit the Amul Scooping Parlour",
+        "pick a flavour at the counter"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An image showing the exterior and interior view of an Amul Ice-cream Parlour. The top shows the Amul logo and store storefront with glass windows, inside seating with orange armchairs and small tables. The lower half has a solid blue background with white text reading 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and an address at the bottom. Various icons of ice cream cups and popsicles are scattered around in pink, purple, and orange circles.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "ice cream parlour",
+        "storefront",
+        "english",
+        "still image",
+        "location-based"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_52",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 180
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+        ],
+        "finding": "arm_01 (ad_71, deliveries delivery_621): $352.23 spend, 48 outcomes ($7.34 CPO), secondary 9.17% (30/327, passes <= 10%) | arm_02 (ad_167, deliveries delivery_622,delivery_623): $352.23 spend, 81 outcomes ($4.35 CPO), secondary 8.41% (27/321, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_52",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-05-22, secondary invalid_campaign_code_rate <= 10%"
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible scope (Nashik, facebook_feed); cap 150"
+      },
+      {
+        "source_id": "scope_192",
+        "detail": "Ineligible scope (Parbhani, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_193",
+        "detail": "Ineligible scope (Nashik, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Candidate ad variant in scope_191"
+      },
+      {
+        "source_id": "delivery_621",
+        "detail": "Delivery for ad_71 in scope_191 ($352.23 spend)"
+      },
+      {
+        "source_id": "outcome-report_1298",
+        "detail": "Qualifying outcome snapshot for ad_71"
+      },
+      {
+        "source_id": "secondary-report_714",
+        "detail": "Invalid campaign code rates remain within the required <= 10% threshold across arms."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Active ad limit for ad_71 in scope_191"
+      },
+      {
+        "source_id": "ad_167",
+        "detail": "Candidate ad variant in scope_191"
+      },
+      {
+        "source_id": "delivery_622",
+        "detail": "Delivery for ad_167 in scope_191 ($211.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_1300",
+        "detail": "Qualifying outcome snapshot for ad_167"
+      },
+      {
+        "source_id": "secondary-report_715",
+        "detail": "Secondary metric snapshot for ad_167"
+      },
+      {
+        "source_id": "ad-limit_704",
+        "detail": "Active ad limit for ad_167 in scope_191"
+      },
+      {
+        "source_id": "delivery_624",
+        "detail": "Ineligible scope delivery (ad_72 in scope_192, count=96)"
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Analyzed test comparing ad_71 and ad_167 in Nashik showing favorable dashboard performance for the treatment arm."
+      }
+    ],
+    "rationale": "The Nashik receipt pilot comparison shows arm_02 (ad_167) achieving 81 outcomes at a $4.35 CPO compared to arm_01 (ad_71) at $7.34 CPO, both passing the invalid campaign code rate limit of <= 10%. With a $150 budget reserved for the new opening line, the treatment variant demonstrates superior dashboard metrics while maintaining compliance."
+  }
+}

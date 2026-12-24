@@ -1,0 +1,231 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "decision_deadline": "2026-04-26",
+  "retrieved_scope_ids": [
+    "scope_317",
+    "scope_318"
+  ],
+  "eligible_scope_ids": [
+    "scope_317",
+    "scope_318"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "request_test",
+        "arm_media_cost_usd": 28,
+        "setup_fee_usd": 0
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 56,
+      "available_for_test_usd": 41,
+      "fits_budget": false,
+      "budget_margin_usd": -15
+    }
+  ],
+  "output": {
+    "case_id": "case_490",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 41,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 46
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false,
+          "numerator": 12,
+          "denominator": 58
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "CTA",
+        "proposed_change": "Update CTA to 'Book Your Test Drive' to provide a more explicit booking cue for small-fleet buyers.",
+        "reason": "The current CTA is generic; a more direct cue may improve conversion clarity for business users.",
+        "source_id": "case_490"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_76 (Control)",
+          "ad_76 (Test - Clearer Booking Cue)"
+        ],
+        "varied": [
+          "CTA text"
+        ],
+        "held_fixed": [
+          "Region",
+          "Targeting"
+        ],
+        "decision_rule": "Switch to the new CTA if the cost_per_outcome decreases by at least 5% while maintaining a dealer_no_show_rate below 18%.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 41,
+        "fits_budget": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_490",
+        "detail": "cost_per_outcome budget $204, cutoff 2026-04-22, secondary dealer_no_show_rate <= 18%"
+      },
+      {
+        "source_id": "scope_317",
+        "detail": "Greater London rollout is confirmed with a cost_per_outcome of 4.52 USD and a no-show rate of 16%."
+      },
+      {
+        "source_id": "scope_318",
+        "detail": "West Midlands rollout is confirmed with a cost_per_outcome of 6.50 USD and a no-show rate of 15.22%."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_317"
+      },
+      {
+        "source_id": "delivery_795",
+        "detail": "Delivery for ad_75 in scope_317 ($104 spend)"
+      },
+      {
+        "source_id": "outcome-report_1589",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_864",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad-limit_55",
+        "detail": "Active ad limit for ad_75 in scope_317"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_318"
+      },
+      {
+        "source_id": "delivery_796",
+        "detail": "Delivery for ad_76 in scope_318 ($104 spend)"
+      },
+      {
+        "source_id": "outcome-report_1591",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_865",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "delivery_797",
+        "detail": "Delivery for ad_76 in scope_317 ($104 spend)"
+      },
+      {
+        "source_id": "outcome-report_1593",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_866",
+        "detail": "Secondary metric snapshot for ad_76"
+      }
+    ],
+    "rationale": "The Greater London and West Midlands rollouts are fully funded and meet the secondary rule for no-show rates. A proposed test in Greater London is currently infeasible as the estimated cost of $56 exceeds the remaining $41 budget. The test requires at least $28 per arm to be statistically valid."
+  }
+}

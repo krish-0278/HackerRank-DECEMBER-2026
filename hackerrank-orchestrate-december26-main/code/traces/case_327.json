@@ -1,0 +1,154 @@
+{
+  "case_id": "case_327",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "decision_deadline": "2026-11-20",
+  "retrieved_scope_ids": [
+    "scope_492"
+  ],
+  "eligible_scope_ids": [
+    "scope_492"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_86",
+        "scope_id": "scope_492",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_327",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 113
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 73
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "element": "ad_copy",
+        "proposed_change": "Highlight home and first-order offers clearly with PIN code verification.",
+        "source_id": "scope_492"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_327",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-17, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_492",
+        "detail": "Variant ad_86 achieved a confirmed cost per outcome of $6.33 with a 8.22% first-order delivery failure rate."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_492"
+      },
+      {
+        "source_id": "delivery_1064",
+        "detail": "Delivery for ad_85 in scope_492 ($82.23 spend)"
+      },
+      {
+        "source_id": "outcome-report_2206",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_1133",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_492"
+      },
+      {
+        "source_id": "delivery_1065",
+        "detail": "Delivery for ad_86 in scope_492 ($82.23 spend)"
+      },
+      {
+        "source_id": "outcome-report_2205",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1134",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "ad-limit_104",
+        "detail": "Active ad limit for ad_86 in scope_492"
+      }
+    ],
+    "rationale": "We can commit the last $120 today by allocating the remaining $60 to proven variant ad_86 in scope_492, which meets our secondary rule with an 8.22% failure rate. Variant ad_85 remains pending with no positive qualifying outcomes."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "case_id": "case_70",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "decision_deadline": "2026-09-26",
+  "retrieved_scope_ids": [
+    "scope_351"
+  ],
+  "eligible_scope_ids": [
+    "scope_351"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_351",
+        "limit_id": "ad-limit_73",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_70",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 38
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 39
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_70",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-09-23, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_351",
+        "detail": "Ad ad_92 achieved a confirmed cost per outcome of $4.18 with 3 outcomes, while ad_93 achieved $7.95 with 3 outcomes."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_351"
+      },
+      {
+        "source_id": "delivery_846",
+        "detail": "Delivery for ad_92 in scope_351 ($79.45 spend)"
+      },
+      {
+        "source_id": "outcome-report_1703",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_915",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_351"
+      },
+      {
+        "source_id": "delivery_847",
+        "detail": "Delivery for ad_93 in scope_351 ($79.45 spend)"
+      },
+      {
+        "source_id": "outcome-report_1701",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_916",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "ad-limit_73",
+        "detail": "Active ad limit for ad_93 in scope_351"
+      }
+    ],
+    "rationale": "We cannot commit the last $125 today because neither ad variant has reached the required threshold of at least 8 confirmed outcomes (both currently have 3 outcomes). Therefore, funding an unproven option does not meet the prerequisite conditions before the booking deadline."
+  }
+}

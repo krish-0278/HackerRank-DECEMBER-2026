@@ -1,0 +1,214 @@
+{
+  "case_id": "case_150",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_723",
+    "scope_724"
+  ],
+  "eligible_scope_ids": [
+    "scope_723",
+    "scope_724"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_723",
+        "limit_id": "ad-limit_185",
+        "requirement_summary": "Placement approval for this variant and segment."
+      },
+      {
+        "scope_id": "scope_723",
+        "limit_id": "ad-limit_184",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_150",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4194.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 544
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2946.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "spend_usd": 626,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2286,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "ad_copy",
+        "proposed_change": "Maintain ad_50 copy focusing on the Cozy Cottage playset in the Northeast scope_723 as it meets the secondary rule with a late gift delivery rate of 5.88% and generates a confirmed net value of $4194.80.",
+        "reference": "ad_50",
+        "reason": "Highest net value among eligible candidates meeting the late_gift_delivery_rate <= 8% limit.",
+        "source_id": "scope_723"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_150",
+        "detail": "net_value budget $125, cutoff 2026-12-17, secondary late_gift_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_723",
+        "detail": "ad_50 yielded $4194.80 net value with a 5.88% late gift delivery rate."
+      },
+      {
+        "source_id": "scope_724",
+        "detail": "ad_51 yielded $2286.00 net value with a 5.43% late gift delivery rate in the Midwest."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_723"
+      },
+      {
+        "source_id": "delivery_1414",
+        "detail": "Delivery for ad_50 in scope_723 ($589.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_2977",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1483",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad-limit_184",
+        "detail": "Active ad limit for ad_50 in scope_723"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_723"
+      },
+      {
+        "source_id": "delivery_1415",
+        "detail": "Delivery for ad_51 in scope_723 ($589.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_2979",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1484",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "ad-limit_185",
+        "detail": "Active ad limit for ad_51 in scope_723"
+      },
+      {
+        "source_id": "delivery_1416",
+        "detail": "Delivery for ad_51 in scope_724 ($626 spend)"
+      },
+      {
+        "source_id": "outcome-report_2981",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1485",
+        "detail": "Secondary metric snapshot for ad_51"
+      }
+    ],
+    "rationale": "We fund ad_50 in scope_723 with $62 and ad_51 in scope_724 with $35, keeping $28 unallocated. Both variants successfully meet the late_gift_delivery_rate requirement of <= 8% while maximizing net contribution from retained playsets."
+  }
+}

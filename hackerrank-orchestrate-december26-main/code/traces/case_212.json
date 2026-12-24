@@ -1,0 +1,212 @@
+{
+  "case_id": "case_212",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "decision_deadline": "2026-06-21",
+  "retrieved_scope_ids": [
+    "scope_772",
+    "scope_773"
+  ],
+  "eligible_scope_ids": [
+    "scope_772",
+    "scope_773"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_772",
+        "limit_id": "ad-limit_217",
+        "requirement_summary": "Placement approval for this variant and segment."
+      },
+      {
+        "scope_id": "scope_772",
+        "limit_id": "ad-limit_216",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_212",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "allocation_usd": 77
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3386.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 756
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6158.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1056
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "spend_usd": 1310.87,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1923.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 726
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "element": "ad_copy",
+        "proposed_change": "Highlight Bose Sport Open Earbuds in the Coastal Collection to maximize net contribution.",
+        "source_id": "case_212"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_212",
+        "detail": "Ad variant ad_123 in scope_772 achieved 6158.24 USD net value with a 6.25% return rate."
+      },
+      {
+        "source_id": "scope_772",
+        "detail": "Eligible scope (New York, facebook_feed); cap 77"
+      },
+      {
+        "source_id": "scope_773",
+        "detail": "Eligible scope (Massachusetts, facebook_feed); cap 35"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Candidate ad variant in scope_772"
+      },
+      {
+        "source_id": "delivery_1496",
+        "detail": "Delivery for ad_124 in scope_772 ($1233.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_3147",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_1565",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "ad-limit_216",
+        "detail": "Active ad limit for ad_124 in scope_772"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Candidate ad variant in scope_772"
+      },
+      {
+        "source_id": "delivery_1497",
+        "detail": "Delivery for ad_123 in scope_772 ($1233.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_3149",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1566",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "ad-limit_217",
+        "detail": "Active ad limit for ad_123 in scope_772"
+      },
+      {
+        "source_id": "delivery_1498",
+        "detail": "Delivery for ad_124 in scope_773 ($1310.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_3151",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_1567",
+        "detail": "Secondary metric snapshot for ad_124"
+      }
+    ],
+    "rationale": "We should fund ad_123 in New York (scope_772) with an allocation of 77 USD, as it delivered a high net value of 6158.24 USD while keeping the return rate at 6.25% below the 8% limit. The breakdown by market and creative version ensures funds are concentrated where returns and net contributions are strongest."
+  }
+}

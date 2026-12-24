@@ -1,0 +1,204 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "decision_deadline": "2026-05-23",
+  "retrieved_scope_ids": [
+    "scope_1355",
+    "scope_1356",
+    "scope_1357"
+  ],
+  "eligible_scope_ids": [
+    "scope_1355",
+    "scope_1356"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1355",
+        "limit_id": "",
+        "requirement_summary": "Use Panchvati, Nashik parlour wording and storefront creative."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_71",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "In Panchvati, Nashik?",
+        "Visit the Amul Scooping Parlour",
+        "pick a flavour at the counter"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An image showing the exterior and interior view of an Amul Ice-cream Parlour. The top shows the Amul logo and store storefront with glass windows, inside seating with orange armchairs and small tables. The lower half has a solid blue background with white text reading 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and an address at the bottom. Various icons of ice cream cups and popsicles are scattered around in pink, purple, and orange circles.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "ice cream parlour",
+        "storefront",
+        "english",
+        "still image",
+        "location-based"
+      ]
+    },
+    {
+      "ad_id": "ad_72",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Near a participating Amul parlour in Parbhani?",
+        "Drop in to see the scoops and treats available in store."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An illustrated blue sky background featuring an Amul parlour storefront in red and white. Text overlays read 'ALL OF AMUL. ALL IN ONE PLACE.' at the top, and 'AMUL PARLOR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' at the bottom near a red map pin icon. Two staff members in red shirts are visible inside the shop.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "retail",
+        "parlour",
+        "location-based",
+        "en",
+        "still image",
+        "storefront"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_595",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "copy",
+        "proposed_change": "Ensure the copy explicitly leads with 'Panchvati, Nashik' to align with placement requirements.",
+        "reason": "The current copy for ad_71 already includes the required location wording, which helps maintain the invalid_campaign_code_rate at 7.69%, below the 10% threshold.",
+        "source_id": "case_595"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_595",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-05-21, secondary invalid_campaign_code_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1355",
+        "detail": "Ad_71 is confirmed for the Nashik region with a cost_per_outcome of 5.2 USD and a compliant invalid_campaign_code_rate."
+      },
+      {
+        "source_id": "scope_1356",
+        "detail": "Eligible scope (Parbhani, facebook_feed); cap 150"
+      },
+      {
+        "source_id": "scope_1357",
+        "detail": "Ineligible scope (Nashik, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Candidate ad variant in scope_1355"
+      },
+      {
+        "source_id": "delivery_2339",
+        "detail": "Delivery for ad_71 in scope_1355 ($249.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4912",
+        "detail": "Qualifying outcome snapshot for ad_71"
+      },
+      {
+        "source_id": "secondary-report_2353",
+        "detail": "Secondary metric snapshot for ad_71"
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Candidate ad variant in scope_1356"
+      },
+      {
+        "source_id": "delivery_2340",
+        "detail": "Delivery for ad_72 in scope_1356 ($249.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4914",
+        "detail": "Qualifying outcome snapshot for ad_72"
+      },
+      {
+        "source_id": "secondary-report_2354",
+        "detail": "Secondary metric snapshot for ad_72"
+      },
+      {
+        "source_id": "delivery_2341",
+        "detail": "Ineligible scope delivery (ad_73 in scope_1357, count=66)"
+      }
+    ],
+    "rationale": "Ad_71 is the approved creative for the Nashik region and meets all secondary criteria. Keeping the specific parlour name visible in the copy is essential for maintaining low location error rates and ensuring campaign compliance."
+  }
+}

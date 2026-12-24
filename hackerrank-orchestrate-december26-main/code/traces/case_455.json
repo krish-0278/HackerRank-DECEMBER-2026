@@ -1,0 +1,243 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "decision_deadline": "2026-11-22",
+  "retrieved_scope_ids": [
+    "scope_1301",
+    "scope_1302"
+  ],
+  "eligible_scope_ids": [
+    "scope_1301"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1301",
+        "limit_id": "ad-limit_922",
+        "requirement_summary": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_216",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model with dark hair wearing a black short-sleeved Nike polo shirt and dark pants against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_217",
+      "copy_language": "te",
+      "key_copy_elements": [
+        "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?",
+        "యాప్‌లో మొదటి ఆర్డర్ ఆఫర్",
+        "మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black short-sleeve Nike polo shirt and dark pants against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "male model",
+        "nike",
+        "telugu"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_455",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_217",
+        "element": "ad_copy",
+        "proposed_change": "Test dynamic first-order percentage discount messaging in Telugu while keeping the male model visual fixed.",
+        "reference": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "reason": "ad_217 is assigned the $120 allocation and satisfies the secondary delivery failure constraint at 7.81% (<=10%).",
+        "source_id": "ad_217"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_455",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy language (ad_216 English vs ad_217 Telugu)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_216, deliveries delivery_2265): $509.04 spend, 93 outcomes ($5.47 CPO), secondary 7.46% (35/469, passes <= 10%) | arm_02 (ad_217, deliveries delivery_2266): $509.04 spend, 69 outcomes ($7.38 CPO), secondary 7.81% (35/448, passes <= 10%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_ad_217_control",
+          "arm_02_ad_217_variant"
+        ],
+        "varied": [
+          "Telugu ad copy incentive messaging"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, CTA, and visual image asset"
+        ],
+        "decision_rule": "Select variant with lower CPO provided first_order_delivery_failure_rate <= 10%"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_455",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-19, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1301",
+        "detail": "Eligible scope (Hyderabad, facebook_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1302",
+        "detail": "Ineligible scope (Pune, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_216",
+        "detail": "Candidate ad variant in scope_1301"
+      },
+      {
+        "source_id": "delivery_2265",
+        "detail": "Delivery for ad_216 in scope_1301 ($509.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5268",
+        "detail": "Qualifying outcome snapshot for ad_216"
+      },
+      {
+        "source_id": "secondary-report_2290",
+        "detail": "Secondary metric snapshot for ad_216"
+      },
+      {
+        "source_id": "ad-limit_921",
+        "detail": "Active ad limit for ad_216 in scope_1301"
+      },
+      {
+        "source_id": "ad_217",
+        "detail": "ad_217 features Telugu caption copy ('ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?...') and passed the secondary constraint at 7.81% failure rate."
+      },
+      {
+        "source_id": "delivery_2266",
+        "detail": "Delivery for ad_217 in scope_1301 ($509.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5269",
+        "detail": "Qualifying outcome snapshot for ad_217"
+      },
+      {
+        "source_id": "secondary-report_2291",
+        "detail": "Secondary metric snapshot for ad_217"
+      },
+      {
+        "source_id": "ad-limit_922",
+        "detail": "Active ad limit for ad_217 in scope_1301"
+      },
+      {
+        "source_id": "delivery_2267",
+        "detail": "Ineligible scope delivery (ad_90 in scope_1302, count=132)"
+      },
+      {
+        "source_id": "ab-test_455",
+        "detail": "ab-test_455 evaluated ad_216 ($5.47 CPO, 7.46% failure rate) against ad_217 ($7.38 CPO, 7.81% failure rate)."
+      }
+    ],
+    "rationale": "In ab-test_455, ad_216 achieved a lower CPO ($5.47) than ad_217 ($7.38), with both meeting the <=10% delivery failure cap. Under the precomputed campaign deterministic allocation, ad_217 receives the $120 budget. A follow-up A/B test is proposed to refine the Telugu copy while holding the visual asset and CTA constant."
+  }
+}

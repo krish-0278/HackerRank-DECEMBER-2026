@@ -1,0 +1,286 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "decision_deadline": "2026-12-15",
+  "retrieved_scope_ids": [
+    "scope_1177",
+    "scope_1178"
+  ],
+  "eligible_scope_ids": [
+    "scope_1177"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_20",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Find something they'll love this Christmas",
+        "Wrapped, ready and delivered straight to their door",
+        "Gifts they'll actually love",
+        "Beautifully wrapped gifts"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A brightly lit Christmas tree decorated with ornaments and a red ribbon reading 'Lindt' is set against a monochromatic red background with curtains. Gold text overlay reads 'Lindt Chocolate Gifts Delivered to your Door'. Wrapped gift boxes in red and green with bows sit at the base of the tree.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "chocolate",
+        "christmas",
+        "gifts",
+        "english",
+        "red background",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    },
+    {
+      "ad_id": "ad_23",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Cadbury Secret Santa vertical ad featuring a purple textured background with white dotted snowflake graphics and stitched border. Text at the top reads 'Send a free gift secretly to someone special.'. The 'Cadbury Secret Santa' logo is centered near the bottom with 'Search Cadbury Secret Santa' underneath. From around 00:01.4, an illustrated Santa Claus peeks in from the right side with a finger pressed to his lips in a shushing gesture.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white snowflake dots, top headline text, and Cadbury Secret Santa logo."
+        },
+        {
+          "timestamp": "00:01.4",
+          "description": "An illustrated Santa Claus peeks into the frame from the right side, holding a finger to his mouth to shush."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Santa continues peeking from the right side against the purple branded background."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte",
+        "flavor: chocolate",
+        "language: en",
+        "opening_shot: purple background with text and snowflakes",
+        "ui_element: logo and text footer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_229",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 468
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "visual_and_copy",
+        "proposed_change": "Incorporate Lindt-inspired seasonal gifting imagery ('Wrapped, ready and delivered straight to their door') to set a structured engagement target for future tests.",
+        "reference": "ad_20",
+        "reason": "Peer brand benchmark ad_20 provides a strong gift-delivery narrative template that can guide future Cadbury Secret Santa engagement targets.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_229",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-12-13, secondary rejected_eligible_area_claim_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1177",
+        "detail": "Eligible scope (Greater London, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_1178",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "ad_21 achieves a confirmed cost per outcome of $8.03 and a rejected claim rate of 4% (<= 8%)."
+      },
+      {
+        "source_id": "delivery_2093",
+        "detail": "Delivery for ad_21 in scope_1177 ($1011.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4397",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_2143",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "ad_23 reports a higher cost per outcome of $11.24 and a 5.77% rejected claim rate."
+      },
+      {
+        "source_id": "delivery_2094",
+        "detail": "Delivery for ad_23 in scope_1177 ($1011.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4399",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_2144",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "delivery_2095",
+        "detail": "Ineligible scope delivery (ad_23 in scope_1178, count=216)"
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer benchmark ad (Lindt)"
+      },
+      {
+        "source_id": "delivery_2050",
+        "detail": "Peer benchmark delivery in scope_1143"
+      },
+      {
+        "source_id": "scope_1143",
+        "detail": "Lindt peer benchmark ad_20 provides reference spend data for holiday gifting campaigns."
+      },
+      {
+        "source_id": "delivery_2096",
+        "detail": "Peer benchmark delivery in scope_1176"
+      },
+      {
+        "source_id": "scope_1176",
+        "detail": "Peer benchmark scope (Greater London)"
+      },
+      {
+        "source_id": "delivery_726",
+        "detail": "Peer benchmark delivery in scope_263"
+      },
+      {
+        "source_id": "scope_263",
+        "detail": "Peer benchmark scope (Greater London)"
+      },
+      {
+        "source_id": "delivery_727",
+        "detail": "Peer benchmark delivery in scope_264"
+      },
+      {
+        "source_id": "scope_264",
+        "detail": "Peer benchmark scope (West Midlands)"
+      }
+    ],
+    "rationale": "Client spend of $135 remains well-allocated to ad_21, which achieves an efficient $8.03 cost per outcome and a 4% rejected claim rate well below the 8% cap. Using reference extract delivery_2096 and peer creative ad_20 from Lindt, we can establish holiday gifting engagement benchmarks for subsequent tests."
+  }
+}

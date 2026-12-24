@@ -1,0 +1,285 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "decision_deadline": "2026-06-08",
+  "retrieved_scope_ids": [
+    "scope_1266",
+    "scope_1267"
+  ],
+  "eligible_scope_ids": [
+    "scope_1266"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_12",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store"
+      ],
+      "cta": "Install Now",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "starbucks app",
+        "mobile ordering"
+      ]
+    },
+    {
+      "ad_id": "ad_13",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A video featuring a smiling woman holding a green iced beverage in a plastic cup with a straw, transitioning to a scene of hands holding a smartphone and car keys outdoors. White text overlays include 'STARBUCKS REWARDS', '[FUNKY MUSIC]', 'Coffee', 'Coffee break? We've got you.', and 'Order ahead in the app'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Smiling woman holding a green iced Starbucks cup, with text 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Coffee' overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'Coffee break? We've'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Coffee break? We've got you.'"
+        },
+        {
+          "timestamp": "00:02.2",
+          "description": "Scene cuts to a person holding a smartphone and car keys outdoors in front of a natural background."
+        },
+        {
+          "timestamp": "00:02.8",
+          "description": "Text overlay 'Order ahead in the app' appears over the outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Continuation of outdoor phone scene with 'Order ahead in the app' text."
+        },
+        {
+          "timestamp": "00:03.2",
+          "description": "Continuation of outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Final frame of outdoor phone scene with text overlay."
+        }
+      ],
+      "detected_attributes": [
+        "green iced beverage",
+        "smartphone",
+        "car keys",
+        "outdoor setting",
+        "app promotion",
+        "English language"
+      ]
+    },
+    {
+      "ad_id": "ad_17",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Everything you want in one breakfast deal",
+        "bacon, egg & cheese",
+        "medium coffee",
+        "six hash browns",
+        "$6",
+        "Only at Dunkin'."
+      ],
+      "cta": null,
+      "visual_summary": "A young man with dark hair and a beard wearing a blue shirt, holding a Dunkin' breakfast sandwich in a branded paper bag in one hand and an iced coffee with an orange straw in the other hand. Text overlay reads \"trying Dunkin's $6 Meal Deal\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "breakfast sandwich",
+        "iced coffee",
+        "$6 meal deal",
+        "user-generated content style",
+        "food and beverage",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_377",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 598
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 780
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "Value proposition and visual style",
+        "proposed_change": "Incorporate a clear combo deal highlight inspired by Dunkin's $6 meal deal format, featuring specific product components and price anchoring.",
+        "reference": "ad_17 peer benchmark",
+        "reason": "Leverages proven promotional clarity from successful peer benchmarks.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_377",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-06-06, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1266",
+        "detail": "Eligible scope (Seattle, facebook_feed); cap 130"
+      },
+      {
+        "source_id": "scope_1267",
+        "detail": "Ineligible scope (Boston, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "ad_13 achieved a cost per outcome of $4.42 and 6.52% seven-day uninstall rate."
+      },
+      {
+        "source_id": "delivery_2215",
+        "detail": "Delivery for ad_13 in scope_1266 ($1414.72 spend)"
+      },
+      {
+        "source_id": "outcome-report_4655",
+        "detail": "Qualifying outcome snapshot for ad_13"
+      },
+      {
+        "source_id": "secondary-report_2245",
+        "detail": "Secondary metric snapshot for ad_13"
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "ad_12 achieved a cost per outcome of $5.53 and 7.69% seven-day uninstall rate."
+      },
+      {
+        "source_id": "delivery_2216",
+        "detail": "Delivery for ad_12 in scope_1266 ($1414.72 spend)"
+      },
+      {
+        "source_id": "outcome-report_4657",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_2246",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "delivery_2217",
+        "detail": "Ineligible scope delivery (ad_12 in scope_1267, count=480)"
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Peer benchmark ad (Dunkin’)"
+      },
+      {
+        "source_id": "delivery_2218",
+        "detail": "Used as the reference extract for review."
+      },
+      {
+        "source_id": "scope_1265",
+        "detail": "Peer benchmark scope (Seattle)"
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "Peer benchmark delivery in scope_1360"
+      },
+      {
+        "source_id": "scope_1360",
+        "detail": "Peer benchmark scope (Seattle)"
+      },
+      {
+        "source_id": "delivery_724",
+        "detail": "Peer benchmark delivery in scope_261"
+      },
+      {
+        "source_id": "scope_261",
+        "detail": "Peer benchmark scope (Boston)"
+      },
+      {
+        "source_id": "delivery_725",
+        "detail": "Peer benchmark delivery in scope_262"
+      },
+      {
+        "source_id": "scope_262",
+        "detail": "Peer benchmark scope (Providence)"
+      }
+    ],
+    "rationale": "Ad variant ad_13 demonstrated efficient performance with a cost per outcome of $4.42 and a 6.52% uninstall rate, comfortably meeting the secondary rule limit of 10%. Client spend should prioritize ad_13 based on delivery_2218 metrics for fulfilled orders. Peer creative insights from Dunkin's ad_17 can inspire clearer promotional value callouts in future iterations."
+  }
+}

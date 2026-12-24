@@ -1,0 +1,215 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "decision_deadline": "2026-02-24",
+  "retrieved_scope_ids": [
+    "scope_144",
+    "scope_145"
+  ],
+  "eligible_scope_ids": [
+    "scope_144"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_149",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Find out who owns each API before your next platform review.",
+        "Teams building the same API twice?",
+        "Download Postman's platform engineering guide for ways to improve API ownership and governance."
+      ],
+      "cta": "Download",
+      "visual_summary": "A still image with a light peach and white background. The Postman logo appears in the top left. Large bold text reads \"A faster way to tame API sprawl.\" Subtext reads \"Platform engineering tips for a growing API footprint.\" An orange button reads \"Read the guide\". On the right, an e-book cover titled \"API Platform Engineering: From API Sprawl to Governed by Default\" features graphical illustrations of UI elements, a bank icon, and a coin.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "english",
+        "ebook",
+        "illustration",
+        "software guide",
+        "orange branding"
+      ]
+    },
+    {
+      "ad_id": "ad_24",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Teams building the same API twice?",
+        "Download Postman's platform engineering guide",
+        "improve API ownership and governance"
+      ],
+      "cta": "Download",
+      "visual_summary": "White and orange gradient background with the Postman logo at the top left. Large black text reading 'A faster way to tame API sprawl.' followed by smaller text 'Platform engineering tips for a growing API footprint.' An orange button labeled 'Read the guide' on the left. On the right, an image of an ebook cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' featuring graphic illustrations of UI windows and icons.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "guide",
+        "ebook",
+        "API",
+        "platform engineering",
+        "orange and white background",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_337",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      },
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 620
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "element": "Opening line copy",
+        "proposed_change": "Add the opening hook 'Find out who owns each API before your next platform review.' to the standard platform engineering guide ad.",
+        "reference": "ab-test_337",
+        "reason": "Successfully lowered cost per outcome from $7.30 to $3.37 while maintaining secondary compliance.",
+        "source_id": "ab-test_337"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API…” The button reads “Download”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next platform review.” The button reads “Download”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Postman control ran on LinkedIn feed in United States on 2026-01-12."
+        ],
+        "finding": "arm_01 (ad_24, deliveries delivery_549): $525.42 spend, 72 outcomes ($7.3 CPO), secondary 7.45% (35/470, passes <= 8%) | arm_02 (ad_149, deliveries delivery_550): $525.42 spend, 156 outcomes ($3.37 CPO), secondary 7.26% (45/620, passes <= 8%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_337",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-02-21, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_144",
+        "detail": "United States region scope where ad_149 achieved 156 outcomes."
+      },
+      {
+        "source_id": "scope_145",
+        "detail": "Ineligible scope (Canada, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Candidate ad variant in scope_144"
+      },
+      {
+        "source_id": "delivery_549",
+        "detail": "Delivery for ad_24 in scope_144 ($525.42 spend)"
+      },
+      {
+        "source_id": "outcome-report_1154",
+        "detail": "Qualifying outcome snapshot for ad_24"
+      },
+      {
+        "source_id": "secondary-report_639",
+        "detail": "Secondary metric snapshot for ad_24"
+      },
+      {
+        "source_id": "ad_149",
+        "detail": "Candidate ad variant in scope_144"
+      },
+      {
+        "source_id": "delivery_550",
+        "detail": "Delivery for ad_149 in scope_144 ($525.42 spend)"
+      },
+      {
+        "source_id": "outcome-report_1156",
+        "detail": "Qualifying outcome snapshot for ad_149"
+      },
+      {
+        "source_id": "secondary-report_640",
+        "detail": "Secondary metric snapshot for ad_149"
+      },
+      {
+        "source_id": "delivery_551",
+        "detail": "Ineligible scope delivery (ad_25 in scope_145, count=186)"
+      },
+      {
+        "source_id": "ab-test_337",
+        "detail": "Analyzed A/B test demonstrating improved CPO from $7.30 to $3.37 via creative copy addition."
+      }
+    ],
+    "rationale": "We can claim a significant drop in cost per outcome to $3.37 by adding the opening line 'Find out who owns each API before your next platform review.' as demonstrated in ab-test_337. This creative edit can be repeated in the United States audience scope where ad_149 outperformed the control."
+  }
+}

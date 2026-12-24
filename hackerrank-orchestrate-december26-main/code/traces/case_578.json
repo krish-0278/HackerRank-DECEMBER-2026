@@ -1,0 +1,276 @@
+{
+  "case_id": "case_578",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "decision_deadline": "2026-10-24",
+  "retrieved_scope_ids": [
+    "scope_632",
+    "scope_633"
+  ],
+  "eligible_scope_ids": [
+    "scope_632"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_632",
+        "limit_id": "ad-limit_124",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_107",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Try the Payment Link workflow in test mode.",
+        "Share your link, open it as a customer, and complete your first test checkout."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a dark baseball cap and clear-framed glasses speaks directly to the camera in an indoor setting. Throughout the video, various Stripe UI dashboard screens and checkout flows are displayed above him.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Host wearing a cap and glasses speaks to camera with caption TESTING"
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of host talking with TESTING caption"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Host talking with caption SYSTEMS"
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Host talking with caption BUSINESS"
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe dashboard product creation screen shown above host speaking with caption TAKES"
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe checkout preview screen shown above host speaking with caption PAYMENT"
+        },
+        {
+          "timestamp": "00:23.7",
+          "description": "Stripe customer checkout and payment options interface shown above host speaking with caption WALLETS"
+        },
+        {
+          "timestamp": "00:31.4",
+          "description": "Stripe analytics and reporting dashboard shown above host speaking with caption SECURITY"
+        }
+      ],
+      "detected_attributes": [
+        "stripe dashboard",
+        "payment link workflow",
+        "test mode",
+        "checkout ui",
+        "video explainer"
+      ]
+    },
+    {
+      "ad_id": "ad_108",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with a Payment Link instead of building a checkout page.",
+        "Create a link and try a payment in Stripe test mode."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "An animated instructional video showing how to create a Stripe payment link instead of building a checkout page. Features a blue-and-white UI demonstrating menu navigation, selecting 'Payment link', adding a product, and sharing the link via chat.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Solid blue background with text overlay 'Now that you' and abstract line graphics."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text changes to 'Now that you can build faster' with line graphics forming circles."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Concentric circles animating on the blue background."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Circles condensing into a small target with a white center dot."
+        },
+        {
+          "timestamp": "00:04.8",
+          "description": "Text updates to 'Launch sooner with Stripe' with a dot moving along a horizontal line."
+        },
+        {
+          "timestamp": "00:09.1",
+          "description": "Transition to a light UI interface, cursor clicking on 'Payment link' from a dropdown menu."
+        },
+        {
+          "timestamp": "00:13.5",
+          "description": "UI showing product creation screen, cursor selecting a product priced at $15.00 USD."
+        },
+        {
+          "timestamp": "00:17.8",
+          "description": "Chat interface graphic showing messages asking for a link, followed by a generated Stripe buy link preview."
+        }
+      ],
+      "detected_attributes": [
+        "stripe",
+        "payment link",
+        "saas",
+        "tutorial video",
+        "ui walkthrough"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_578",
+    "allocations_json": [],
+    "unallocated_budget_usd": 140,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "spend_usd": 223.68,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "spend_usd": 265.64,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "cta",
+        "proposed_change": "Update CTA to 'Start Test' to better align with the test-mode workflow objective.",
+        "reason": "The current cohort for ad_107 has a settled count of zero, meeting the condition for a follow-up creative test.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_107",
+          "ad_108"
+        ],
+        "varied": [
+          "CTA",
+          "copy focus"
+        ],
+        "held_fixed": [
+          "region",
+          "objective"
+        ],
+        "decision_rule": "Recommend a follow-up creative test for ad_107 because the current settled count is zero."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_578",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-10-21, secondary live_mode_misrouting_rate <= 2%"
+      },
+      {
+        "source_id": "scope_632",
+        "detail": "Eligible scope (US Eastern, youtube_in_feed); cap 140"
+      },
+      {
+        "source_id": "scope_633",
+        "detail": "Ineligible scope (US Pacific, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Ad 107 has no positive qualifying outcomes and a settled count of zero."
+      },
+      {
+        "source_id": "delivery_1278",
+        "detail": "Delivery for ad_107 in scope_632 ($223.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_2688",
+        "detail": "Qualifying outcome snapshot for ad_107"
+      },
+      {
+        "source_id": "secondary-report_1347",
+        "detail": "Secondary metric snapshot for ad_107"
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Ad 108 is currently performing with a cost per outcome of $5.11."
+      },
+      {
+        "source_id": "delivery_1279",
+        "detail": "Delivery for ad_108 in scope_632 ($265.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_2686",
+        "detail": "Qualifying outcome snapshot for ad_108"
+      },
+      {
+        "source_id": "secondary-report_1348",
+        "detail": "Secondary metric snapshot for ad_108"
+      },
+      {
+        "source_id": "ad-limit_124",
+        "detail": "Active ad limit for ad_108 in scope_632"
+      },
+      {
+        "source_id": "delivery_1280",
+        "detail": "Ineligible scope delivery (ad_107 in scope_633, count=8)"
+      }
+    ],
+    "rationale": "Ad 107 currently has zero settled outcomes, making it eligible for a follow-up creative test as requested. We propose a test comparing the existing ad variants to improve the cost per outcome while maintaining the 2% live mode misrouting rate."
+  }
+}

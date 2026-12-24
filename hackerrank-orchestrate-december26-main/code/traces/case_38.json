@@ -1,0 +1,152 @@
+{
+  "case_id": "case_38",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieved_scope_ids": [
+    "scope_329",
+    "scope_330"
+  ],
+  "eligible_scope_ids": [
+    "scope_329"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_38",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "spend_usd": 1007.36,
+        "qualifying_outcomes": 384,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 82,
+          "denominator": 1025
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "spend_usd": 1007.36,
+        "qualifying_outcomes": 304,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "ad_copy",
+        "proposed_change": "Continue using ad_67 copy highlighting holiday gatherings and the featured Red Bull multipack.",
+        "source_id": "case_38"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_38",
+        "detail": "ad_68 in scope_329 achieved a cost per outcome of 3.31 USD with a 6% stock-related cancellation rate."
+      },
+      {
+        "source_id": "scope_329",
+        "detail": "Eligible scope (Greater London, youtube_in_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_330",
+        "detail": "Ineligible scope (West Midlands, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Candidate ad variant in scope_329"
+      },
+      {
+        "source_id": "delivery_814",
+        "detail": "Delivery for ad_67 in scope_329 ($1007.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_1628",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_883",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_329"
+      },
+      {
+        "source_id": "delivery_815",
+        "detail": "Delivery for ad_68 in scope_329 ($1007.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_1630",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_884",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "delivery_816",
+        "detail": "Ineligible scope delivery (ad_67 in scope_330, count=480)"
+      }
+    ],
+    "rationale": "Creative ad_67 earns the next $145 block in Greater London (scope_329) because it achieves a lower cost per outcome of $2.62 while fully satisfying the stock-related cancellation rate cap of 8%."
+  }
+}

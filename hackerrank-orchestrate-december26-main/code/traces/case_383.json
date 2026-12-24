@@ -1,0 +1,262 @@
+{
+  "case_id": "case_383",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "decision_deadline": "2026-11-20",
+  "retrieved_scope_ids": [
+    "scope_1417",
+    "scope_1418"
+  ],
+  "eligible_scope_ids": [
+    "scope_1417",
+    "scope_1418"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Hyderabad app order second variant test",
+        "arm_media_cost_usd": 60,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-11-21",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1417",
+        "limit_id": "ad-limit_560",
+        "requirement_summary": "Next allocation window after the current booking closes."
+      },
+      {
+        "scope_id": "scope_1418",
+        "limit_id": "ad-limit_559",
+        "requirement_summary": "Current signed spend clearance for this placement."
+      }
+    ],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_85",
+          "ad_86"
+        ],
+        "max_spend_usd": 120,
+        "effective_on": "2026-11-16"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_85",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black Nike short-sleeve polo shirt and dark trousers against a plain light gray background, viewed from the waist up.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "male model",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_86",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with something for your home.",
+        "Check delivery to your PIN code",
+        "review the first-order offer in the Flipkart app."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A red plastic waist twist disc board for exercise, featuring textured footprints on the surface, magnetic nodes, and a white base against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "red",
+        "fitness equipment",
+        "twist disc",
+        "white background",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 120,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -120
+    }
+  ],
+  "output": {
+    "case_id": "case_383",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1004
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 616
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "State PIN-code eligibility explicitly in the ad copy to reduce mismatched clicks.",
+        "source_id": "case_383"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_85",
+          "ad_86"
+        ],
+        "varied": [
+          "PIN-code eligibility copy"
+        ],
+        "held_fixed": [
+          "CTA",
+          "target audience"
+        ],
+        "decision_rule": "Test when budget permits to evaluate impact on mismatched clicks.",
+        "estimated_cost_usd": 120,
+        "available_for_test_usd": 0,
+        "fits_budget": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_383",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-17, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1417",
+        "detail": "Ad ad_85 in Hyderabad achieved a cost per outcome of $2.12 USD with a first-order delivery failure rate of 7.97%."
+      },
+      {
+        "source_id": "scope_1418",
+        "detail": "Ad ad_86 in Pune achieved a cost per outcome of $2.72 USD with a first-order delivery failure rate of 7.79%."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_1417"
+      },
+      {
+        "source_id": "delivery_2422",
+        "detail": "Delivery for ad_85 in scope_1417 ($456.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_5080",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_2433",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad-limit_558",
+        "detail": "Active ad limit for ad_85 in scope_1417"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_1418"
+      },
+      {
+        "source_id": "delivery_2423",
+        "detail": "Delivery for ad_86 in scope_1418 ($456.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_5082",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_2434",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "ad-limit_559",
+        "detail": "Active ad limit for ad_86 in scope_1418"
+      }
+    ],
+    "rationale": "With $120 left in the budget under the current shared cap, the current rollout allocates $70 to ad_85 and $50 to ad_86. A test is currently awaiting approval and cannot be funded since available test budget is $0 against an estimated cost of $120. Stating PIN-code eligibility in the ad copy is recommended for the second variant to address mismatched clicks."
+  }
+}

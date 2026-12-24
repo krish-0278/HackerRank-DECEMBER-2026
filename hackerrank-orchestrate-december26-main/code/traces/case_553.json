@@ -1,0 +1,152 @@
+{
+  "case_id": "case_553",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "decision_deadline": "2026-11-18",
+  "retrieved_scope_ids": [
+    "scope_615",
+    "scope_616"
+  ],
+  "eligible_scope_ids": [
+    "scope_615"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_553",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 390
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "cta",
+        "proposed_change": "Test a more direct CTA like 'Start Workflow' to see if it can lower the 12% verification failure rate.",
+        "source_id": "ad_139"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_553",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-11-15, secondary workflow_verification_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_615",
+        "detail": "Ad_139 achieved a $4.60 CPO, which is more efficient than ad_140's $6.03 CPO."
+      },
+      {
+        "source_id": "scope_616",
+        "detail": "Ineligible scope (West Coast, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Candidate ad variant in scope_615"
+      },
+      {
+        "source_id": "delivery_1251",
+        "detail": "Delivery for ad_139 in scope_615 ($386.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_2624",
+        "detail": "Qualifying outcome snapshot for ad_139"
+      },
+      {
+        "source_id": "secondary-report_1320",
+        "detail": "Secondary metric snapshot for ad_139"
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Candidate ad variant in scope_615"
+      },
+      {
+        "source_id": "delivery_1252",
+        "detail": "Delivery for ad_140 in scope_615 ($386.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_2626",
+        "detail": "Qualifying outcome snapshot for ad_140"
+      },
+      {
+        "source_id": "secondary-report_1321",
+        "detail": "Secondary metric snapshot for ad_140"
+      },
+      {
+        "source_id": "delivery_1253",
+        "detail": "Ineligible scope delivery (ad_139 in scope_616, count=108)"
+      }
+    ],
+    "rationale": "Ad_139 is the most cost-effective option at $4.60 per outcome while meeting the 12% verification failure rate threshold. As the budget is fully allocated to this variant, no further shifts are required."
+  }
+}

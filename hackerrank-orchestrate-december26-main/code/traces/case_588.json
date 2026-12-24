@@ -1,0 +1,220 @@
+{
+  "case_id": "case_588",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "decision_deadline": "2026-09-28",
+  "retrieved_scope_ids": [
+    "scope_1353",
+    "scope_1354"
+  ],
+  "eligible_scope_ids": [
+    "scope_1353"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_218",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See available sizes for the Nike Air Monarch IV before ordering."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single all-black Nike Air Monarch IV sneaker shown from a side profile against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black",
+        "sneaker",
+        "footwear",
+        "product shot",
+        "studio background"
+      ]
+    },
+    {
+      "ad_id": "ad_219",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See available sizes for the Nike Air Monarch IV before ordering."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single still image of a white and navy blue Nike Air Monarch IV sneaker shown from the side against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "still image",
+        "product shot",
+        "en"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_588",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "CTA",
+        "proposed_change": "Update CTA to 'Check Inventory' to better align with the retailer inventory reservation objective.",
+        "reason": "The current 'Shop Now' CTA is generic; a more specific cue may improve conversion intent for the reserved inventory.",
+        "source_id": "case_588"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_588",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_218",
+          "ad_219"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "ad_219 (arm_02) outperformed ad_218 (arm_01) with a $5.57 CPO compared to $7.51, while maintaining a compliant return rate of 7.02%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_588",
+        "detail": "ad_219 achieved a confirmed CPO of $5.57 and a return rate of 7.02%, meeting the <= 10% threshold."
+      },
+      {
+        "source_id": "scope_1353",
+        "detail": "Eligible scope (California, google_display); cap 125"
+      },
+      {
+        "source_id": "scope_1354",
+        "detail": "Ineligible scope (New York, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Candidate ad variant in scope_1353"
+      },
+      {
+        "source_id": "delivery_2336",
+        "detail": "Delivery for ad_219 in scope_1353 ($518.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_5272",
+        "detail": "Qualifying outcome snapshot for ad_219"
+      },
+      {
+        "source_id": "secondary-report_2350",
+        "detail": "Secondary metric snapshot for ad_219"
+      },
+      {
+        "source_id": "ad-limit_933",
+        "detail": "Active ad limit for ad_219 in scope_1353"
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Candidate ad variant in scope_1353"
+      },
+      {
+        "source_id": "delivery_2337",
+        "detail": "Delivery for ad_218 in scope_1353 ($518.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_5273",
+        "detail": "Qualifying outcome snapshot for ad_218"
+      },
+      {
+        "source_id": "secondary-report_2351",
+        "detail": "Secondary metric snapshot for ad_218"
+      },
+      {
+        "source_id": "ad-limit_934",
+        "detail": "Active ad limit for ad_218 in scope_1353"
+      },
+      {
+        "source_id": "delivery_2338",
+        "detail": "Ineligible scope delivery (ad_173 in scope_1354, count=132)"
+      },
+      {
+        "source_id": "ab-test_588",
+        "detail": "Completed A/B comparison reported 2026-09-24"
+      }
+    ],
+    "rationale": "The completed test confirms ad_219 is the superior performer for the California retailer inventory reservation. We recommend continuing with ad_219 while updating the CTA to 'Check Inventory' to drive higher intent. This maintains the approved SKU presentation while optimizing for the specific reservation objective."
+  }
+}

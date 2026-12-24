@@ -1,0 +1,213 @@
+{
+  "case_id": "case_250",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "decision_deadline": "2026-01-20",
+  "retrieved_scope_ids": [
+    "scope_175",
+    "scope_176"
+  ],
+  "eligible_scope_ids": [
+    "scope_175"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_161",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See which team owns a charge before your next AI-spend review.",
+        "Need to know which teams own your AI spend?",
+        "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      ],
+      "cta": "See Details",
+      "visual_summary": "A digital ad for Ramp featuring a dark green gradient background. Large white text overlays read 'AI costs. Clearer ownership.' and 'See spend by team, project or key where available.' Below the text, a white UI card displays financial metrics including '$884K spent this week', 'Claude Opus 4.6 $598,400', a progress bar, and smaller floating cards displaying 'Opus 4.6 Highest spend' and '984M Total tokens consumed'. The Ramp logo appears in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "finance software",
+        "dashboard UI",
+        "AI spend management",
+        "ramp logo",
+        "green gradient background"
+      ]
+    },
+    {
+      "ad_id": "ad_54",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Need to know which teams own your AI spend?",
+        "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A still image with a blurred gradient green background. White text overlays at the top read \"AI costs. Clearer ownership.\" and \"See spend by team, project or key where available.\". The Ramp logo appears in the top left. In the lower portion, a white UI dashboard card displays \"$884K spent this week\" and a progress bar for \"Claude Opus 4.6\" showing \"$598,400\". Two floating white cards overlap the main card: one showing \"Opus 4.6 Highest spend\" and the other showing \"984M Total tokens consumed\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "dashboard UI",
+        "finance software",
+        "green gradient background",
+        "Ramp branding",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_250",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 208
+        }
+      },
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 110
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "element": "ad_copy",
+        "proposed_change": "Add the opening line 'See which team owns a charge before your next AI-spend review.' to the existing copy and update the CTA to 'See Details'.",
+        "reference": "ad_54 vs ad_161",
+        "reason": "This edit improved performance, dropping cost per outcome from $8.82 to $3.88 while maintaining an acceptable demo no-show rate of 19.09%.",
+        "source_id": "ab-test_250"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_250",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy and changed the CTA from 'Learn More' to 'See Details'."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "arm_01 (ad_54, deliveries delivery_596): $291.06 spend, 33 outcomes ($8.82 CPO), secondary 18.75% (39/208, passes <= 20%) | arm_02 (ad_161, deliveries delivery_597): $291.06 spend, 75 outcomes ($3.88 CPO), secondary 19.09% (21/110, passes <= 20%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_250",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-01-16, secondary qualified_demo_no_show_rate <= 20%"
+      },
+      {
+        "source_id": "scope_175",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 130"
+      },
+      {
+        "source_id": "scope_176",
+        "detail": "Ineligible scope (West Coast, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Candidate ad variant in scope_175"
+      },
+      {
+        "source_id": "delivery_596",
+        "detail": "Delivery for ad_54 in scope_175 ($291.06 spend)"
+      },
+      {
+        "source_id": "outcome-report_1248",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_688",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad_161",
+        "detail": "Candidate ad variant in scope_175"
+      },
+      {
+        "source_id": "delivery_597",
+        "detail": "Delivery records for ad_161 show 75 outcomes generated in the Northeast."
+      },
+      {
+        "source_id": "outcome-report_1250",
+        "detail": "Qualifying outcome snapshot for ad_161"
+      },
+      {
+        "source_id": "secondary-report_689",
+        "detail": "Secondary metric snapshot for ad_161"
+      },
+      {
+        "source_id": "delivery_598",
+        "detail": "Ineligible scope delivery (ad_55 in scope_176, count=90)"
+      },
+      {
+        "source_id": "ab-test_250",
+        "detail": "Analyzed A/B test confirms ad_161 achieved a $3.88 CPO with a 19.09% no-show rate."
+      }
+    ],
+    "rationale": "We can claim that adding an opening line ('See which team owns a charge before your next AI-spend review.') and updating the CTA to 'See Details' significantly improved attended qualified demos, lowering CPO from $8.82 to $3.88. This winning creative edit (ad_161) can be repeated across similar B2B finance segments where team accountability messaging resonates."
+  }
+}

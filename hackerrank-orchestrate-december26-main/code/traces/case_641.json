@@ -1,0 +1,220 @@
+{
+  "case_id": "case_641",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "decision_deadline": "2026-11-23",
+  "retrieved_scope_ids": [
+    "scope_1460",
+    "scope_1461"
+  ],
+  "eligible_scope_ids": [
+    "scope_1460"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_190",
+      "copy_language": "te",
+      "key_copy_elements": [
+        "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?",
+        "యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి",
+        "మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A male model with dark hair wearing a black short-sleeve polo shirt with a white Nike logo on the left chest, posing against a plain light gray background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "male model",
+        "telugu"
+      ]
+    },
+    {
+      "ad_id": "ad_85",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black Nike short-sleeve polo shirt and dark trousers against a plain light gray background, viewed from the waist up.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "male model",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_641",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_190",
+        "element": "Primary ad copy",
+        "proposed_change": "Maintain the Telugu translation as it significantly improved performance.",
+        "reason": "The Telugu variant (ad_190) achieved a CPO of 3.23 USD compared to 6.46 USD for the English control (ad_85), effectively halving the cost per outcome.",
+        "source_id": "ab-test_641"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_641",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Telugu",
+          "CTA changed from 'Shop Now' to 'Learn More'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "Total arm spend"
+        ],
+        "finding": "The Telugu variant (ad_190) outperformed the English control (ad_85) with a CPO of 3.23 USD versus 6.46 USD, while maintaining a delivery failure rate of 8.85%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_641",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-20, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1460",
+        "detail": "Eligible scope (Hyderabad, instagram_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1461",
+        "detail": "Ineligible scope (Pune, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_1460"
+      },
+      {
+        "source_id": "delivery_2479",
+        "detail": "Delivery for ad_85 in scope_1460 ($723.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_5194",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_2490",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_190",
+        "detail": "Candidate ad variant in scope_1460"
+      },
+      {
+        "source_id": "delivery_2480",
+        "detail": "Delivery for ad_190 in scope_1460 ($723.84 spend)"
+      },
+      {
+        "source_id": "outcome-report_5196",
+        "detail": "Qualifying outcome snapshot for ad_190"
+      },
+      {
+        "source_id": "secondary-report_2491",
+        "detail": "The Telugu variant's first-order delivery failure rate was 8.85%, meeting the <= 10% requirement."
+      },
+      {
+        "source_id": "delivery_2481",
+        "detail": "Ineligible scope delivery (ad_86 in scope_1461, count=264)"
+      },
+      {
+        "source_id": "ab-test_641",
+        "detail": "The Telugu variant (ad_190) delivered 224 outcomes at a 3.23 USD CPO, while the English control (ad_85) delivered 112 outcomes at 6.46 USD."
+      }
+    ],
+    "rationale": "The Telugu version significantly outperformed the English control in Hyderabad, reducing the cost per outcome by 50%. Given the strong performance and compliance with the delivery failure rate threshold, the budget should be allocated to the Telugu variant (ad_190)."
+  }
+}

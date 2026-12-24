@@ -1,0 +1,216 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "decision_deadline": "2026-09-27",
+  "retrieved_scope_ids": [
+    "scope_940",
+    "scope_941"
+  ],
+  "eligible_scope_ids": [
+    "scope_940",
+    "scope_941"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_93",
+        "scope_id": "scope_940",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_92",
+        "scope_id": "scope_940",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_463",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 440
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "spend_usd": 703.7,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 189
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "cta",
+        "proposed_change": "Change call-to-action to 'See available sizes' to align directly with the body copy text.",
+        "reference": "Ad copy explicitly mentions checking available sizes for Nike Air Monarch IV.",
+        "reason": "Matching call-to-action wording with body copy reduces user friction and supports better conversion efficiency.",
+        "source_id": "ad_92"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_463",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-09-24, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_940",
+        "detail": "Ad variant ad_92 in scope_940 achieved a cost per outcome of $3.31 USD with a 6.67% return rate, meeting the <= 10% rule."
+      },
+      {
+        "source_id": "scope_941",
+        "detail": "Ad variant ad_93 in scope_941 achieved a cost per outcome of $6.40 USD with a 4.76% return rate."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_940"
+      },
+      {
+        "source_id": "delivery_1753",
+        "detail": "Delivery for ad_92 in scope_940 ($662.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_3684",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_1822",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad-limit_358",
+        "detail": "Active ad limit for ad_92 in scope_940"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_940"
+      },
+      {
+        "source_id": "delivery_1754",
+        "detail": "Delivery for ad_93 in scope_940 ($662.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_3686",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_1823",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "ad-limit_359",
+        "detail": "Active ad limit for ad_93 in scope_940"
+      },
+      {
+        "source_id": "delivery_1755",
+        "detail": "Delivery for ad_93 in scope_941 ($703.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_3688",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_1824",
+        "detail": "Secondary metric snapshot for ad_93"
+      }
+    ],
+    "rationale": "Ad variant ad_92 in scope_940 (California) provides the lowest cost per outcome ($3.31 USD) while satisfying the 10% return rate ceiling at 6.67%. The remaining $28 unallocated budget should be assigned to ad_92 in scope_940, bringing its total allocation to $90 alongside the $35 allocation for ad_93 in scope_941."
+  }
+}

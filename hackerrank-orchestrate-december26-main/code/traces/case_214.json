@@ -1,0 +1,150 @@
+{
+  "case_id": "case_214",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "decision_deadline": "2026-11-23",
+  "retrieved_scope_ids": [
+    "scope_777",
+    "scope_778",
+    "scope_779"
+  ],
+  "eligible_scope_ids": [
+    "scope_778"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_214",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 580
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 150,
+          "denominator": 1940
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_214",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-20, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_778",
+        "detail": "Candidate ad_86 achieved a cost per outcome of $4.16 USD with a first-order delivery failure rate of 7.73% in Hyderabad."
+      },
+      {
+        "source_id": "scope_777",
+        "detail": "Ineligible scope (Hyderabad, app_acquisition); excluded from booking"
+      },
+      {
+        "source_id": "scope_779",
+        "detail": "Ineligible scope (Pune, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_778"
+      },
+      {
+        "source_id": "delivery_1507",
+        "detail": "Delivery for ad_85 in scope_778 ($956.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_3170",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_1576",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Candidate ad variant in scope_778"
+      },
+      {
+        "source_id": "delivery_1508",
+        "detail": "Delivery for ad_86 in scope_778 ($956.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_3172",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_1577",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "delivery_1510",
+        "detail": "Ineligible scope delivery (ad_86 in scope_779, count=310)"
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_86 in scope_778 (Hyderabad), which achieved the most efficient qualified delivery for first paid delivered eligible app orders at a cost per outcome of $4.16 USD and a delivery failure rate of 7.73%, well within the 10% secondary rule limit."
+  }
+}

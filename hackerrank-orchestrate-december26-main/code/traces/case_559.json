@@ -1,0 +1,138 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieved_scope_ids": [
+    "scope_622"
+  ],
+  "eligible_scope_ids": [
+    "scope_622"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_622",
+        "limit_id": "ad-limit_121",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_559",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 222.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_559",
+        "detail": "The campaign requires at least 11 confirmed outcomes to fund an unproven option."
+      },
+      {
+        "source_id": "scope_622",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 125"
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_622"
+      },
+      {
+        "source_id": "delivery_1262",
+        "detail": "Delivery for ad_50 in scope_622 ($115.06 spend)"
+      },
+      {
+        "source_id": "outcome-report_2651",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1331",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_622"
+      },
+      {
+        "source_id": "delivery_1263",
+        "detail": "Delivery for ad_51 in scope_622 ($115.06 spend)"
+      },
+      {
+        "source_id": "outcome-report_2650",
+        "detail": "Ad variant ad_51 has 13 confirmed qualifying outcomes, meeting the threshold."
+      },
+      {
+        "source_id": "secondary-report_1332",
+        "detail": "Ad variant ad_51 maintains a late_gift_delivery_rate of 5.68%, which is below the 8% limit."
+      },
+      {
+        "source_id": "ad-limit_121",
+        "detail": "Active ad limit for ad_51 in scope_622"
+      }
+    ],
+    "rationale": "You can commit the remaining $125 to ad_51, as it has successfully generated 13 qualifying outcomes, exceeding the required threshold of 11. Furthermore, ad_51 maintains a late gift delivery rate of 5.68%, well within the 8% limit, and has demonstrated a positive net value of $222.94."
+  }
+}

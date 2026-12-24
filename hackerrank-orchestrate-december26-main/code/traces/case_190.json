@@ -1,0 +1,239 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "decision_deadline": "2026-07-28",
+  "retrieved_scope_ids": [
+    "scope_1158",
+    "scope_1159",
+    "scope_1160"
+  ],
+  "eligible_scope_ids": [
+    "scope_1159"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_101",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "A promotional still image for CHAGEE featuring two plastic cups of tiramisu tea inside a polaroid-style frame. Top text says 'CHAGEE' with logo. Inside the frame, cup 1 shows a matcha tea base with a tiramisu base. Cup 2 shows a layered drink with a silky cap. Hand-written style text annotations point to 'tiramisu base', 'Matcha tea base', and 'silky cap'. Outside the frame, text lists '1 tea’ramisu Matcha Latte (earthy, creamy, smooth)' and '2 tea’ramisu Matcha Latte with Cap (layered, creamy, indulgent)'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "matcha",
+        "Da Hong Pao oolong",
+        "beverage",
+        "still image",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    },
+    {
+      "ad_id": "ad_105",
+      "copy_language": "vi",
+      "key_copy_elements": [
+        "🪄TRIPLE MINT JOY ❄️",
+        "Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!"
+      ],
+      "cta": null,
+      "visual_summary": "Still image featuring three mint-flavored drinks from Gong Cha on a light blue background. The scene includes holiday decorations such as a red paper Christmas tree, Christmas ornaments, mint leaves, and chocolate cookies. The script text 'Mint' is overlaid in blue at the top center.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "mint series",
+        "vietnamese",
+        "holiday theme",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_190",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_105",
+        "element": "visual and thematic concept",
+        "proposed_change": "Incorporate holiday-themed decorative styling and seasonal color accents similar to Gong cha Vietnam's Mint Series creative to set an engaging tone for the next test.",
+        "reference": "Gong cha Vietnam ad_105",
+        "reason": "Inspired by peer creative ad_105 which uses festive seasonal design elements and vibrant presentation.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_190",
+        "detail": "Ad_102 provides the optimal cost per outcome of 4.33 USD with a paid pickup cancellation rate of 4.35%, well below the 8% limit."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Eligible scope (Los Angeles, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_1158",
+        "detail": "Ineligible scope (Los Angeles, mixed_retail_placements); excluded from booking"
+      },
+      {
+        "source_id": "scope_1160",
+        "detail": "Ineligible scope (Orange County, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Candidate ad variant in scope_1159"
+      },
+      {
+        "source_id": "delivery_2068",
+        "detail": "Delivery for ad_102 in scope_1159 ($657.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_4346",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_2122",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Candidate ad variant in scope_1159"
+      },
+      {
+        "source_id": "delivery_2069",
+        "detail": "Delivery for ad_101 in scope_1159 ($657.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_4348",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_2123",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "delivery_2070",
+        "detail": "Ineligible scope delivery (ad_101 in scope_1160, count=232)"
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer benchmark ad (Gong cha Vietnam)"
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer benchmark delivery in scope_277"
+      },
+      {
+        "source_id": "scope_277",
+        "detail": "Peer benchmark scope (Ho Chi Minh City)"
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer benchmark delivery in scope_278"
+      },
+      {
+        "source_id": "scope_278",
+        "detail": "Peer benchmark scope (Hanoi)"
+      }
+    ],
+    "rationale": "Ad_102 remains the optimal allocation choice for fulfilled paid featured-drink orders in Los Angeles with a cost per outcome of 4.33 USD and a cancellation rate of 4.35%. Based on delivery_2071, client spend should continue supporting ad_102. A creative recommendation is drawn from Gong cha Vietnam's ad_105 to introduce seasonal thematic elements."
+  }
+}

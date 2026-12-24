@@ -1,0 +1,202 @@
+{
+  "case_id": "case_378",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "decision_deadline": "2026-07-27",
+  "retrieved_scope_ids": [
+    "scope_215",
+    "scope_216"
+  ],
+  "eligible_scope_ids": [
+    "scope_215"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    },
+    {
+      "ad_id": "ad_175",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Picking up one tiramisu tea?",
+        "Check which drinks your shop has available.",
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style photos on a light textured background. The main photo on the left shows a CHAGEE milk tea cup with a dark cocoa dusting cap and handwritten labels pointing to 'layered, creamy, indulgent', 'silky cap & cocoa dusting', and 'tiramisu base'. The smaller photo on the right shows 'Da Hong Pao tea'. The CHAGEE logo appears at the top, and handwritten text at the bottom reads 'tearamisu Da Hong Pao Milk tea with Cap'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "Da Hong Pao",
+        "milk tea",
+        "cocoa dusting",
+        "English",
+        "CHAGEE",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_378",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 530
+        }
+      },
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 540
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "element": "Opening copy line",
+        "proposed_change": "Retain the added opening line 'Picking up one tiramisu tea? Check which drinks your shop has available.' which successfully drove higher fulfilled orders.",
+        "reference": "ad_175 copy element",
+        "reason": "Directly credited for improving fulfilled paid featured-drink orders in Los Angeles.",
+        "source_id": "ad_175"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_378",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-07-25, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_215",
+        "detail": "Eligible scope (Los Angeles, instagram_feed); cap 135"
+      },
+      {
+        "source_id": "scope_216",
+        "detail": "Ineligible scope (Orange County, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "ad_102 achieved $8.17 CPO with a 6.6% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "delivery_657",
+        "detail": "Delivery for ad_102 in scope_215 ($637.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_1370",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_752",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad_175",
+        "detail": "ad_175 achieved $3.93 CPO with a 7.41% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "delivery_658",
+        "detail": "Delivery for ad_175 in scope_215 ($637.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_1372",
+        "detail": "Qualifying outcome snapshot for ad_175"
+      },
+      {
+        "source_id": "secondary-report_753",
+        "detail": "Secondary metric snapshot for ad_175"
+      },
+      {
+        "source_id": "delivery_659",
+        "detail": "Ineligible scope delivery (ad_101 in scope_216, count=192)"
+      },
+      {
+        "source_id": "ab-test_378",
+        "detail": "Analyzed test proving ad_175 generated 162 outcomes at $3.93 CPO versus ad_102 generating 78 outcomes at $8.17 CPO."
+      }
+    ],
+    "rationale": "The single creative edit introducing the opening hook in ad_175 doubled fulfilled paid orders and dropped the cost per outcome from $8.17 to $3.93 while maintaining a safe cancellation rate of 7.41%. This successful variant can be rolled out and repeated across similar regional campaigns. All metrics strictly follow verified outcome reports."
+  }
+}

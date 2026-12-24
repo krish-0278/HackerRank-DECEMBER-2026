@@ -1,0 +1,280 @@
+{
+  "case_id": "case_531",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "decision_deadline": "2026-10-27",
+  "retrieved_scope_ids": [
+    "scope_219",
+    "scope_220"
+  ],
+  "eligible_scope_ids": [
+    "scope_219"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_107",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Try the Payment Link workflow in test mode.",
+        "Share your link, open it as a customer, and complete your first test checkout."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a dark baseball cap and clear-framed glasses speaks directly to the camera in an indoor setting. Throughout the video, various Stripe UI dashboard screens and checkout flows are displayed above him.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Host wearing a cap and glasses speaks to camera with caption TESTING"
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of host talking with TESTING caption"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Host talking with caption SYSTEMS"
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Host talking with caption BUSINESS"
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe dashboard product creation screen shown above host speaking with caption TAKES"
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe checkout preview screen shown above host speaking with caption PAYMENT"
+        },
+        {
+          "timestamp": "00:23.7",
+          "description": "Stripe customer checkout and payment options interface shown above host speaking with caption WALLETS"
+        },
+        {
+          "timestamp": "00:31.4",
+          "description": "Stripe analytics and reporting dashboard shown above host speaking with caption SECURITY"
+        }
+      ],
+      "detected_attributes": [
+        "stripe dashboard",
+        "payment link workflow",
+        "test mode",
+        "checkout ui",
+        "video explainer"
+      ]
+    },
+    {
+      "ad_id": "ad_177",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Open the assigned Payment Link in test mode before starting checkout.",
+        "Try the Payment Link workflow in test mode.",
+        "Share your link, open it as a customer, and complete your first test checkout."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing glasses and a dark cap talking to the camera with UI screen recordings of Stripe dashboards, product setup, and checkout workflows displayed above him.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Man talking to the camera with subtitle 'TESTING' showing."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Man speaking directly to the camera."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Man speaking with subtitle 'SYSTEMS' showing."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Man speaking with subtitle 'BUSINESS' showing."
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe UI product setup screen shown above the speaker."
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe buy button customization interface shown above the speaker."
+        },
+        {
+          "timestamp": "00:23.7",
+          "description": "Stripe checkout options interface showing payment methods like WeChat and Alipay."
+        },
+        {
+          "timestamp": "00:31.4",
+          "description": "Stripe analytics dashboard charts shown above the speaker."
+        }
+      ],
+      "detected_attributes": [
+        "video",
+        "talking head",
+        "Stripe dashboard",
+        "UI screen recording",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_531",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 606
+        }
+      },
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 510
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_177",
+        "element": "ad_copy",
+        "proposed_change": "Retain the opening line 'Open the assigned Payment Link in test mode before starting checkout.' as it significantly improved performance.",
+        "source_id": "ad_177"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_531",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line addition"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform",
+          "Placement",
+          "Media asset",
+          "CTA"
+        ],
+        "finding": "arm_02 (ad_177) achieved a $4.11 CPO compared to $8.21 for arm_01 (ad_107), while maintaining a safe misrouting rate of 1.18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_531",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-10-24, secondary live_mode_misrouting_rate <= 2%"
+      },
+      {
+        "source_id": "scope_219",
+        "detail": "Eligible scope (US Eastern, linkedin_feed); cap 140"
+      },
+      {
+        "source_id": "scope_220",
+        "detail": "Ineligible scope (US Pacific, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Candidate ad variant in scope_219"
+      },
+      {
+        "source_id": "delivery_663",
+        "detail": "Delivery for ad_107 in scope_219 ($689.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_1382",
+        "detail": "Qualifying outcome snapshot for ad_107"
+      },
+      {
+        "source_id": "secondary-report_758",
+        "detail": "Secondary metric snapshot for ad_107"
+      },
+      {
+        "source_id": "ad_177",
+        "detail": "Candidate ad variant in scope_219"
+      },
+      {
+        "source_id": "delivery_664",
+        "detail": "Delivery for ad_177 in scope_219 ($689.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_1384",
+        "detail": "Qualifying outcome snapshot for ad_177"
+      },
+      {
+        "source_id": "secondary-report_759",
+        "detail": "Secondary metric snapshot for ad_177"
+      },
+      {
+        "source_id": "delivery_665",
+        "detail": "Ineligible scope delivery (ad_108 in scope_220, count=198)"
+      },
+      {
+        "source_id": "ab-test_531",
+        "detail": "The addition of the test-mode instruction line reduced CPO by 50%."
+      }
+    ],
+    "rationale": "The creative edit in ad_177 successfully lowered the cost per outcome to $4.11 while keeping the live mode misrouting rate at 1.18%, well below the 2% limit. We recommend continuing to use ad_177 as the primary creative for all US Eastern test-mode checkout campaigns."
+  }
+}

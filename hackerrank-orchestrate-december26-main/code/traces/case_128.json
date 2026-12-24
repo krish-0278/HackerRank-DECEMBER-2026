@@ -1,0 +1,209 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieved_scope_ids": [
+    "scope_133",
+    "scope_134"
+  ],
+  "eligible_scope_ids": [
+    "scope_133"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_09",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Apple Watch Series 12",
+        "Buy now & save 5% with Target Circle Card",
+        "Restrictions apply",
+        "See Target.com/CircleCard for details",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An advertisement for Apple Watch Series 12 against a light grey background. At the top, a red banner reads 'New'. Main text reads 'The most accurate heart rate sensing in a wearable.'. Two brown Apple Watches with dark metallic mesh bands are displayed floating in the center, showing the front screen with a red heart rate interface (displaying 62 bpm) and the rear sensor glowing with green lights. Below the watches, the logo and text 'watch SERIES 12' appear, followed by legal fine print regarding heart rate accuracy studies.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown mesh band",
+        "heart rate sensor",
+        "English",
+        "Target"
+      ]
+    },
+    {
+      "ad_id": "ad_145",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check holiday pickup availability for this Apple Watch before you order.",
+        "Apple Watch Series 12.",
+        "Buy now & save 5% with Target Circle Card.",
+        "Restrictions apply. See Target.com/CircleCard for details.",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A vertical still image with a white background. At the top, a red box with white text reading 'New'. Below it, text reads 'The most accurate heart rate sensing in a wearable.'. Two Apple Watch Series 12 units with brown metallic mesh bands are shown floating against the background; the front watch shows a red heart rate UI screen reading '62 bpm', and the back watch shows the green sensor lights on the rear crystal. Below the watches, the text 'WATCH SERIES 12' appears next to the Apple logo, followed by small legal disclaimer text at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown metallic mesh band",
+        "heart rate UI",
+        "Target",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_128",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…‡ The button reads “Shop Now‡ Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.‡ The button reads “Shop Now‡ Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05."
+        ],
+        "finding": "arm_01 (ad_09, deliveries delivery_532): $814.87 spend, 91 outcomes ($8.95 CPO), secondary 5.49% (35/637, passes <= 6%) | arm_02 (ad_145, deliveries delivery_533): $814.87 spend, 154 outcomes ($5.29 CPO), secondary pending (settles 2026-12-23)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_128",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-19, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_133",
+        "detail": "Eligible scope (Twin Cities, facebook_feed); cap 125"
+      },
+      {
+        "source_id": "scope_134",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_133"
+      },
+      {
+        "source_id": "delivery_532",
+        "detail": "Delivery for ad_09 in scope_133 ($814.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_1120",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_621",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Candidate ad variant in scope_133 with secondary status pending settling on 2026-12-23"
+      },
+      {
+        "source_id": "delivery_533",
+        "detail": "Delivery for ad_145 in scope_133 ($814.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_1122",
+        "detail": "Qualifying outcome snapshot for ad_145"
+      },
+      {
+        "source_id": "secondary-report_622",
+        "detail": "Secondary metric snapshot for ad_145"
+      },
+      {
+        "source_id": "delivery_534",
+        "detail": "Ineligible scope delivery (ad_11 in scope_134, count=189)"
+      },
+      {
+        "source_id": "ab-test_128",
+        "detail": "Completed A/B comparison reported 2026-12-17"
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit in Twin Cities before the next flight because the secondary metric for treatment ad_145 is pending and will not settle until 2026-12-23, which is past the decision deadline of 2026-12-22. In the completed A/B test (ab-test_128), arm_02 generated 154 outcomes with a pending secondary fulfillment rate, whereas control arm_01 (ad_09) met all requirements with a confirmed 5.49% late gift fulfillment rate."
+  }
+}

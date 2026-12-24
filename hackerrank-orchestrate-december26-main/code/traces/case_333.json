@@ -1,0 +1,256 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "decision_deadline": "2026-05-21",
+  "retrieved_scope_ids": [
+    "scope_1413",
+    "scope_1414"
+  ],
+  "eligible_scope_ids": [
+    "scope_1413",
+    "scope_1414"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1413",
+        "quote_usd": 150,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1414",
+        "quote_usd": 65,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1413",
+        "quote_usd": 85,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1413",
+        "quote_usd": 97,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_72",
+          "ad_71"
+        ],
+        "max_spend_usd": 135,
+        "effective_on": "2026-05-18"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_71",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "In Panchvati, Nashik?",
+        "Visit the Amul Scooping Parlour",
+        "pick a flavour at the counter"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An image showing the exterior and interior view of an Amul Ice-cream Parlour. The top shows the Amul logo and store storefront with glass windows, inside seating with orange armchairs and small tables. The lower half has a solid blue background with white text reading 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and an address at the bottom. Various icons of ice cream cups and popsicles are scattered around in pink, purple, and orange circles.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "ice cream parlour",
+        "storefront",
+        "english",
+        "still image",
+        "location-based"
+      ]
+    },
+    {
+      "ad_id": "ad_72",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Near a participating Amul parlour in Parbhani?",
+        "Drop in to see the scoops and treats available in store."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An illustrated blue sky background featuring an Amul parlour storefront in red and white. Text overlays read 'ALL OF AMUL. ALL IN ONE PLACE.' at the top, and 'AMUL PARLOR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' at the bottom near a red map pin icon. Two staff members in red shirts are visible inside the shop.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "retail",
+        "parlour",
+        "location-based",
+        "en",
+        "still image",
+        "storefront"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_333",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 165
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "element": "headline",
+        "proposed_change": "Put the parlour name first to check if location errors are reduced",
+        "reference": "Draft creative question",
+        "reason": "Addresses the specific draft creative question regarding parlour name placement.",
+        "source_id": "case_333"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_72",
+          "ad_71"
+        ],
+        "varied": [
+          "Parlour name position"
+        ],
+        "held_fixed": [
+          "Targeting scope",
+          "CTA"
+        ],
+        "decision_rule": "Test whether showing the correct parlour name first reduces location errors under the shared cap."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_333",
+        "detail": "The shared cap published and effective on 2026-05-18 is $135, leaving $15 of unallocated budget from the $150 total."
+      },
+      {
+        "source_id": "scope_1413",
+        "detail": "Eligible scope (Parbhani, google_display); cap uncapped"
+      },
+      {
+        "source_id": "scope_1414",
+        "detail": "Eligible scope (Nashik, google_display); cap 150"
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Candidate ad variant in scope_1413"
+      },
+      {
+        "source_id": "delivery_2418",
+        "detail": "Delivery for ad_72 in scope_1413 ($677.65 spend)"
+      },
+      {
+        "source_id": "outcome-report_5072",
+        "detail": "Qualifying outcome snapshot for ad_72"
+      },
+      {
+        "source_id": "secondary-report_2429",
+        "detail": "Secondary metric snapshot for ad_72"
+      },
+      {
+        "source_id": "ad-limit_550",
+        "detail": "Active ad limit for ad_72 in scope_1413"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Candidate ad variant in scope_1414"
+      },
+      {
+        "source_id": "delivery_2419",
+        "detail": "Delivery for ad_71 in scope_1414 ($677.65 spend)"
+      },
+      {
+        "source_id": "outcome-report_5074",
+        "detail": "Qualifying outcome snapshot for ad_71"
+      },
+      {
+        "source_id": "secondary-report_2430",
+        "detail": "Secondary metric snapshot for ad_71"
+      },
+      {
+        "source_id": "ad-limit_551",
+        "detail": "Active ad limit for ad_71 in scope_1414"
+      }
+    ],
+    "rationale": "With the shared cap for ad_72 and ad_71 updated to $135 on 2026-05-18 out of the $150 budget, $15 can carry over to next week. The current allocation has $85 in Parbhani (ad_72) and $50 in Nashik (ad_71). The proposed A/B test evaluates placing the parlour name first to reduce location errors."
+  }
+}

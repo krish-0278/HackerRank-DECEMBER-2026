@@ -1,0 +1,343 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "decision_deadline": "2026-05-09",
+  "retrieved_scope_ids": [
+    "scope_1390",
+    "scope_1391"
+  ],
+  "eligible_scope_ids": [
+    "scope_1390",
+    "scope_1391"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_127",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order",
+        "Check availability at a participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A 15-second video set inside a moving subway train featuring multiple stylish women in trendy outfits dancing and holding/eating Hershey's Creme Bars. The final frame shows two hands holding up different Hershey's Creme Bars with text overlay reading 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A blonde woman in a yellow top and black skirt pulls a Hershey's Creme Bar out of her black bag inside a subway car."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The blonde woman looks at the HERSHEY'S chocolate bar in her hand."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up shot of the blonde woman taking a bite of the chocolate bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "The blonde woman dances while holding the opened chocolate bar in the subway."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to a brunette woman with bangs wearing a white top and black jacket dancing inside the subway."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Low-angle shot of a woman looking down toward the camera in the subway train."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A woman with dark hair and a black leather jacket poses on a subway platform with a train passing by."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Two hands hold up two different Hershey's Creme Bars with text overlay 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: glossy wrappers",
+        "flavor: Affogato HERSHEY'S Creme Bar",
+        "language: en",
+        "opening_shot: subway train interior",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_128",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "HERSHEY’S Creme Bars",
+        "Salted Caramel",
+        "Affogato",
+        "participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A close-up shot of a hand holding a Hershey's Salted Caramel Creme bar, followed by a hand holding an Affogato flavor bar, transitioning to multiple young women dancing inside a moving subway train, with a final text overlay displaying 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Hand holding a Hershey's Salted Caramel Creme King Size bar."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the Salted Caramel Creme bar packaging."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Hand switching to display the Hershey's Affogato King Size bar."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "Close-up of the Affogato flavor bar packaging."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Group of women dancing inside a subway train car."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Continuation of the group dancing in the subway car."
+        },
+        {
+          "timestamp": "00:05.0",
+          "description": "Final frame with text overlay reading 'NEW HERSHEY'S Creme Bars' over the dancing women."
+        }
+      ],
+      "detected_attributes": [
+        "food product",
+        "chocolate bar",
+        "Salted Caramel Creme",
+        "Affogato",
+        "King Size",
+        "English",
+        "subway setting",
+        "dancing"
+      ]
+    },
+    {
+      "ad_id": "ad_129",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Salted Caramel",
+        "Affogato",
+        "New HERSHEY’S Creme Bars"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A close-up of a hand holding a HERSHEY'S Salted Caramel Creme King Size candy bar, transitioning to an Affogato flavor bar, then cutting to a group of women dancing inside a subway train car with text overlay reading 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Hand holding a HERSHEY'S Salted Caramel Creme candy bar."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close up of the Salted Caramel Creme bar held in hand."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Hand switching to hold the HERSHEY'S Affogato creme bar."
+        },
+        {
+          "timestamp": "00:02",
+          "description": "Close up of the Affogato creme bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Group of women dancing inside a moving subway train."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Subway train dancing scene continuing with multiple performers."
+        },
+        {
+          "timestamp": "00:05",
+          "description": "Subway scene with overlay text 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "salted caramel creme",
+        "affogato",
+        "king size",
+        "subway setting",
+        "dance",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_195",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 143,
+          "denominator": 1793
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 136,
+          "denominator": 1785
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 448,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 194,
+          "denominator": 1261
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "element": "first_flavor_shot",
+        "proposed_change": "Isolate the Salted Caramel or Affogato first-flavor shot to test if qualified orders improve.",
+        "source_id": "ad_128"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_195",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-05-05, secondary featured_bar_substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1390",
+        "detail": "Northeast region (ad_127) achieved $4.98 CPO with a 7.98% substitution rate."
+      },
+      {
+        "source_id": "scope_1391",
+        "detail": "Midwest region (ad_128) achieved $7.66 CPO with a 7.62% substitution rate."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Candidate ad variant in scope_1390"
+      },
+      {
+        "source_id": "delivery_2387",
+        "detail": "Delivery for ad_127 in scope_1390 ($1593.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5010",
+        "detail": "Qualifying outcome snapshot for ad_127"
+      },
+      {
+        "source_id": "secondary-report_2398",
+        "detail": "Secondary metric snapshot for ad_127"
+      },
+      {
+        "source_id": "ad-limit_506",
+        "detail": "Active ad limit for ad_127 in scope_1390"
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Candidate ad variant in scope_1391"
+      },
+      {
+        "source_id": "delivery_2388",
+        "detail": "Delivery for ad_128 in scope_1391 ($1593.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5012",
+        "detail": "Qualifying outcome snapshot for ad_128"
+      },
+      {
+        "source_id": "secondary-report_2399",
+        "detail": "Secondary metric snapshot for ad_128"
+      },
+      {
+        "source_id": "ad-limit_507",
+        "detail": "Active ad limit for ad_128 in scope_1391"
+      },
+      {
+        "source_id": "ad_129",
+        "detail": "Candidate ad variant in scope_1390"
+      },
+      {
+        "source_id": "delivery_2389",
+        "detail": "Delivery for ad_129 in scope_1390 ($1593.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5014",
+        "detail": "Qualifying outcome snapshot for ad_129"
+      },
+      {
+        "source_id": "secondary-report_2400",
+        "detail": "Secondary metric snapshot for ad_129"
+      }
+    ],
+    "rationale": "We should split the $160 budget between the Northeast (scope_1390 with ad_127) and Midwest (scope_1391 with ad_128) approved markets, as both meet the secondary substitution limit of <=10%. The proposed creative comparison testing an isolated first-flavor shot is awaiting approval and should not alter today's active spend rollout."
+  }
+}

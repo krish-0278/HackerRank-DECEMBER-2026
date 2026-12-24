@@ -1,0 +1,192 @@
+{
+  "case_id": "case_276",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "decision_deadline": "2026-08-24",
+  "retrieved_scope_ids": [
+    "scope_1204",
+    "scope_1205"
+  ],
+  "eligible_scope_ids": [
+    "scope_1204"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_46",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning an AI factory?",
+        "Read the NVIDIA DGX guide",
+        "overview of the systems and infrastructure choices you’ll need to make"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A woman with long reddish-brown box braids and a black shirt is standing in a server room, opening or adjusting a large server rack unit with NVIDIA branding visible on the vertical handle. The server units are light-colored with a textured metallic finish, set against rows of dark server racks.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "server infrastructure",
+        "NVIDIA DGX",
+        "data center",
+        "AI factory",
+        "technology"
+      ]
+    },
+    {
+      "ad_id": "ad_47",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Sizing your next AI deployment?",
+        "Download the NVIDIA DGX guide",
+        "explore cost and capacity considerations for your infrastructure team"
+      ],
+      "cta": "Download",
+      "visual_summary": "A modern data center aisle with rows of server racks, light-colored raised flooring, and bright overhead lighting. The server racks feature distinct gold-toned front panels.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "data center",
+        "server racks",
+        "infrastructure",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_276",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "Visual and Copy",
+        "proposed_change": "Keep the server room visual featuring the server rack unit with NVIDIA branding visible on the vertical handle, alongside copy explicitly addressing AI factory planning and the NVIDIA DGX guide.",
+        "reference": "ad_46",
+        "reason": "Ad_46 meets all placement and secondary failure rate criteria while highlighting the correct infrastructure guidance.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_276",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-21, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1204",
+        "detail": "Allocated $120 to ad_46 for the Northeast scope."
+      },
+      {
+        "source_id": "scope_1205",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Ad 46 achieved a cost per outcome of $4.45 and a failed guide delivery rate of 5%, meeting the <=8% threshold."
+      },
+      {
+        "source_id": "delivery_2133",
+        "detail": "Delivery for ad_46 in scope_1204 ($400.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_4480",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_2179",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Candidate ad variant in scope_1204"
+      },
+      {
+        "source_id": "delivery_2134",
+        "detail": "Delivery for ad_47 in scope_1204 ($400.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_4482",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_2180",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "delivery_2135",
+        "detail": "Ineligible scope delivery (ad_49 in scope_1205, count=126)"
+      }
+    ],
+    "rationale": "Fund existing ad_46 under the placement review with $120, keeping the server room visual and NVIDIA DGX server rack handle visible. Ad_46 satisfies the secondary rule with a 5% failed guide delivery rate and achieves a $4.45 cost per outcome. Credit the first confirmed delivery of the AI factory guide after an eligible ad click."
+  }
+}

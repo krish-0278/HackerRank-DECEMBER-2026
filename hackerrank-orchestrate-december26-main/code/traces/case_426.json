@@ -1,0 +1,315 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "decision_deadline": "2026-12-11",
+  "retrieved_scope_ids": [
+    "scope_297",
+    "scope_298"
+  ],
+  "eligible_scope_ids": [
+    "scope_297",
+    "scope_298"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": null,
+        "arm_media_cost_usd": 23,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-12-08",
+        "min_recipients_per_arm": 19,
+        "available_recipients_per_arm": 24,
+        "daily_capacity_per_arm": 21,
+        "review_days": 2
+      }
+    ],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_297",
+        "limit_id": "ad-limit_25",
+        "requirement_summary": "London talent clearance for the new overlay begins 2026-12-11. The existing booth cut remains approved for rollout."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    },
+    {
+      "ad_id": "ad_23",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Cadbury Secret Santa vertical ad featuring a purple textured background with white dotted snowflake graphics and stitched border. Text at the top reads 'Send a free gift secretly to someone special.'. The 'Cadbury Secret Santa' logo is centered near the bottom with 'Search Cadbury Secret Santa' underneath. From around 00:01.4, an illustrated Santa Claus peeks in from the right side with a finger pressed to his lips in a shushing gesture.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white snowflake dots, top headline text, and Cadbury Secret Santa logo."
+        },
+        {
+          "timestamp": "00:01.4",
+          "description": "An illustrated Santa Claus peeks into the frame from the right side, holding a finger to his mouth to shush."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Santa continues peeking from the right side against the purple branded background."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte",
+        "flavor: chocolate",
+        "language: en",
+        "opening_shot: purple background with text and snowflakes",
+        "ui_element: logo and text footer"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 46,
+      "available_for_test_usd": 46,
+      "fits_budget": true,
+      "budget_margin_usd": 0,
+      "fits_capacity": true,
+      "delivery_days": 1,
+      "result_date": "2026-12-11",
+      "fits_deadline": true
+    }
+  ],
+  "output": {
+    "case_id": "case_426",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 51
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 59
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_21 original booth cut timing",
+          "ad_21 earlier poster instructions booth cut"
+        ],
+        "varied": [
+          "Timing of poster instructions in booth cut"
+        ],
+        "held_fixed": [
+          "Targeting scope",
+          "Media offer",
+          "CTA label"
+        ],
+        "decision_rule": "Select variant with lower cost_per_outcome provided rejected_eligible_area_claim_rate <= 8%",
+        "estimated_cost_usd": 46,
+        "available_for_test_usd": 46,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_426",
+        "detail": "Unallocated budget of $46 allows running a test with a result date of 2026-12-11, meeting the decision deadline."
+      },
+      {
+        "source_id": "scope_297",
+        "detail": "ad_21 is allocated $58 in Greater London with a confirmed CPO of $4.67 and secondary rejection rate of 5.88%."
+      },
+      {
+        "source_id": "scope_298",
+        "detail": "ad_23 is allocated $77 in West Midlands with a confirmed CPO of $6.22 and secondary rejection rate of 6.25%."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Candidate ad variant in scope_297"
+      },
+      {
+        "source_id": "delivery_765",
+        "detail": "Delivery for ad_21 in scope_297 ($112 spend)"
+      },
+      {
+        "source_id": "outcome-report_1529",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_834",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad-limit_25",
+        "detail": "Active ad limit for ad_21 in scope_297"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Candidate ad variant in scope_298"
+      },
+      {
+        "source_id": "delivery_766",
+        "detail": "Delivery for ad_23 in scope_298 ($112 spend)"
+      },
+      {
+        "source_id": "outcome-report_1531",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_835",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "delivery_767",
+        "detail": "Delivery for ad_23 in scope_297 ($112 spend)"
+      },
+      {
+        "source_id": "outcome-report_1533",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_836",
+        "detail": "Secondary metric snapshot for ad_23"
+      }
+    ],
+    "rationale": "After reserving allocations for ad_21 in Greater London ($58) and ad_23 in West Midlands ($77), $46 in unallocated budget remains. The proposed A/B test to move poster instructions earlier in the booth cut is fully funded by the remaining $46 and will produce results by 2026-12-11, well ahead of the December 13 Secret Santa review."
+  }
+}

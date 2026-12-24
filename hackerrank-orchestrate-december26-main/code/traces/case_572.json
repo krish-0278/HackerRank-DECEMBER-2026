@@ -1,0 +1,194 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "decision_deadline": "2026-08-30",
+  "retrieved_scope_ids": [
+    "scope_1337",
+    "scope_1338"
+  ],
+  "eligible_scope_ids": [
+    "scope_1337"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_131",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to LinkedIn Campaign Manager?",
+        "Use the sandbox exercise to take your first campaign from draft to published."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A man wearing a red sweater and dark trousers is sitting comfortably inside a unique, curved light-green cushioned seat in an office setting. He has his feet propped up on the edge of the seat and is holding a laptop. Large white text overlay reads 'Cut the bull$pend.' with the LinkedIn logo positioned below it.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "man",
+        "red sweater",
+        "laptop",
+        "green chair",
+        "office setting",
+        "text overlay",
+        "LinkedIn logo"
+      ]
+    },
+    {
+      "ad_id": "ad_132",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "3M+ views and no conversions?",
+        "Smells a lot like bullspend.",
+        "LinkedIn Ads"
+      ],
+      "cta": "Try the campaign exercise",
+      "visual_summary": "A woman wearing a reddish-brown sweater stands indoors holding a white mug, looking perplexed at smoke rising from a small beaker on a wooden tray with coffee beans. White text overlays read 'Cut the bull$pend.' and the LinkedIn logo.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "woman",
+        "smoke",
+        "coffee mug",
+        "LinkedIn logo",
+        "text overlay"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_572",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 378
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "ad_copy",
+        "proposed_change": "Move the high-level benefit 'New to LinkedIn Campaign Manager?' to the end of the copy, following the sandbox walkthrough instruction.",
+        "reason": "The current structure places the benefit first; reordering aligns with the requested workflow emphasis.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_572",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-27, secondary first_sandbox_publish_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1337",
+        "detail": "Eligible scope (Texas, linkedin_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1338",
+        "detail": "Ineligible scope (New York, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad 131 meets the sandbox publish failure rate limit of 10% with a verified rate of 7.84%."
+      },
+      {
+        "source_id": "delivery_2315",
+        "detail": "Delivery for ad_131 in scope_1337 ($457.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_4863",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_2332",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Candidate ad variant in scope_1337"
+      },
+      {
+        "source_id": "delivery_2316",
+        "detail": "Delivery for ad_132 in scope_1337 ($457.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_4865",
+        "detail": "Qualifying outcome snapshot for ad_132"
+      },
+      {
+        "source_id": "secondary-report_2333",
+        "detail": "Secondary metric snapshot for ad_132"
+      },
+      {
+        "source_id": "delivery_2317",
+        "detail": "Ineligible scope delivery (ad_134 in scope_1338, count=90)"
+      }
+    ],
+    "rationale": "Ad 131 is eligible for funding as it meets the secondary rule for sandbox publish failure rates. We recommend reordering the copy to prioritize the walkthrough instruction before the benefit statement to better align with the placement review requirements."
+  }
+}

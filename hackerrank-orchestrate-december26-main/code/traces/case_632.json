@@ -1,0 +1,213 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "decision_deadline": "2026-04-29",
+  "retrieved_scope_ids": [
+    "scope_194",
+    "scope_195"
+  ],
+  "eligible_scope_ids": [
+    "scope_194"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_168",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Ask a participating dealer to book a Kangoo E-Tech electric test drive.",
+        "Could the Kangoo E-Tech electric work for your next route?",
+        "Get a closer look at the van before you book a test drive."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A studio shot of a white Renault Kangoo Van against a grey gradient background. The text 'RENAULT KANGOO VAN' appears in the top-left corner in white, and the Renault diamond logo appears in the bottom-right corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "Renault",
+        "studio background",
+        "automotive"
+      ]
+    },
+    {
+      "ad_id": "ad_75",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Could the Kangoo E-Tech electric work for your next route?",
+        "Get a closer line at the van before you book a test drive."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A white Renault Kangoo Van parked against a grey studio background. Text overlay at the top left reads \"RENAULT KANGOO VAN\". The Renault diamond logo watermark is visible at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "studio background",
+        "renault logo",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_632",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 420
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "element": "Ad Copy",
+        "proposed_change": "Retain the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.'",
+        "reference": "ab-test_632",
+        "reason": "The addition of this specific call-to-action line significantly improved performance, reducing the cost per outcome from $9.61 to $4.44.",
+        "source_id": "ad_168"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Control: No opening call-to-action line.",
+          "Treatment: Added 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform, placement, media asset, and total spend."
+        ],
+        "finding": "The treatment (ad_168) achieved a cost per outcome of $4.44 compared to $9.61 for the control (ad_75), while maintaining a dealer no-show rate of 17.14% (within the 18% limit)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_632",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-04-25, secondary dealer_no_show_rate <= 18%"
+      },
+      {
+        "source_id": "scope_194",
+        "detail": "Eligible scope (Greater London, instagram_feed); cap 155"
+      },
+      {
+        "source_id": "scope_195",
+        "detail": "Ineligible scope (West Midlands, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_194"
+      },
+      {
+        "source_id": "delivery_625",
+        "detail": "Delivery for ad_75 in scope_194 ($461.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_1306",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_718",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad_168",
+        "detail": "Ad variant 168 achieved 104 outcomes at a $4.44 CPO."
+      },
+      {
+        "source_id": "delivery_626",
+        "detail": "Delivery for ad_168 in scope_194 ($461.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_1308",
+        "detail": "Qualifying outcome snapshot for ad_168"
+      },
+      {
+        "source_id": "secondary-report_719",
+        "detail": "Secondary metric snapshot for ad_168"
+      },
+      {
+        "source_id": "delivery_627",
+        "detail": "Ineligible scope delivery (ad_76 in scope_195, count=124)"
+      },
+      {
+        "source_id": "ab-test_632",
+        "detail": "A/B test confirmed that adding the dealer booking prompt reduced CPO by over 50%."
+      }
+    ],
+    "rationale": "The account team is correct; adding the specific instruction to 'Ask a participating dealer to book a Kangoo E-Tech electric test drive' to the ad copy resulted in a superior cost per outcome of $4.44 compared to $9.61 for the control. This change is highly effective and should be repeated across all similar campaigns targeting small fleet buyers to maintain the secondary metric of dealer no-show rates below the 18% threshold."
+  }
+}

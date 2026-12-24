@@ -1,0 +1,259 @@
+{
+  "case_id": "case_606",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieved_scope_ids": [
+    "scope_1363",
+    "scope_1364",
+    "scope_1365"
+  ],
+  "eligible_scope_ids": [
+    "scope_1364"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_50",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping for a Calico Critters fan?",
+        "Take a closer look at the Cozy Cottage playset",
+        "check delivery before you order"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 15-second video ad featuring Calico Critters animal figurines and the Red Roof Cozy Cottage playset. Children are shown playing with the house and figures, and the packaging box is displayed at the end.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Wide shot of the Calico Critters Red Roof Cozy Cottage with a large group of animal figurines standing in front on green grass."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Calico Critters logo appears on the top left over the cottage scene."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Continued shot of the family of critter figurines gathered in front of the house."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young boy playing with the Cozy Cottage toy, opening the front door while holding a figurine."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Exterior view of the Calico Critters house in a sunny outdoor setting."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Split screen showing close-up details of the front entrance on the left and interior furniture with a figurine on the right."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A young girl smiling and holding up a Calico Critter figurine next to the playset."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Final product shot showing the Calico Critters Red Roof Cozy Cottage Starter Home packaging box on the left and the open interior layout on the right."
+        }
+      ],
+      "detected_attributes": [
+        "product: Calico Critters Red Roof Cozy Cottage Starter Home",
+        "brand: Barnes & Noble",
+        "opening_shot: Wide outdoor scene with multiple critter figurines and house",
+        "featured_elements: Animal figurines,Dollhouse playset,Children playing,Product packaging"
+      ]
+    },
+    {
+      "ad_id": "ad_51",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Set the scene for a new story with the Calico Critters Country Home playset",
+        "See what comes in the set at Barnes & Noble",
+        "Each set sold separately."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A video advertisement featuring the Calico Critters Country Home playset. A young girl plays with the detailed dollhouse and miniature animal figures in a cozy living room setting. The video showcases various rooms, furniture, and numerous flocked animal characters dressed in miniature outfits, with a disclaimer stating 'Each set sold separately.' The framing includes a festive red border with white snowflakes at the top and bottom, and the 'Calico Critters' logo centered at the top.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Blurred shot of the Calico Critters Country Home playset on a wooden surface inside a room."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Camera focuses slightly closer on the multi-level dollhouse with red roofs."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Clear view of the closed Country Home playset showing windows, doors, and a balcony."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young girl with a white bow in her hair touches and interacts with the playset."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The playset opens up to reveal furnished interior rooms with multiple Calico Critters figures and accessories; text overlay reads 'Each set sold separately.'"
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Close-up of two rabbit Calico Critters figures standing in front of a miniature wooden door."
+        },
+        {
+          "timestamp": "00:15.5",
+          "description": "Multiple Calico Critters animal figures gathered inside a decorated room next to a miniature Christmas tree and piano."
+        },
+        {
+          "timestamp": "00:20.5",
+          "description": "Wider shot of various animal characters gathered around the Christmas tree and furniture in the playset's interior."
+        }
+      ],
+      "detected_attributes": [
+        "toy",
+        "dollhouse",
+        "calico critters",
+        "barnes and noble",
+        "holiday theme",
+        "children's toy"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_606",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "spend_usd": 1320.5,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "net_value",
+          "value": 3359.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 270
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "spend_usd": 1320.5,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "net_value",
+          "value": 2319.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_606",
+        "detail": "net_value budget $125, cutoff 2026-12-20, secondary late_gift_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1364",
+        "detail": "Ad_50 generated a net_value of $3359.50, outperforming ad_51 which generated $2319.50."
+      },
+      {
+        "source_id": "scope_1363",
+        "detail": "Ineligible scope (Northeast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1365",
+        "detail": "Ineligible scope (Midwest, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_1364"
+      },
+      {
+        "source_id": "delivery_2349",
+        "detail": "Delivery for ad_50 in scope_1364 ($1320.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_4933",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_2362",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_1364"
+      },
+      {
+        "source_id": "delivery_2350",
+        "detail": "Delivery for ad_51 in scope_1364 ($1320.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_4935",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_2363",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "delivery_2351",
+        "detail": "Ineligible scope delivery (ad_51 in scope_1365, count=280)"
+      },
+      {
+        "source_id": "delivery_2352",
+        "detail": "Reference delivery data confirms ad_50's superior performance in the Northeast region."
+      }
+    ],
+    "rationale": "Ad_50 is the clear leader for net contribution, generating $3359.50 compared to ad_51's $2319.50. The Northeast region remains the most viable area for spend, as it meets the late_gift_delivery_rate requirement of 4.44%."
+  }
+}

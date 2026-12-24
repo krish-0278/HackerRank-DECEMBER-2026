@@ -1,0 +1,166 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_838",
+    "scope_839"
+  ],
+  "eligible_scope_ids": [
+    "scope_838",
+    "scope_839"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_838",
+        "limit_id": "ad-limit_270",
+        "requirement_summary": "Next release for featured multipacks in the local fulfillment window."
+      },
+      {
+        "scope_id": "scope_839",
+        "limit_id": "ad-limit_271",
+        "requirement_summary": "Approved local backup capacity."
+      },
+      {
+        "scope_id": "scope_838",
+        "limit_id": "ad-limit_269",
+        "requirement_summary": "Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_312",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_312",
+        "detail": "Ad ad_67 is allocated the full $145 budget for fulfilled featured multipack orders with a cost per outcome of $4.75 and a stock-related cancellation rate of 5.56%."
+      },
+      {
+        "source_id": "scope_838",
+        "detail": "Eligible scope (Greater London, youtube_in_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_839",
+        "detail": "Eligible scope (West Midlands, youtube_in_feed); cap uncapped"
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Candidate ad variant in scope_838"
+      },
+      {
+        "source_id": "delivery_1602",
+        "detail": "Delivery for ad_67 in scope_838 ($941.05 spend)"
+      },
+      {
+        "source_id": "outcome-report_3369",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_1671",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Active ad limit for ad_67 in scope_838"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_839"
+      },
+      {
+        "source_id": "delivery_1603",
+        "detail": "Delivery for ad_68 in scope_839 ($941.05 spend)"
+      },
+      {
+        "source_id": "outcome-report_3371",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1672",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "ad-limit_271",
+        "detail": "Active ad limit for ad_68 in scope_839"
+      }
+    ],
+    "rationale": "The entire $145 budget is allocated to ad_67 in Greater London, achieving a cost per outcome of $4.75 and satisfying the secondary cancellation rule at 5.56%."
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "decision_deadline": "2026-12-13",
+  "retrieved_scope_ids": [
+    "scope_521",
+    "scope_522"
+  ],
+  "eligible_scope_ids": [
+    "scope_521"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    },
+    {
+      "ad_id": "ad_23",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Cadbury Secret Santa vertical ad featuring a purple textured background with white dotted snowflake graphics and stitched border. Text at the top reads 'Send a free gift secretly to someone special.'. The 'Cadbury Secret Santa' logo is centered near the bottom with 'Search Cadbury Secret Santa' underneath. From around 00:01.4, an illustrated Santa Claus peeks in from the right side with a finger pressed to his lips in a shushing gesture.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white snowflake dots, top headline text, and Cadbury Secret Santa logo."
+        },
+        {
+          "timestamp": "00:01.4",
+          "description": "An illustrated Santa Claus peeks into the frame from the right side, holding a finger to his mouth to shush."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Santa continues peeking from the right side against the purple branded background."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte",
+        "flavor: chocolate",
+        "language: en",
+        "opening_shot: purple background with text and snowflakes",
+        "ui_element: logo and text footer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_380",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85,
+          "meets_limit": true,
+          "numerator": 106,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 81.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85,
+          "meets_limit": false,
+          "numerator": 98,
+          "denominator": 120
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "approved poster targeting / callout",
+        "proposed_change": "Increase emphasis on approved poster locations to lift the audited QR entry share above the 85% requirement.",
+        "reference": "secondary-report_2514",
+        "reason": "ad_23 achieved a lower cost per outcome ($6.41) but failed the secondary approved poster share limit at 81.67%.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_380",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-12-11, secondary approved_poster_share_of_qr_entries >= 85%"
+      },
+      {
+        "source_id": "scope_521",
+        "detail": "Eligible scope (Greater London); cap $135"
+      },
+      {
+        "source_id": "scope_522",
+        "detail": "Ineligible scope (Dublin, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Eligible variant meeting secondary metric requirement at 88.33% and cost per outcome of $9.62"
+      },
+      {
+        "source_id": "delivery_1107",
+        "detail": "Delivery for ad_21 in scope_521 ($538.79 spend)"
+      },
+      {
+        "source_id": "outcome-report_2306",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_2513",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Variant with lower cost per outcome ($6.41) but failed secondary approved poster share at 81.67%"
+      },
+      {
+        "source_id": "delivery_1108",
+        "detail": "Delivery for ad_23 in scope_521 ($538.79 spend)"
+      },
+      {
+        "source_id": "outcome-report_2305",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_2514",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "delivery_1109",
+        "detail": "Ineligible scope delivery (ad_21 in scope_522, count=161)"
+      }
+    ],
+    "rationale": "Ad variant ad_21 is selected as the lowest-cost eligible cut because it successfully meets the secondary approved poster share requirement of at least 85% with an audited rate of 88.33%. Although ad_23 has a lower cost per outcome ($6.41 vs $9.62), it is disqualified due to failing the secondary threshold at 81.67%. Therefore, the full $135 budget is allocated to ad_21."
+  }
+}

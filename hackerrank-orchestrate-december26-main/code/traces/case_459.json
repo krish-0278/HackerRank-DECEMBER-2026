@@ -1,0 +1,300 @@
+{
+  "case_id": "case_459",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "decision_deadline": "2026-02-25",
+  "retrieved_scope_ids": [
+    "scope_1305",
+    "scope_1306",
+    "scope_1307"
+  ],
+  "eligible_scope_ids": [
+    "scope_1306"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_24",
+        "scope_id": "scope_1306",
+        "quote_usd": 28,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_24",
+        "scope_id": "scope_1306",
+        "quote_usd": 22,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_24",
+        "scope_id": "scope_1306",
+        "quote_usd": 19,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [
+      {
+        "label": "Standard",
+        "arm_media_cost_usd": 28,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-02-22",
+        "min_recipients_per_arm": 24,
+        "available_recipients_per_arm": 30,
+        "daily_capacity_per_arm": 12,
+        "review_days": 2
+      },
+      {
+        "label": "Accelerated",
+        "arm_media_cost_usd": 22,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-02-22",
+        "min_recipients_per_arm": 16,
+        "available_recipients_per_arm": 13,
+        "daily_capacity_per_arm": 16,
+        "review_days": 2
+      },
+      {
+        "label": "Provisional accelerated",
+        "arm_media_cost_usd": 19,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-02-22",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": 28,
+        "daily_capacity_per_arm": null,
+        "review_days": 2
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_24",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Teams building the same API twice?",
+        "Download Postman's platform engineering guide",
+        "improve API ownership and governance"
+      ],
+      "cta": "Download",
+      "visual_summary": "White and orange gradient background with the Postman logo at the top left. Large black text reading 'A faster way to tame API sprawl.' followed by smaller text 'Platform engineering tips for a growing API footprint.' An orange button labeled 'Read the guide' on the left. On the right, an image of an ebook cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' featuring graphic illustrations of UI windows and icons.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "guide",
+        "ebook",
+        "API",
+        "platform engineering",
+        "orange and white background",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_25",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Building APIs in financial services?",
+        "Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background featuring the Postman logo and text 'A faster way to tame API sprawl.' and 'Platform engineering tips for a growing API footprint.' An orange button says 'Read the guide'. On the right is a graphic of an e-book titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' with illustrations of a bank, UI windows, and coins.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "guide",
+        "financial services",
+        "API",
+        "Postman",
+        "orange gradient"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 56,
+      "available_for_test_usd": 112,
+      "fits_budget": true,
+      "budget_margin_usd": 56,
+      "fits_capacity": true,
+      "delivery_days": 2,
+      "result_date": "2026-02-26",
+      "fits_deadline": false
+    },
+    {
+      "estimated_cost_usd": 44,
+      "available_for_test_usd": 112,
+      "fits_budget": true,
+      "budget_margin_usd": 68,
+      "fits_capacity": false,
+      "delivery_days": 1,
+      "result_date": "2026-02-25",
+      "fits_deadline": false
+    },
+    {
+      "estimated_cost_usd": 38,
+      "available_for_test_usd": 112,
+      "fits_budget": true,
+      "budget_margin_usd": 74
+    }
+  ],
+  "output": {
+    "case_id": "case_459",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "allocation_usd": 28
+      }
+    ],
+    "unallocated_budget_usd": 112,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 43
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "ad_copy",
+        "proposed_change": "Shift copy focus from niche financial services to general API ownership and governance messaging used in ad_24.",
+        "reference": "ad_24 ad_copy",
+        "reason": "ad_24 achieved a lower cost_per_outcome of $5.29 USD compared to $7.40 USD for ad_25 while meeting the <= 8% failed delivery rate cap.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24",
+          "ad_25"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "cta",
+          "region"
+        ],
+        "decision_rule": "Select the variant with lower cost_per_outcome provided failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 112,
+        "fits_budget": true,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_459",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-02-22, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1306",
+        "detail": "scope_1306 received the $28 deterministic allocation for ad_24 in the United States."
+      },
+      {
+        "source_id": "scope_1305",
+        "detail": "Ineligible scope (United States, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1307",
+        "detail": "Ineligible scope (Canada, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "ad_24 generated a confirmed cost_per_outcome of $5.29 USD with a 4.65% failed guide delivery rate."
+      },
+      {
+        "source_id": "delivery_2271",
+        "detail": "Delivery for ad_24 in scope_1306 ($74.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_4771",
+        "detail": "Qualifying outcome snapshot for ad_24"
+      },
+      {
+        "source_id": "secondary-report_2296",
+        "detail": "Secondary metric snapshot for ad_24"
+      },
+      {
+        "source_id": "ad-limit_701",
+        "detail": "Active ad limit for ad_24 in scope_1306"
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "ad_25 delivered a higher cost_per_outcome of $7.40 USD with a 6.38% failed guide delivery rate."
+      },
+      {
+        "source_id": "delivery_2272",
+        "detail": "Delivery for ad_25 in scope_1306 ($74.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_4773",
+        "detail": "Qualifying outcome snapshot for ad_25"
+      },
+      {
+        "source_id": "secondary-report_2297",
+        "detail": "Secondary metric snapshot for ad_25"
+      },
+      {
+        "source_id": "delivery_2273",
+        "detail": "Ineligible scope delivery (ad_25 in scope_1307, count=24)"
+      }
+    ],
+    "rationale": "Funding the supported US general guide allocates $28 to ad_24 in scope_1306, which achieves a confirmed cost_per_outcome of $5.29 USD and meets the 8% failed delivery cap (4.65%). The team cannot run a meaningful opening-copy test by the February 25 readout deadline because the larger sample test requires delivery through February 26 (missing the deadline), while the alternative fails capacity constraints."
+  }
+}

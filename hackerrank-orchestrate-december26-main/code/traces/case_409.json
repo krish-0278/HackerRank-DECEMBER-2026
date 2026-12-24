@@ -1,0 +1,268 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "decision_deadline": "2026-02-01",
+  "retrieved_scope_ids": [
+    "scope_1281",
+    "scope_1282"
+  ],
+  "eligible_scope_ids": [
+    "scope_1281"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "rollout-ready creative A/B test",
+        "arm_media_cost_usd": 60,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-01-29",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1281",
+        "limit_id": "ad-limit_898",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1281",
+        "limit_id": "ad-limit_897",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1281",
+        "limit_id": "ad-limit_895",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot."
+      },
+      {
+        "scope_id": "scope_1281",
+        "limit_id": "ad-limit_893",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_212",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your dresser model",
+        "request IKEA’s free wall-anchoring kit"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A woman stands next to a tilted white dresser with multiple drawers open, pointing at it with a warning gesture. The dresser has items on top including a lamp, photo frame, and decorative objects, while the drawers contain clothes, toys, and textiles. The woman wears a red cardigan over a floral top and dark pants.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white dresser",
+        "safety campaign",
+        "english",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_213",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your dresser model",
+        "IKEA’s free wall-anchoring kit"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An adult woman wearing a red cardigan and dark pants stands with arms crossed, holding a cordless drill. In the background, a young child plays with colorful blocks on the floor near a white dresser and a lit lamp on a surface. Text overlay at the top reads: \"Anchoring furniture keeps homes safer\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "english",
+        "still image",
+        "family context",
+        "safety kit",
+        "furniture anchoring"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 120,
+      "available_for_test_usd": 120,
+      "fits_budget": true,
+      "budget_margin_usd": 0
+    }
+  ],
+  "output": {
+    "case_id": "case_409",
+    "allocations_json": [],
+    "unallocated_budget_usd": 120,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "ad_copy",
+        "proposed_change": "Test an alternative callout emphasizing child safety context or family protection upfront, building on ad_213 which achieved a lower cost per outcome ($14.07) compared to ad_212 ($19.15).",
+        "reference": "ad_213",
+        "reason": "ad_213 outperformed ad_212 in cost per outcome while maintaining an eligible rejection rate of 8.82% (passing the <= 12% secondary rule).",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_409",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_213, deliveries delivery_2238): $689.43 spend, 49 outcomes ($14.07 CPO), secondary 8.82% (42/476, passes <= 12%) | arm_02 (ad_212, deliveries delivery_2239): $689.43 spend, 36 outcomes ($19.15 CPO), secondary 9.8% (35/357, passes <= 12%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy refinement on top-performing variant ad_213"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, and CTA"
+        ],
+        "decision_rule": "Deploy follow-up test if budget permits and marginal cost per outcome remains <= target threshold.",
+        "estimated_cost_usd": 120,
+        "available_for_test_usd": 120,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_409",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-01-29, secondary kit_eligibility_rejection_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1281",
+        "detail": "Eligible scope (New York City, google_display); cap 120"
+      },
+      {
+        "source_id": "scope_1282",
+        "detail": "Ineligible scope (Chicago, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "ad_213 achieved a cost per outcome of $14.07 and a kit eligibility rejection rate of 8.82% (42/476), passing the <= 12% rule."
+      },
+      {
+        "source_id": "delivery_2238",
+        "detail": "Delivery for ad_213 in scope_1281 ($689.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_5260",
+        "detail": "Qualifying outcome snapshot for ad_213"
+      },
+      {
+        "source_id": "secondary-report_2266",
+        "detail": "Secondary metric snapshot for ad_213"
+      },
+      {
+        "source_id": "ad-limit_897",
+        "detail": "Active ad limit for ad_213 in scope_1281"
+      },
+      {
+        "source_id": "ad_212",
+        "detail": "Candidate ad variant in scope_1281"
+      },
+      {
+        "source_id": "delivery_2239",
+        "detail": "Delivery for ad_212 in scope_1281 ($689.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_5261",
+        "detail": "Qualifying outcome snapshot for ad_212"
+      },
+      {
+        "source_id": "secondary-report_2267",
+        "detail": "Secondary metric snapshot for ad_212"
+      },
+      {
+        "source_id": "ad-limit_898",
+        "detail": "Active ad limit for ad_212 in scope_1281"
+      },
+      {
+        "source_id": "delivery_2240",
+        "detail": "Ineligible scope delivery (ad_02 in scope_1282, count=69)"
+      },
+      {
+        "source_id": "ab-test_409",
+        "detail": "Analyzed A/B test ab-test_409 compared arm_01 (ad_213) and arm_02 (ad_212), showing superior efficiency for ad_213."
+      }
+    ],
+    "rationale": "Existing comparison ab-test_409 confirms that arm_01 (ad_213) successfully delivers a lower cost per outcome ($14.07) than ad_212 ($19.15) while satisfying the secondary rejection rate threshold of 8.82% (<= 12%). Eligible wall-anchoring kit requests are counted once after fulfillment confirmation. We can take ad_213 live today, and test a further copy refinement within the $120 budget constraint."
+  }
+}

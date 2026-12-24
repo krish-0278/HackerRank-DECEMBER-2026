@@ -1,0 +1,337 @@
+{
+  "case_id": "case_216",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "decision_deadline": "2026-03-29",
+  "retrieved_scope_ids": [
+    "scope_1169",
+    "scope_1170"
+  ],
+  "eligible_scope_ids": [
+    "scope_1169"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_194",
+        "scope_id": "scope_1169",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_195",
+        "scope_id": "scope_1169",
+        "quote_usd": 160,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [
+      {
+        "label": "Follow-up A/B test isolating the cast-led opening versus alternative teaser framing while keeping approved cues fixed",
+        "arm_media_cost_usd": 80,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-03-26",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1169",
+        "limit_id": "ad-limit_784",
+        "requirement_summary": "The “Samsung presents” introduction must be visible in the served window for ad_194 in the teaser slot."
+      },
+      {
+        "scope_id": "scope_1169",
+        "limit_id": "ad-limit_783",
+        "requirement_summary": "The “Samsung presents” introduction must be visible in the served window for ad_195 in the teaser slot."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_194",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Explore what you can do on the Galaxy Z Fold8."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A video advertisement featuring people sitting on a couch in an indoor setting. A woman holds an unfolded light purple Samsung Galaxy Z Fold8 smartphone showing a time display of 12:45. Text overlays include 'SAMSUNG presents', 'switchers', and disclaimer text about Quick Share.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'SAMSUNG presents' appears over a living room scene with a woman holding a phone."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text changes to 'switchers'."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Close-up shot of the woman sitting on the couch."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to another person sitting across, looking attentive."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Close-up of the woman holding the open light purple Samsung Galaxy Z Fold8 with legal disclaimer text at the bottom."
+        }
+      ],
+      "detected_attributes": [
+        "purple finish",
+        "foldable phone",
+        "english copy",
+        "living room opening shot",
+        "UI time display"
+      ]
+    },
+    {
+      "ad_id": "ad_195",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Explore what you can do on the Galaxy Z Fold8."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An indoor living room scene featuring two individuals seated on a blue sofa. A woman with long curly dark hair wearing a light yellow cardigan and denim jeans sits holding a white smartphone, while a man in an olive green knitted shirt sits next to her holding another smartphone. Overlays in the opening frames display the text 'SAMSUNG presents' and 'switchers' in bold white capital and lowercase lettering.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman seated on a blue couch holding a phone, with text overlay 'SAMSUNG presents'."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up continuation of the opening frame with the 'SAMSUNG presents' text overlay."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "Slight camera adjustment while the woman holds a white phone on the couch."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The text overlay changes to the word 'switchers' in white lowercase letters."
+        },
+        {
+          "timestamp": "00:01.9",
+          "description": "Cut to a close-up of the man in the green button-down shirt looking to the side."
+        },
+        {
+          "timestamp": "00:02.7",
+          "description": "The man in the green shirt makes a facial expression and looks towards the woman."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Cut back to the woman sitting on the sofa looking attentively toward the side."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Close-up of the woman continuing to look towards the side in conversation."
+        }
+      ],
+      "detected_attributes": [
+        "brand:Samsung",
+        "product:Galaxy Z Fold8",
+        "language:en",
+        "opening_shot:living room",
+        "actors:two people"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 160,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -160
+    }
+  ],
+  "output": {
+    "case_id": "case_216",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        }
+      },
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "visual_summary",
+        "proposed_change": "Isolate the white smartphone variant held by the woman in the indoor living room scene at timestamp 00:00.2.",
+        "reference": "delivery_2083",
+        "reason": "arm_02 (ad_195) successfully outperformed ad_194 with 93 outcomes at a $8.34 CPO and 6.56% return rate.",
+        "source_id": "scope_1169"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_216",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation of the video edit and smartphone color/model in the scene."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_194, deliveries delivery_2084): $775.44 spend, 69 outcomes ($11.24 CPO), secondary 7.46% (40/536, passes <= 10%) | arm_02 (ad_195, deliveries delivery_2083): $775.44 spend, 93 outcomes ($8.34 CPO), secondary 6.56% (28/427, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_216",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-03-26, secondary eligible_fold8_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1169",
+        "detail": "Ad variant ad_195 achieved an improved CPO of $8.34 USD and a return rate of 6.56%."
+      },
+      {
+        "source_id": "scope_1170",
+        "detail": "Ineligible scope (Texas, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_195",
+        "detail": "Candidate ad variant in scope_1169"
+      },
+      {
+        "source_id": "delivery_2083",
+        "detail": "Delivery for ad_195 in scope_1169 ($775.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5222",
+        "detail": "Qualifying outcome snapshot for ad_195"
+      },
+      {
+        "source_id": "secondary-report_2134",
+        "detail": "Secondary metric snapshot for ad_195"
+      },
+      {
+        "source_id": "ad-limit_783",
+        "detail": "Active ad limit for ad_195 in scope_1169"
+      },
+      {
+        "source_id": "ad_194",
+        "detail": "Candidate ad variant in scope_1169"
+      },
+      {
+        "source_id": "delivery_2084",
+        "detail": "Delivery for ad_194 in scope_1169 ($775.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5223",
+        "detail": "Qualifying outcome snapshot for ad_194"
+      },
+      {
+        "source_id": "secondary-report_2135",
+        "detail": "Secondary metric snapshot for ad_194"
+      },
+      {
+        "source_id": "ad-limit_784",
+        "detail": "Active ad limit for ad_194 in scope_1169"
+      },
+      {
+        "source_id": "delivery_2085",
+        "detail": "Ineligible scope delivery (ad_45 in scope_1170, count=162)"
+      },
+      {
+        "source_id": "ab-test_216",
+        "detail": "Analyzed comparison ab-test_216 confirms arm_02 (ad_195) outperformed arm_01 (ad_194)."
+      },
+      {
+        "source_id": "video-segment_522",
+        "detail": "Segment 0-1667ms: 11879->9384 playbacks, 47 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_523",
+        "detail": "Segment 1667-3700ms: 9384->7364 playbacks, 78 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_524",
+        "detail": "Segment 3700-5200ms: 7364->6533 playbacks, 62 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_519",
+        "detail": "Segment 7800-9147ms: 14918->11785 playbacks, 54 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_520",
+        "detail": "Segment 9147-10789ms: 11785->9249 playbacks, 91 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_521",
+        "detail": "Segment 10789-12000ms: 9249->8204 playbacks, 73 CTA clicks"
+      }
+    ],
+    "rationale": "The team can utilize the observed lift from arm_02 (ad_195), which achieved 93 outcomes at an improved CPO of $8.34 USD and a 6.56% return rate. Ad_195 can go live today, featuring the white smartphone held by the woman at timestamp 00:00.2 in delivery_2083. A follow-up A/B test should isolate specific interaction frames or UI display elements while holding the approved cue, audience, placement, and offer fixed."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "case_id": "case_461",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "decision_deadline": "2026-10-22",
+  "retrieved_scope_ids": [
+    "scope_560",
+    "scope_561"
+  ],
+  "eligible_scope_ids": [
+    "scope_560"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_461",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 67,
+          "denominator": 670
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate early-access hooks into ad_98 copy to align with the higher performing messaging of ad_97.",
+        "reference": "ad_97 ad_copy",
+        "reason": "ad_97 attained a superior cost_per_outcome ($3.69 USD vs $4.85 USD) while keeping the seven-day uninstall rate within the 10% limit.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_461",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-18, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_560",
+        "detail": "scope_560 is the eligible targeting scope receiving the full $130 allocation."
+      },
+      {
+        "source_id": "scope_561",
+        "detail": "Ineligible scope (Texas, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "ad_97 achieved a confirmed cost_per_outcome of $3.69 USD with a 10% seven-day uninstall rate."
+      },
+      {
+        "source_id": "delivery_1166",
+        "detail": "Delivery for ad_97 in scope_560 ($775.4 spend)"
+      },
+      {
+        "source_id": "outcome-report_2437",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_1235",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "ad_98 recorded a cost_per_outcome of $4.85 USD with an 8% seven-day uninstall rate."
+      },
+      {
+        "source_id": "delivery_1167",
+        "detail": "Delivery for ad_98 in scope_560 ($775.4 spend)"
+      },
+      {
+        "source_id": "outcome-report_2439",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1236",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "delivery_1168",
+        "detail": "Ineligible scope delivery (ad_97 in scope_561, count=270)"
+      }
+    ],
+    "rationale": "ad_97 earns the full $130 budget allocation in scope_560 by delivering the lowest cost per fulfilled first order at $3.69 USD while satisfying the 10% seven-day uninstall cap. ad_98 delivered a higher cost_per_outcome at $4.85 USD, making ad_97 the most efficient qualified choice."
+  }
+}

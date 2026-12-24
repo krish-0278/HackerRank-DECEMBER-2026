@@ -1,0 +1,225 @@
+{
+  "case_id": "case_611",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "decision_deadline": "2026-10-12",
+  "retrieved_scope_ids": [
+    "scope_1058",
+    "scope_1059",
+    "scope_1060"
+  ],
+  "eligible_scope_ids": [
+    "scope_1058",
+    "scope_1059"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_611",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 116
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1059"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 244
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1059"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 340
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_611",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-10-09, secondary first_exercise_test_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1058",
+        "detail": "Scope 1058 is the only eligible region for the $125 budget allocation."
+      },
+      {
+        "source_id": "scope_1059",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_1060",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad 135 achieved a cost_per_outcome of $3.71 in scope_1058, outperforming ad_136 ($6.19)."
+      },
+      {
+        "source_id": "delivery_1926",
+        "detail": "Delivery for ad_135 in scope_1058 ($297.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_4049",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1995",
+        "detail": "Ad 135 maintains a 10.34% test failure rate, meeting the <12% secondary metric requirement."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Candidate ad variant in scope_1058"
+      },
+      {
+        "source_id": "delivery_1927",
+        "detail": "Delivery for ad_136 in scope_1058 ($297.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_4051",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1996",
+        "detail": "Secondary metric snapshot for ad_136"
+      },
+      {
+        "source_id": "delivery_1928",
+        "detail": "Delivery for ad_135 in scope_1059 ($297.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_4053",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1997",
+        "detail": "Secondary metric snapshot for ad_135"
+      },
+      {
+        "source_id": "delivery_1929",
+        "detail": "Delivery for ad_136 in scope_1059 ($297.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_4055",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1998",
+        "detail": "Secondary metric snapshot for ad_136"
+      },
+      {
+        "source_id": "delivery_1931",
+        "detail": "Ineligible scope delivery (ad_136 in scope_1060, count=128)"
+      }
+    ],
+    "rationale": "The next spend is most efficiently backed by ad_135 within scope_1058, which delivers a cost_per_outcome of $3.71 compared to $6.19 for ad_136. The breakdown by scope is critical because scope_1059 is currently capped at zero spend, and scope_1060 is ineligible. Ad 135 remains the optimal choice as it satisfies the secondary metric requirement of a first_exercise_test_failure_rate below 12%."
+  }
+}

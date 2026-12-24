@@ -1,0 +1,237 @@
+{
+  "case_id": "case_598",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "decision_deadline": "2026-05-15",
+  "retrieved_scope_ids": [
+    "scope_303",
+    "scope_304"
+  ],
+  "eligible_scope_ids": [
+    "scope_303",
+    "scope_304"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "compatibility_lead_test",
+        "arm_media_cost_usd": 20,
+        "setup_fee_usd": 16,
+        "slot_start_date": null,
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 56,
+      "available_for_test_usd": 65,
+      "fits_budget": true,
+      "budget_margin_usd": 9
+    }
+  ],
+  "output": {
+    "case_id": "case_598",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "copy",
+        "proposed_change": "Test a variation that explicitly leads with 'Check your phone model' before the 'Stack Leatherette' mention.",
+        "reason": "The client specifically requested to test if leading with compatibility information improves outcomes.",
+        "source_id": "case_598"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current Copy)",
+          "Test (Compatibility-First Copy)"
+        ],
+        "varied": [
+          "Opening sentence structure"
+        ],
+        "held_fixed": [
+          "Region (Mumbai)",
+          "Budget per arm ($20)",
+          "Setup fee ($16)"
+        ],
+        "decision_rule": "Switch to the compatibility-first copy if the cost_per_outcome is lower and the return rate remains <= 10%.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 65,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_598",
+        "detail": "cost_per_outcome budget $207, cutoff 2026-05-13, secondary eligible_case_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_303",
+        "detail": "Ad_33 is currently performing at a 5 USD cost_per_outcome in Mumbai with a 6.38% return rate."
+      },
+      {
+        "source_id": "scope_304",
+        "detail": "Eligible scope (Delhi NCR, facebook_feed); cap 82"
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Candidate ad variant in scope_303"
+      },
+      {
+        "source_id": "delivery_774",
+        "detail": "Delivery for ad_33 in scope_303 ($100 spend)"
+      },
+      {
+        "source_id": "outcome-report_1547",
+        "detail": "Qualifying outcome snapshot for ad_33"
+      },
+      {
+        "source_id": "secondary-report_843",
+        "detail": "Secondary metric snapshot for ad_33"
+      },
+      {
+        "source_id": "ad-limit_34",
+        "detail": "Active ad limit for ad_33 in scope_303"
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Candidate ad variant in scope_304"
+      },
+      {
+        "source_id": "delivery_775",
+        "detail": "Delivery for ad_34 in scope_304 ($100 spend)"
+      },
+      {
+        "source_id": "outcome-report_1549",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_844",
+        "detail": "Secondary metric snapshot for ad_34"
+      },
+      {
+        "source_id": "delivery_776",
+        "detail": "Delivery for ad_34 in scope_303 ($100 spend)"
+      },
+      {
+        "source_id": "outcome-report_1551",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_845",
+        "detail": "Secondary metric snapshot for ad_34"
+      }
+    ],
+    "rationale": "The rollout placements in Mumbai and Delhi NCR are funded based on current performance, and the remaining $65 budget is sufficient to cover the $56 cost of a new A/B test in Mumbai. This test will directly address the client's hypothesis regarding compatibility-first messaging."
+  }
+}

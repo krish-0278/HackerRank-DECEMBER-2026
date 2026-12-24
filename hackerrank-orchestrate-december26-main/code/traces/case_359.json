@@ -1,0 +1,352 @@
+{
+  "case_id": "case_359",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "decision_deadline": "2026-07-21",
+  "retrieved_scope_ids": [
+    "scope_1255",
+    "scope_1256"
+  ],
+  "eligible_scope_ids": [
+    "scope_1255"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_117",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what open-ear clips look like on?",
+        "Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 43-second video featuring two women on a trip together, visiting an airport, driving at night, dancing in a restaurant, hanging out in a hotel room, and attending an outdoor concert/event featuring JBL branding.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman with curly hair walking through a bright airport terminal."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks in the airport."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging happily indoors."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Interior view from a car driving at night through a lit bridge/tunnel."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "The women dancing inside a room with patterned floral wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "One woman sitting on a hotel bed wearing a green and yellow Brazil crop top."
+        },
+        {
+          "timestamp": "00:22",
+          "description": "A photo of the two women posing in front of fireworks with a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "An outdoor daytime event with a DJ and a red JBL branded canopy tent."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway"
+      ]
+    },
+    {
+      "ad_id": "ad_118",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Heading out for a walk or a workout?",
+        "See how JBL Soundgear Clips sit on the ear in an everyday setting."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "Two women in workout attire featuring activewear, outdoor walking settings, and indoor room settings. The video demonstrates the JBL Soundgear Clips being worn on the ears during daily routines and workouts.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walking outside talking to the camera wearing activewear and JBL ear clips."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Continuing outdoor walking shot with text overlay about signing up for a 5K."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Walking down a residential suburban street with trees and houses in the background."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Close-up profile of the woman walking under sunny skies."
+        },
+        {
+          "timestamp": "00:09.5",
+          "description": "Indoor shot in a bedroom setting with two women talking and gesturing."
+        },
+        {
+          "timestamp": "00:18.5",
+          "description": "Both women indoors showcasing the product case and discussing workouts."
+        },
+        {
+          "timestamp": "00:27.5",
+          "description": "Cut back to outdoor running/walking scene with energetic movement."
+        },
+        {
+          "timestamp": "00:36.5",
+          "description": "First-person perspective walking a small dog on a sidewalk."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: blue/black",
+        "opening_shot: outdoor",
+        "ui_element: text overlay"
+      ]
+    },
+    {
+      "ad_id": "ad_119",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Open-ear and on-trend",
+        "AeroClip 2",
+        "clearest calls",
+        "Calls Clear, Looks Fire",
+        "Style meets clarity"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A close-up shot of a person's ear being fitted with a dark purple, jewel-encrusted open-ear earbud (AeroClip 2) by hand. The ANKER logo appears in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "open-ear",
+        "earbud",
+        "lifestyle",
+        "dark purple",
+        "jewel finish",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_122",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "The world's clearest open-ear clip-on earbuds for calls",
+        "Mrwhosetheboss Tested",
+        "Anker soundcore AeroClip 2",
+        "Clear calls, open ears"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A man holding up an open-ear clip-on earbud towards the camera in an indoor setting. The text overlay reads 'The Anker'. The man and background are slightly out of focus while the earbud in hand is the main focal point.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "earbuds",
+        "reviewer",
+        "open-ear",
+        "clip-on",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_359",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "spend_usd": 779.13,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 396
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "spend_usd": 779.13,
+        "qualifying_outcomes": 121,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 420
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate open-ear lifestyle messaging inspired by Anker soundcore's peer creative ad_122 ('Mrwhosetheboss Tested') to highlight clarity and fit.",
+        "reference": "ad_122",
+        "reason": "Peer benchmark ad_122 successfully emphasizes clear open-ear clip-on audio features tested by reviewers.",
+        "source_id": "case_359"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_359",
+        "detail": "Ad_118 recorded a cost per outcome of $6.44 and a return rate of 7.14% (30/420)."
+      },
+      {
+        "source_id": "scope_1255",
+        "detail": "Eligible scope (California, facebook_feed); cap 150"
+      },
+      {
+        "source_id": "scope_1256",
+        "detail": "Ineligible scope (Florida, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_1255"
+      },
+      {
+        "source_id": "delivery_2200",
+        "detail": "Delivery for ad_117 in scope_1255 ($779.13 spend)"
+      },
+      {
+        "source_id": "outcome-report_4622",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_2233",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Candidate ad variant in scope_1255"
+      },
+      {
+        "source_id": "delivery_2201",
+        "detail": "Delivery for ad_118 in scope_1255 ($779.13 spend)"
+      },
+      {
+        "source_id": "outcome-report_4624",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_2234",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "delivery_2202",
+        "detail": "Ineligible scope delivery (ad_118 in scope_1256, count=275)"
+      },
+      {
+        "source_id": "ad_122",
+        "detail": "Peer benchmark ad (Anker soundcore)"
+      },
+      {
+        "source_id": "delivery_2014",
+        "detail": "Peer benchmark delivery in scope_1117"
+      },
+      {
+        "source_id": "scope_1117",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_2203",
+        "detail": "Peer benchmark delivery in scope_1254"
+      },
+      {
+        "source_id": "scope_1254",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer benchmark ad (Anker soundcore)"
+      },
+      {
+        "source_id": "delivery_746",
+        "detail": "Peer benchmark delivery in scope_283"
+      },
+      {
+        "source_id": "scope_283",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_747",
+        "detail": "Peer benchmark delivery in scope_284"
+      },
+      {
+        "source_id": "scope_284",
+        "detail": "Peer benchmark scope (Florida)"
+      },
+      {
+        "source_id": "delivery_748",
+        "detail": "Peer benchmark delivery in scope_285"
+      },
+      {
+        "source_id": "scope_285",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_749",
+        "detail": "Peer benchmark delivery in scope_286"
+      },
+      {
+        "source_id": "scope_286",
+        "detail": "Peer benchmark scope (Florida)"
+      }
+    ],
+    "rationale": "Ad_117 remains the most cost-effective option for retained Soundgear Clips orders with a CPO of $4.72 and a compliant return rate of 8.33%. Client spend should continue supporting ad_117 while incorporating review-oriented clarity elements inspired by peer ad_122."
+  }
+}

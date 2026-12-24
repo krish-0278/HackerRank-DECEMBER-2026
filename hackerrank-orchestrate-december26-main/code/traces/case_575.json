@@ -1,0 +1,213 @@
+{
+  "case_id": "case_575",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "decision_deadline": "2026-05-16",
+  "retrieved_scope_ids": [
+    "scope_1029",
+    "scope_1030"
+  ],
+  "eligible_scope_ids": [
+    "scope_1029",
+    "scope_1030"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1029",
+        "limit_id": "ad-limit_451",
+        "requirement_summary": "Placement approval for this variant and segment."
+      },
+      {
+        "scope_id": "scope_1029",
+        "limit_id": "ad-limit_450",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_575",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1060
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 1392
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "budget_allocation",
+        "proposed_change": "Allocate the remaining 40 USD to Ad 34 in scope 1029.",
+        "reason": "Ad 34 in scope 1029 has the lowest cost per outcome (3.26 USD) among all candidates.",
+        "source_id": "ad_34"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_575",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-05-14, secondary eligible_case_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1029",
+        "detail": "Eligible scope (Mumbai, instagram_feed); cap 75"
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Eligible scope (Delhi NCR, instagram_feed); cap 35"
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Candidate ad variant in scope_1029"
+      },
+      {
+        "source_id": "delivery_1877",
+        "detail": "Delivery for ad_34 in scope_1029 ($521.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_3946",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_1946",
+        "detail": "Ad 34 in scope 1029 maintains an eligible case return rate of 8.51%, meeting the 10% requirement."
+      },
+      {
+        "source_id": "ad-limit_450",
+        "detail": "Active ad limit for ad_34 in scope_1029"
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Candidate ad variant in scope_1029"
+      },
+      {
+        "source_id": "delivery_1878",
+        "detail": "Delivery for ad_33 in scope_1029 ($521.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_3948",
+        "detail": "Qualifying outcome snapshot for ad_33"
+      },
+      {
+        "source_id": "secondary-report_1947",
+        "detail": "Secondary metric snapshot for ad_33"
+      },
+      {
+        "source_id": "ad-limit_451",
+        "detail": "Active ad limit for ad_33 in scope_1029"
+      },
+      {
+        "source_id": "delivery_1879",
+        "detail": "Delivery for ad_34 in scope_1030 ($553.92 spend)"
+      },
+      {
+        "source_id": "outcome-report_3950",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_1948",
+        "detail": "Secondary metric snapshot for ad_34"
+      }
+    ],
+    "rationale": "Ad 34 in scope 1029 is the most efficient creative, and we recommend allocating the remaining 40 USD here to capitalize on its 3.26 USD cost per outcome. This ensures we stay within the return rate threshold while optimizing spend."
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "decision_deadline": "2026-03-17",
+  "retrieved_scope_ids": [
+    "scope_345",
+    "scope_346"
+  ],
+  "eligible_scope_ids": [
+    "scope_345"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_28",
+        "scope_id": "scope_345",
+        "quote_usd": 131,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_29",
+        "scope_id": "scope_345",
+        "quote_usd": 62,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_345",
+        "limit_id": "ad-limit_709",
+        "requirement_summary": "Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "scope_id": "scope_345",
+        "limit_id": "ad-limit_707",
+        "requirement_summary": "Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "scope_id": "scope_345",
+        "limit_id": "ad-limit_708",
+        "requirement_summary": "Earlier provisional booking quote. The signed quote supersedes it."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_28",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Bring four eligible phones",
+        "AT&T unlimited plan",
+        "Review the terms before transferring your numbers"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "Solid blue background with white AT&T logo and white/blue text overlays stating 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'. Four hands hold four different colored smartphones (yellow, white, teal, orange) in the lower half of the image.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue background",
+        "four smartphones",
+        "AT&T logo",
+        "pricing text",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_29",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Moving four lines to AT&T?",
+        "Check which of your household's unlocked phones work with the offer before you switch."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Solid blue background with AT&T logo and promotional text overlays. Short video clips show hands holding multiple smartphones with colorful cases, and final end-card displays promotional pricing of AT&T unlimited starting at $25/mo per line for 4 lines.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "AT&T blue background with a light blue globe icon appearing in the center."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay on blue background reading 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Hand holding a stack of colorful smartphones (white, green, purple, yellow cases)."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "End card with AT&T logo, text 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines', legal disclaimers at the bottom, and multiple hands holding phones below."
+        }
+      ],
+      "detected_attributes": [
+        "en",
+        "blue background",
+        "animated globe",
+        "smartphones",
+        "promotional offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_63",
+    "allocations_json": [],
+    "unallocated_budget_usd": 145,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 48,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_63",
+        "detail": "Both ad_28 and ad_29 meet the transfer failure rate limit of <= 10% in Dallas–Fort Worth under scope_345."
+      },
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible scope (Dallas–Fort Worth, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_346",
+        "detail": "Ineligible scope (Monterrey, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Candidate ad variant in scope_345"
+      },
+      {
+        "source_id": "delivery_837",
+        "detail": "Delivery for ad_28 in scope_345 ($414.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_1682",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_906",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad-limit_707",
+        "detail": "Active ad limit for ad_28 in scope_345"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Candidate ad variant in scope_345"
+      },
+      {
+        "source_id": "delivery_838",
+        "detail": "Delivery for ad_29 in scope_345 ($414.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_1681",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_907",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "Active ad limit for ad_29 in scope_345"
+      },
+      {
+        "source_id": "delivery_839",
+        "detail": "Ineligible scope delivery (ad_28 in scope_346, count=108)"
+      }
+    ],
+    "rationale": "AT&T can book just one activation block in Dallas–Fort Worth under scope_345. Both ad_28 and ad_29 satisfy the transfer failure rate ceiling of 10% (7.69% and 7.46% respectively), but no complete activation blocks were funded since unallocated budget remains at $145 and no signed block quotes were assigned."
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "decision_deadline": "2026-02-23",
+  "retrieved_scope_ids": [
+    "scope_1186",
+    "scope_1187"
+  ],
+  "eligible_scope_ids": [
+    "scope_1186"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Clean audience-message follow-up test",
+        "arm_media_cost_usd": 70,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-02-23",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": 3
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1186",
+        "limit_id": "ad-limit_880",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1186",
+        "limit_id": "ad-limit_879",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1186",
+        "limit_id": "ad-limit_877",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+      },
+      {
+        "scope_id": "scope_1186",
+        "limit_id": "ad-limit_875",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_210",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Download the assigned Postman guide to managing API sprawl."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background displaying the Postman logo and text 'A faster way to tame API sprawl.' and 'Platform engineering tips for a growing API footprint.' There is an orange button reading 'Read the guide' and an illustration of a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Postman logo",
+        "financial services guide",
+        "API sprawl",
+        "orange button",
+        "illustration"
+      ]
+    },
+    {
+      "ad_id": "ad_211",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Download the assigned Postman guide to managing API sprawl."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background displaying the Postman logo at the top left. Large black header text reads 'A faster way to tame API sprawl.' Smaller body text reads 'Platform engineering tips for a growing API footprint.' An orange button says 'Read the guide'. On the right is an illustration of a guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' featuring UI vector graphics of a bank building, a hexagon icon, and circuit-like connections.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "brand logo",
+        "ebook cover illustration",
+        "orange button",
+        "gradient background",
+        "UI element"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 140,
+      "available_for_test_usd": 140,
+      "fits_budget": true,
+      "budget_margin_usd": 0
+    }
+  ],
+  "output": {
+    "case_id": "case_241",
+    "allocations_json": [],
+    "unallocated_budget_usd": 140,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "ebook cover illustration",
+        "proposed_change": "Use the winning ad_210 guide cover featuring 'Platform Engineering for Financial Services' to maximize conversions.",
+        "reference": "ad_210",
+        "reason": "ad_210 achieved a lower cost per outcome of 6.07 USD compared to ad_211 at 8.21 USD.",
+        "source_id": "delivery_2108"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset."
+        ],
+        "finding": "arm_01 (ad_211, deliveries delivery_2107): $558.46 spend, 68 outcomes ($8.21 CPO), secondary 5.56% (20/360, passes <= 8%) | arm_02 (ad_210, deliveries delivery_2108): $558.46 spend, 92 outcomes ($6.07 CPO), secondary 5.88% (17/289, passes <= 8%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_210",
+          "ad_210_variant"
+        ],
+        "varied": [
+          "Call-to-action button or subtitle emphasis while keeping the winning guide cover fixed."
+        ],
+        "held_fixed": [
+          "Approved US engineering audience, placement, offer, destination, and CTA."
+        ],
+        "decision_rule": "Test minor variations on the rollout-ready ad_210 creative to verify if incremental CTR lifts can be achieved without degrading the failed guide delivery rate.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 140,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_241",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-02-20, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible scope (United States, linkedin_feed); cap 140"
+      },
+      {
+        "source_id": "scope_1187",
+        "detail": "Ineligible scope (Canada, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "ad_211 achieved 8.21 USD cost per outcome and 5.56% failed guide delivery rate."
+      },
+      {
+        "source_id": "delivery_2107",
+        "detail": "Delivery for ad_211 in scope_1186 ($558.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5254",
+        "detail": "Qualifying outcome snapshot for ad_211"
+      },
+      {
+        "source_id": "secondary-report_2155",
+        "detail": "Secondary metric snapshot for ad_211"
+      },
+      {
+        "source_id": "ad-limit_879",
+        "detail": "Active ad limit for ad_211 in scope_1186"
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "ad_210 achieved 6.07 USD cost per outcome and 5.88% failed guide delivery rate."
+      },
+      {
+        "source_id": "delivery_2108",
+        "detail": "Delivery for ad_210 in scope_1186 ($558.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5255",
+        "detail": "Qualifying outcome snapshot for ad_210"
+      },
+      {
+        "source_id": "secondary-report_2156",
+        "detail": "Secondary metric snapshot for ad_210"
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "Active ad limit for ad_210 in scope_1186"
+      },
+      {
+        "source_id": "delivery_2109",
+        "detail": "Ineligible scope delivery (ad_26 in scope_1187, count=175)"
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed A/B test comparison confirming arm_02 (ad_210) outperformed arm_01 (ad_211)."
+      }
+    ],
+    "rationale": "The completed A/B test ab-test_241 evaluated ad_211 (arm_01, delivering 68 outcomes at $8.21 CPO via delivery_2107) against ad_210 (arm_02, delivering 92 outcomes at $6.07 CPO via delivery_2108). Both met the <= 8% failed guide delivery rate threshold. Ad_210 can go live today as the winning variant, and a clean follow-up A/B test is proposed utilizing the $140 budget to test minor presentation tweaks on ad_210."
+  }
+}

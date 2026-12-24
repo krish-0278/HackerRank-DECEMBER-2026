@@ -1,0 +1,232 @@
+{
+  "case_id": "case_579",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "decision_deadline": "2026-02-23",
+  "retrieved_scope_ids": [
+    "scope_1342",
+    "scope_1343"
+  ],
+  "eligible_scope_ids": [
+    "scope_1342"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1342",
+        "limit_id": "ad-limit_886",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1342",
+        "limit_id": "ad-limit_885",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1342",
+        "limit_id": "ad-limit_883",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label."
+      },
+      {
+        "scope_id": "scope_1342",
+        "limit_id": "ad-limit_881",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_210",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Download the assigned Postman guide to managing API sprawl."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background displaying the Postman logo and text 'A faster way to tame API sprawl.' and 'Platform engineering tips for a growing API footprint.' There is an orange button reading 'Read the guide' and an illustration of a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Postman logo",
+        "financial services guide",
+        "API sprawl",
+        "orange button",
+        "illustration"
+      ]
+    },
+    {
+      "ad_id": "ad_211",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Download the assigned Postman guide to managing API sprawl."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background displaying the Postman logo at the top left. Large black header text reads 'A faster way to tame API sprawl.' Smaller body text reads 'Platform engineering tips for a growing API footprint.' An orange button says 'Read the guide'. On the right is an illustration of a guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' featuring UI vector graphics of a bank building, a hexagon icon, and circuit-like connections.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "brand logo",
+        "ebook cover illustration",
+        "orange button",
+        "gradient background",
+        "UI element"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_579",
+    "allocations_json": [],
+    "unallocated_budget_usd": 140,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_211",
+        "element": "visual_summary",
+        "proposed_change": "Update the thumbnail to clearly distinguish the 'API Platform Engineering' guide cover from the 'Platform Engineering for Financial Services' guide.",
+        "reason": "The current thumbnails are too similar, causing confusion for the engineering audience.",
+        "source_id": "ad_211"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_579",
+        "arms": [
+          "arm_01 (ad_211)",
+          "arm_02 (ad_210)"
+        ],
+        "varied": [
+          "Advertised PDF edition",
+          "Destination URL"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates"
+        ],
+        "finding": "Ad 210 (arm_02) outperformed Ad 211 (arm_01) with a $6.07 CPO versus $8.21 CPO, while both passed the 8% failed delivery rate threshold."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_579",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-02-20, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1342",
+        "detail": "Eligible scope (United States, linkedin_feed); cap 140"
+      },
+      {
+        "source_id": "scope_1343",
+        "detail": "Ineligible scope (Canada, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "Candidate ad variant in scope_1342"
+      },
+      {
+        "source_id": "delivery_2322",
+        "detail": "Delivery for ad_211 in scope_1342 ($558.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5256",
+        "detail": "Qualifying outcome snapshot for ad_211"
+      },
+      {
+        "source_id": "secondary-report_2338",
+        "detail": "Secondary metric snapshot for ad_211"
+      },
+      {
+        "source_id": "ad-limit_885",
+        "detail": "Active ad limit for ad_211 in scope_1342"
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Candidate ad variant in scope_1342"
+      },
+      {
+        "source_id": "delivery_2323",
+        "detail": "Delivery for ad_210 in scope_1342 ($558.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5257",
+        "detail": "Qualifying outcome snapshot for ad_210"
+      },
+      {
+        "source_id": "secondary-report_2339",
+        "detail": "Secondary metric snapshot for ad_210"
+      },
+      {
+        "source_id": "ad-limit_886",
+        "detail": "Active ad limit for ad_210 in scope_1342"
+      },
+      {
+        "source_id": "delivery_2324",
+        "detail": "Ineligible scope delivery (ad_26 in scope_1343, count=125)"
+      },
+      {
+        "source_id": "ab-test_579",
+        "detail": "Ad 210 achieved a lower cost per outcome of $6.07 compared to Ad 211 at $8.21."
+      }
+    ],
+    "rationale": "The analyzed test shows Ad 210 is more cost-effective for the US engineering audience. We propose a follow-up test to differentiate the visual thumbnails, as the current assets are visually indistinguishable."
+  }
+}

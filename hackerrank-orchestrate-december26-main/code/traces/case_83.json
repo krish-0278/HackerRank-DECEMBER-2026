@@ -1,0 +1,196 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "decision_deadline": "2026-04-26",
+  "retrieved_scope_ids": [
+    "scope_356",
+    "scope_357"
+  ],
+  "eligible_scope_ids": [
+    "scope_356"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_356",
+        "limit_id": "ad-limit_76",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_75",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Could the Kangoo E-Tech electric work for your next route?",
+        "Get a closer line at the van before you book a test drive."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A white Renault Kangoo Van parked against a grey studio background. Text overlay at the top left reads \"RENAULT KANGOO VAN\". The Renault diamond logo watermark is visible at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "studio background",
+        "renault logo",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_76",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run a small fleet?",
+        "Book a Kangoo E-Tech electric test drive",
+        "with a participating Renault dealer",
+        "and see how it fits your workday."
+      ],
+      "cta": "Book Now",
+      "visual_summary": "A white Renault Kangoo E-Tech Electric van parked outdoors on a street next to a blue brick building and a green wall under a clear blue sky. Text overlay reads 'RENAULT KANGOO E-TECH ELECTRIC' in the top left, and the Renault diamond logo appears in white at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "Renault",
+        "automotive",
+        "fleet",
+        "test drive",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_83",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 643.86,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 764.64,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 452
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_83",
+        "detail": "Ad_75 has a pending primary status and no positive qualifying outcomes."
+      },
+      {
+        "source_id": "scope_356",
+        "detail": "Eligible scope (Greater London, instagram_stories); cap 155"
+      },
+      {
+        "source_id": "scope_357",
+        "detail": "Ineligible scope (West Midlands, instagram_stories); excluded from booking"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_356"
+      },
+      {
+        "source_id": "delivery_855",
+        "detail": "Delivery for ad_75 in scope_356 ($643.86 spend)"
+      },
+      {
+        "source_id": "outcome-report_1724",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_924",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_356"
+      },
+      {
+        "source_id": "delivery_856",
+        "detail": "Delivery for ad_76 in scope_356 ($764.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_1723",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_925",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "ad-limit_76",
+        "detail": "Active ad limit for ad_76 in scope_356"
+      },
+      {
+        "source_id": "delivery_857",
+        "detail": "Ineligible scope delivery (ad_75 in scope_357, count=12)"
+      }
+    ],
+    "rationale": "Since ad_75 has a settled count of zero and a pending primary status, we recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero as per account notes. No additional commitments can be made for ad_75 at this time."
+  }
+}

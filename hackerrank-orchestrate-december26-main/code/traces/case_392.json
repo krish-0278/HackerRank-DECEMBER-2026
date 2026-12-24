@@ -1,0 +1,230 @@
+{
+  "case_id": "case_392",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "decision_deadline": "2026-02-21",
+  "retrieved_scope_ids": [
+    "scope_1421",
+    "scope_1422"
+  ],
+  "eligible_scope_ids": [
+    "scope_1421",
+    "scope_1422"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_24",
+          "ad_25"
+        ],
+        "max_spend_usd": 125,
+        "effective_on": "2026-02-17"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_24",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Teams building the same API twice?",
+        "Download Postman's platform engineering guide",
+        "improve API ownership and governance"
+      ],
+      "cta": "Download",
+      "visual_summary": "White and orange gradient background with the Postman logo at the top left. Large black text reading 'A faster way to tame API sprawl.' followed by smaller text 'Platform engineering tips for a growing API footprint.' An orange button labeled 'Read the guide' on the left. On the right, an image of an ebook cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' featuring graphic illustrations of UI windows and icons.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "guide",
+        "ebook",
+        "API",
+        "platform engineering",
+        "orange and white background",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_25",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Building APIs in financial services?",
+        "Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes."
+      ],
+      "cta": "Download",
+      "visual_summary": "An image with a light orange gradient background featuring the Postman logo and text 'A faster way to tame API sprawl.' and 'Platform engineering tips for a growing API footprint.' An orange button says 'Read the guide'. On the right is a graphic of an e-book titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' with illustrations of a bank, UI windows, and coins.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "guide",
+        "financial services",
+        "API",
+        "Postman",
+        "orange gradient"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_392",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1422"
+        },
+        "allocation_usd": 45
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "spend_usd": 797.3,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 348
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1422"
+        },
+        "spend_usd": 797.3,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 528
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "ad_copy",
+        "proposed_change": "Introduce finance-specific examples to make the right guide easier to recognize for industry audiences.",
+        "source_id": "case_392"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24",
+          "ad_25"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Test finance-specific copy to evaluate if it improves conversion rates among targeted financial services professionals."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_392",
+        "detail": "The shared cap published and effective on 2026-02-17 is $125, and current allocations are $80 for ad_24 and $45 for ad_25 with $15 unallocated out of $140."
+      },
+      {
+        "source_id": "scope_1421",
+        "detail": "Eligible scope (United States, linkedin_feed); cap 115"
+      },
+      {
+        "source_id": "scope_1422",
+        "detail": "Eligible scope (Canada, linkedin_feed); cap 140"
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Candidate ad variant in scope_1421"
+      },
+      {
+        "source_id": "delivery_2426",
+        "detail": "Delivery for ad_24 in scope_1421 ($797.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_5088",
+        "detail": "Qualifying outcome snapshot for ad_24"
+      },
+      {
+        "source_id": "secondary-report_2437",
+        "detail": "Secondary metric snapshot for ad_24"
+      },
+      {
+        "source_id": "ad-limit_566",
+        "detail": "Active ad limit for ad_24 in scope_1421"
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Candidate ad variant in scope_1422"
+      },
+      {
+        "source_id": "delivery_2427",
+        "detail": "Delivery for ad_25 in scope_1422 ($797.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_5090",
+        "detail": "Qualifying outcome snapshot for ad_25"
+      },
+      {
+        "source_id": "secondary-report_2438",
+        "detail": "Secondary metric snapshot for ad_25"
+      },
+      {
+        "source_id": "ad-limit_567",
+        "detail": "Active ad limit for ad_25 in scope_1422"
+      }
+    ],
+    "rationale": "With $125 available under the updated shared cap and $15 unallocated from the $140 total budget, $125 can be rolled into next week's budget. Ad_24 receives $80 and ad_25 receives $45 in the current allocation. A proposed test comparing ad_24 and ad_25 evaluates whether finance-specific copy improves engagement."
+  }
+}

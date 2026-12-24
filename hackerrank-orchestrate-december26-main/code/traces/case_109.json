@@ -1,0 +1,216 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "decision_deadline": "2026-04-10",
+  "retrieved_scope_ids": [
+    "scope_366",
+    "scope_367"
+  ],
+  "eligible_scope_ids": [
+    "scope_366"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_366",
+        "limit_id": "ad-limit_79",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_58",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Schedule a test post",
+        "Open on the calendar"
+      ],
+      "cta": "Schedule a test post",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "calendar",
+        "scheduling"
+      ]
+    },
+    {
+      "ad_id": "ad_61",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Schedule a test post",
+        "Open on the scheduled post preview",
+        "Scheduling checklist"
+      ],
+      "cta": "Schedule a test post",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "English",
+        "scheduling checklist",
+        "post preview"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_109",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 356
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Since ad_58 has a settled count of zero outcomes, revise the copy to improve clarity and engagement on calendar test posting.",
+        "source_id": "scope_366"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_58",
+          "ad_61"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "budget",
+          "scope",
+          "region"
+        ],
+        "decision_rule": "Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_109",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-04-07, secondary two_channel_publication_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_366",
+        "detail": "ad_58 has 0 positive qualifying outcomes and primary status unavailable, while ad_61 achieved a confirmed CPO of $7.33."
+      },
+      {
+        "source_id": "scope_367",
+        "detail": "Ineligible scope (US Pacific, publishing_checklist); excluded from booking"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Candidate ad variant in scope_366"
+      },
+      {
+        "source_id": "delivery_871",
+        "detail": "Delivery for ad_58 in scope_366 ($271.52 spend)"
+      },
+      {
+        "source_id": "outcome-report_1762",
+        "detail": "Qualifying outcome snapshot for ad_58"
+      },
+      {
+        "source_id": "secondary-report_940",
+        "detail": "Secondary metric snapshot for ad_58"
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Candidate ad variant in scope_366"
+      },
+      {
+        "source_id": "delivery_872",
+        "detail": "Delivery for ad_61 in scope_366 ($322.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_1760",
+        "detail": "Qualifying outcome snapshot for ad_61"
+      },
+      {
+        "source_id": "secondary-report_941",
+        "detail": "Secondary metric snapshot for ad_61"
+      },
+      {
+        "source_id": "ad-limit_79",
+        "detail": "Active ad limit for ad_61 in scope_366"
+      },
+      {
+        "source_id": "delivery_873",
+        "detail": "Ineligible scope delivery (ad_58 in scope_367, count=8)"
+      }
+    ],
+    "rationale": "Ad_58 has a settled count of zero positive outcomes and unavailable primary status, making it eligible for a follow-up creative test per account rules. We commit $67 deterministically to ad_61 while proposing a test using the remaining $68 unallocated budget."
+  }
+}

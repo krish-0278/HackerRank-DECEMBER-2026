@@ -1,0 +1,203 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "decision_deadline": "2026-10-19",
+  "retrieved_scope_ids": [
+    "scope_990",
+    "scope_991"
+  ],
+  "eligible_scope_ids": [
+    "scope_990",
+    "scope_991"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_526",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate a stronger sense of urgency regarding early-access drops to further improve the conversion rate.",
+        "reference": "ad_97",
+        "reason": "Ad_97 is the top performer with a cost_per_outcome of $5.87, significantly outperforming ad_98's $10.27 in the same scope.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_526",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-15, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Eligible scope (Colorado, facebook_feed); cap 65"
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Eligible scope (Texas, facebook_feed); cap 35"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Ad_98 showed higher costs per outcome ($10.27 in scope_990 and $17.46 in scope_991) compared to ad_97."
+      },
+      {
+        "source_id": "delivery_1821",
+        "detail": "Delivery for ad_98 in scope_990 ($903.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_3826",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "ad-limit_406",
+        "detail": "Active ad limit for ad_98 in scope_990"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Ad_97 achieved a cost_per_outcome of $5.87 in scope_990, meeting the secondary metric requirement of 5.88% uninstall rate."
+      },
+      {
+        "source_id": "delivery_1822",
+        "detail": "Delivery for ad_97 in scope_990 ($903.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_3828",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Active ad limit for ad_97 in scope_990"
+      },
+      {
+        "source_id": "delivery_1823",
+        "detail": "Delivery for ad_98 in scope_991 ($960.41 spend)"
+      },
+      {
+        "source_id": "outcome-report_3830",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "Secondary metric snapshot for ad_98"
+      }
+    ],
+    "rationale": "Ad_97 is the most efficient creative for driving fulfilled first app orders, maintaining a cost_per_outcome of $5.87 while staying well within the 10% uninstall rate limit. We recommend prioritizing the $65 allocation for ad_97 in scope_990, as it demonstrates superior performance compared to ad_98. The remaining $30 of unallocated budget should be held until further testing confirms a more efficient creative for the Texas market (scope_991)."
+  }
+}

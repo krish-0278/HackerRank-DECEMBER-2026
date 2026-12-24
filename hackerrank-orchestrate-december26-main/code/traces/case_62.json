@@ -1,0 +1,171 @@
+{
+  "case_id": "case_62",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "decision_deadline": "2026-10-10",
+  "retrieved_scope_ids": [
+    "scope_674",
+    "scope_675"
+  ],
+  "eligible_scope_ids": [
+    "scope_674",
+    "scope_675"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_674",
+        "limit_id": "ad-limit_139",
+        "requirement_summary": "Next release for worker slots for the assigned tests and review exercise."
+      },
+      {
+        "scope_id": "scope_675",
+        "limit_id": "ad-limit_140",
+        "requirement_summary": "Approved local backup capacity."
+      },
+      {
+        "scope_id": "scope_674",
+        "limit_id": "ad-limit_138",
+        "requirement_summary": "Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred."
+      },
+      {
+        "scope_id": "scope_674",
+        "limit_id": "ad-limit_137",
+        "requirement_summary": "Provisional allocation before review of worker slots for the assigned tests and review exercise."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_62",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_674"
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 720
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 580
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_62",
+        "detail": "Deterministic allocation uses $62 for ad_136 under scope_675, leaving $63 in unallocated budget."
+      },
+      {
+        "source_id": "scope_674",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 20"
+      },
+      {
+        "source_id": "scope_675",
+        "detail": "Eligible scope (West Coast, facebook_feed); cap 75"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Candidate ad variant in scope_674"
+      },
+      {
+        "source_id": "delivery_1345",
+        "detail": "Delivery for ad_135 in scope_674 ($447.55 spend)"
+      },
+      {
+        "source_id": "outcome-report_2833",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1414",
+        "detail": "Secondary metric snapshot for ad_135"
+      },
+      {
+        "source_id": "ad-limit_138",
+        "detail": "Active ad limit for ad_135 in scope_674"
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Candidate ad variant in scope_675"
+      },
+      {
+        "source_id": "delivery_1346",
+        "detail": "Delivery for ad_136 in scope_675 ($447.55 spend)"
+      },
+      {
+        "source_id": "outcome-report_2835",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1415",
+        "detail": "Secondary metric snapshot for ad_136"
+      },
+      {
+        "source_id": "ad-limit_140",
+        "detail": "Active ad limit for ad_136 in scope_675"
+      }
+    ],
+    "rationale": "We can utilize the remaining $63 of unallocated budget for first submitted reviews of passing agent changes before the next operating cutoff. Ad_136 operates in the West Coast under scope_675 with a cost per outcome of $5.59 and a first exercise test failure rate of 10.34%, satisfying the <= 12% secondary rule limit."
+  }
+}

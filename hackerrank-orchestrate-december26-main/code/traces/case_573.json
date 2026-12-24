@@ -1,0 +1,262 @@
+{
+  "case_id": "case_573",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "decision_deadline": "2026-02-11",
+  "retrieved_scope_ids": [
+    "scope_1339",
+    "scope_1340",
+    "scope_1341"
+  ],
+  "eligible_scope_ids": [
+    "scope_1340"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_113",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Ready to share your first Lovable project?",
+        "Verify that the required workflow works, then publish it and check the URL."
+      ],
+      "cta": null,
+      "visual_summary": "A 15-second video demonstrating the creation of a shift scheduling web application using Lovable. The video starts with text 'Still sorting shifts in the group chat?' over a mock group chat message bubble. It transitions to a prompt typing interface where 'Create a shared shift schedule with attendance and leave' is typed in. It then shows a fully rendered app UI ('Damson & Rye Shifts') with weekly schedules for employees like Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair. Final frame displays 'Build what you need with [Lovable logo]'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay: 'Still sorting shifts in' with a group chat preview box showing messages from Maya, Sam, and Priya."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay completes to: 'Still sorting shifts in the group chat?'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "An input text bar appears with the cursor typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input text bar continues typing: 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Full prompt text entered: 'Create a shared shift schedule with attendance and leave' with the send arrow highlighted."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Transition to a dashboard interface 'Damson & Rye Shifts' showing weekly schedule grid and time-off requests."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Dashboard view with text overlay: 'One schedule the whole team can see'."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text: 'Build what you need with' and a white heart/Lovable logo."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: digital app",
+        "language: en",
+        "opening_shot: group chat overlay",
+        "ui_element: shift schedule builder"
+      ]
+    },
+    {
+      "ad_id": "ad_114",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with the example brief and build a working version in Lovable.",
+        "Check the starter workflow before you publish.",
+        "Still sorting shifts in the group chat?",
+        "Create a shared shift schedule with attendance and leave",
+        "One schedule the whole team can see",
+        "Build what you need with [heart icon]"
+      ],
+      "cta": null,
+      "visual_summary": "Video demonstration showing a messaging interface and chat box transitioning into a shift scheduling dashboard app called 'Damson & Rye Shifts' with team members Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair. The background features a dark gradient with purple and blue tones.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'Still sorting shifts in' above a chat preview card showing crew messages about shifts."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Complete question overlay 'Still sorting shifts in the group chat?' with the chat preview card below."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Chat input box appears with cursor typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input box shows typed text 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Input box shows complete prompt 'Create a shared shift schedule with attendance and leave' with submit button being clicked."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Transition to UI dashboard 'Damson & Rye Shifts' showing weekly schedule, today's attendance, and time off requests."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Dashboard view with text overlay 'One schedule the whole team can see'."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text 'Build what you need with' and a white heart icon representing Lovable."
+        }
+      ],
+      "detected_attributes": [
+        "video",
+        "app interface",
+        "scheduling app",
+        "dark background",
+        "gradient",
+        "software demonstration",
+        "productivity tool"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_573",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 492
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 564
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_573",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-02-08, secondary post_publish_verification_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1340",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 145"
+      },
+      {
+        "source_id": "scope_1339",
+        "detail": "Ineligible scope (Northeast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1341",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Candidate ad variant in scope_1340"
+      },
+      {
+        "source_id": "delivery_2318",
+        "detail": "Delivery for ad_113 in scope_1340 ($869.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4869",
+        "detail": "Qualifying outcome snapshot for ad_113"
+      },
+      {
+        "source_id": "secondary-report_2335",
+        "detail": "Secondary metric snapshot for ad_113"
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Candidate ad variant in scope_1340"
+      },
+      {
+        "source_id": "delivery_2319",
+        "detail": "Delivery for ad_114 in scope_1340 ($869.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4871",
+        "detail": "Qualifying outcome snapshot for ad_114"
+      },
+      {
+        "source_id": "secondary-report_2336",
+        "detail": "Secondary metric snapshot for ad_114"
+      },
+      {
+        "source_id": "delivery_2320",
+        "detail": "Ineligible scope delivery (ad_114 in scope_1341, count=324)"
+      },
+      {
+        "source_id": "delivery_2321",
+        "detail": "Delivery report 2321 confirms the workflow and URL verification for the Lovable project."
+      }
+    ],
+    "rationale": "Ad 113 is the recommended focus for funding with a cost per outcome of 4.26 USD, outperforming Ad 114. It maintains a post-publish verification failure rate of 7.32%, well within the 10% limit."
+  }
+}

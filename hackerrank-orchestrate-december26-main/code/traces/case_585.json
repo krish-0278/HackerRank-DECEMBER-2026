@@ -1,0 +1,205 @@
+{
+  "case_id": "case_585",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "decision_deadline": "2026-07-18",
+  "retrieved_scope_ids": [
+    "scope_1035",
+    "scope_1036"
+  ],
+  "eligible_scope_ids": [
+    "scope_1035",
+    "scope_1036"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1035",
+        "limit_id": "ad-limit_459",
+        "requirement_summary": "Placement approval for this variant and segment."
+      },
+      {
+        "scope_id": "scope_1035",
+        "limit_id": "ad-limit_458",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_585",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1036"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "spend_usd": 838.11,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 330
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "spend_usd": 838.11,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 725
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1036"
+        },
+        "spend_usd": 890.5,
+        "qualifying_outcomes": 117,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 755
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_585",
+        "detail": "ad_118 in California has a cost_per_outcome of $3.58 and a return rate of 6.67%, meeting the secondary rule."
+      },
+      {
+        "source_id": "scope_1035",
+        "detail": "Eligible scope (California, instagram_stories); cap 75"
+      },
+      {
+        "source_id": "scope_1036",
+        "detail": "Eligible scope (Florida, instagram_stories); cap 35"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Candidate ad variant in scope_1035"
+      },
+      {
+        "source_id": "delivery_1885",
+        "detail": "Delivery for ad_118 in scope_1035 ($838.11 spend)"
+      },
+      {
+        "source_id": "outcome-report_3964",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_1954",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "ad-limit_458",
+        "detail": "Active ad limit for ad_118 in scope_1035"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_1035"
+      },
+      {
+        "source_id": "delivery_1886",
+        "detail": "Delivery for ad_117 in scope_1035 ($838.11 spend)"
+      },
+      {
+        "source_id": "outcome-report_3966",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_1955",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad-limit_459",
+        "detail": "Active ad limit for ad_117 in scope_1035"
+      },
+      {
+        "source_id": "delivery_1887",
+        "detail": "Delivery for ad_118 in scope_1036 ($890.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_3968",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_1956",
+        "detail": "Secondary metric snapshot for ad_118"
+      }
+    ],
+    "rationale": "Ad_118 is the top performer in California with a return rate of 6.67%, well within the 10% limit. It should be prioritized for funding in California and Florida where it meets performance criteria."
+  }
+}

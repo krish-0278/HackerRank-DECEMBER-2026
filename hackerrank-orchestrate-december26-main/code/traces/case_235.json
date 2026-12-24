@@ -1,0 +1,200 @@
+{
+  "case_id": "case_235",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "decision_deadline": "2026-01-17",
+  "retrieved_scope_ids": [
+    "scope_442",
+    "scope_443"
+  ],
+  "eligible_scope_ids": [
+    "scope_442"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_442",
+        "limit_id": "ad-limit_94",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_54",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Need to know which teams own your AI spend?",
+        "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A still image with a blurred gradient green background. White text overlays at the top read \"AI costs. Clearer ownership.\" and \"See spend by team, project or key where available.\". The Ramp logo appears in the top left. In the lower portion, a white UI dashboard card displays \"$884K spent this week\" and a progress bar for \"Claude Opus 4.6\" showing \"$598,400\". Two floating white cards overlap the main card: one showing \"Opus 4.6 Highest spend\" and the other showing \"984M Total tokens consumed\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "dashboard UI",
+        "finance software",
+        "green gradient background",
+        "Ramp branding",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_55",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management",
+        "Explore it in a demo"
+      ],
+      "cta": "Request a demo",
+      "visual_summary": "An ad image showing the Ramp logo and text overlays reading 'AI spend changed. Know why.' and 'Trace changes by provider and model.' Below, a dashboard UI overlay shows 'AI token spend', 'Total spend', 'Price per million tokens', and floating cards for 'Cursor' and '2.46B Output tokens' against a green blurred background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "dashboard UI",
+        "financial software",
+        "AI spend management",
+        "green background",
+        "ramp logo"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_235",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 415.25,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 170
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 493.1,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "proposed_change": "Revise the opening hook to improve the settled demographic conversion performance.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_235",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-01-13, secondary qualified_demo_no_show_rate <= 20%"
+      },
+      {
+        "source_id": "scope_442",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_443",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "ad_54 has a settled count of zero qualifying outcomes and pending primary status."
+      },
+      {
+        "source_id": "delivery_986",
+        "detail": "Delivery for ad_54 in scope_442 ($415.25 spend)"
+      },
+      {
+        "source_id": "outcome-report_2026",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_1055",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "ad_55 achieved a confirmed cost per outcome of $9.86 USD."
+      },
+      {
+        "source_id": "delivery_987",
+        "detail": "Delivery for ad_55 in scope_442 ($493.1 spend)"
+      },
+      {
+        "source_id": "outcome-report_2025",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_1056",
+        "detail": "Secondary metric snapshot for ad_55"
+      },
+      {
+        "source_id": "ad-limit_94",
+        "detail": "Active ad limit for ad_55 in scope_442"
+      },
+      {
+        "source_id": "delivery_988",
+        "detail": "Ineligible scope delivery (ad_54 in scope_443, count=10)"
+      }
+    ],
+    "rationale": "Since ad_54 currently has a settled count of zero qualifying outcomes, we recommend a follow-up creative test specifically for ad_54. Meanwhile, ad_55 can be committed with a confirmed cost per outcome of $9.86 USD."
+  }
+}

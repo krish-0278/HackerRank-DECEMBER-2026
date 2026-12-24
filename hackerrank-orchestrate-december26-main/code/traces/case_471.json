@@ -1,0 +1,228 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "decision_deadline": "2026-05-18",
+  "retrieved_scope_ids": [
+    "scope_152",
+    "scope_153"
+  ],
+  "eligible_scope_ids": [
+    "scope_152"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_153",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your iPhone model before choosing a Stack Leatherette color.",
+        "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!"
+      ],
+      "cta": null,
+      "visual_summary": "A carousel of 8 product images showcasing DailyObjects Stack Leatherette phone cases in various colors (navy blue, maroon, beige, black), materials breakdown, lifestyle shots with models, and accessory attachments like lanyards and stands.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "product_finish: leatherette",
+        "language: en",
+        "opening_shot: multiple colored phone cases",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_33",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!"
+      ],
+      "cta": null,
+      "visual_summary": "Carousel of 8 still product images showcasing DailyObjects Stack Leatherette phone cases in various colors (navy blue, red, beige, black). The images highlight product features such as refined leatherette texture, raised camera bezels, camera control integration layers, lifestyle holding shots, and modular accessories like lanyards, card holders, and stands.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "product_finish: leatherette",
+        "language: en",
+        "opening_shot: multiple colored phone cases",
+        "ui_element: none"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_471",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 824
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 696
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "ad_copy",
+        "proposed_change": "Add an opening line to the ad copy: 'Check your iPhone model before choosing a Stack Leatherette color.'",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+        "reason": "ad_153 reduced cost per outcome from $8.76 to $5.33 while maintaining an eligible case return rate of 9.2%, within the 10% limit.",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the DailyObjects control in Mumbai. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label.",
+          "This is the DailyObjects treatment in Mumbai. Added an opening line to the existing ad copy. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2025-12-14."
+        ],
+        "finding": "arm_01 (ad_33, deliveries delivery_561): $981.6 spend, 112 outcomes ($8.76 CPO), secondary 8.74% (72/824, passes <= 10%) | arm_02 (ad_153, deliveries delivery_562): $981.6 spend, 184 outcomes ($5.33 CPO), secondary 9.2% (64/696, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_471",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-05-16, secondary eligible_case_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Ad variant ad_153 is confirmed in scope_152 (Mumbai) with CPO of $5.33 and return rate of 9.2%."
+      },
+      {
+        "source_id": "scope_153",
+        "detail": "Ineligible scope (Delhi NCR, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Candidate ad variant in scope_152"
+      },
+      {
+        "source_id": "delivery_561",
+        "detail": "Delivery for ad_33 in scope_152 ($981.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_1178",
+        "detail": "Qualifying outcome snapshot for ad_33"
+      },
+      {
+        "source_id": "secondary-report_651",
+        "detail": "Secondary metric snapshot for ad_33"
+      },
+      {
+        "source_id": "ad_153",
+        "detail": "Candidate ad variant in scope_152"
+      },
+      {
+        "source_id": "delivery_562",
+        "detail": "Delivery for ad_153 in scope_152 ($981.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_1180",
+        "detail": "Qualifying outcome snapshot for ad_153"
+      },
+      {
+        "source_id": "secondary-report_652",
+        "detail": "Secondary metric snapshot for ad_153"
+      },
+      {
+        "source_id": "delivery_563",
+        "detail": "Ineligible scope delivery (ad_34 in scope_153, count=224)"
+      },
+      {
+        "source_id": "ab-test_471",
+        "detail": "A/B test ab-test_471 demonstrated arm_02 (ad_153) achieved a lower CPO of $5.33 vs arm_01 (ad_33) at $8.76."
+      }
+    ],
+    "rationale": "Yes, the team can apply the proposed creative edit (ad_153) in Mumbai for the next flight. In A/B test ab-test_471, ad_153 achieved a superior cost per outcome of $5.33 compared to $8.76 for ad_33 while satisfying the secondary threshold with an eligible case return rate of 9.2% (<= 10%). The full $150 budget is allocated to ad_153 in scope_152."
+  }
+}

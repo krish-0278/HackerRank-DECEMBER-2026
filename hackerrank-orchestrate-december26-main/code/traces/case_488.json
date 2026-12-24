@@ -1,0 +1,150 @@
+{
+  "case_id": "case_488",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "decision_deadline": "2026-04-27",
+  "retrieved_scope_ids": [
+    "scope_961",
+    "scope_962"
+  ],
+  "eligible_scope_ids": [
+    "scope_961",
+    "scope_962"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_488",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_488",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-04-23, secondary dealer_no_show_rate <= 18%"
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "scope_961 is assigned the full $155 budget via deterministic allocation."
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "Eligible scope (West Midlands, instagram_stories); cap 130"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "ad_75 in scope_961 has a confirmed cost per outcome of $3.23 USD and a dealer no-show rate of 15.63%, passing the <= 18% rule."
+      },
+      {
+        "source_id": "delivery_1779",
+        "detail": "Delivery for ad_75 in scope_961 ($283.92 spend)"
+      },
+      {
+        "source_id": "outcome-report_3738",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_1848",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Active ad limit for ad_75 in scope_961"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_962"
+      },
+      {
+        "source_id": "delivery_1780",
+        "detail": "Delivery for ad_76 in scope_962 ($283.92 spend)"
+      },
+      {
+        "source_id": "outcome-report_3740",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_1849",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Active ad limit for ad_76 in scope_962"
+      }
+    ],
+    "rationale": "The complete $155 budget is deterministically allocated to ad_75 in scope_961, leaving $0 in unallocated funds. ad_75 meets performance criteria with a $3.23 CPO and a 15.63% dealer no-show rate, passing the 18% limit."
+  }
+}

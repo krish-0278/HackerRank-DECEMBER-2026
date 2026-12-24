@@ -1,0 +1,243 @@
+{
+  "case_id": "case_350",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "decision_deadline": "2026-07-09",
+  "retrieved_scope_ids": [
+    "scope_1248",
+    "scope_1249",
+    "scope_1250"
+  ],
+  "eligible_scope_ids": [
+    "scope_1249"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_81",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning dinners for the week?",
+        "Build your first Amazon Grocery basket",
+        "check delivery for your ZIP code"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out of a front door where Amazon Grocery paper bags are waiting on the porch. Later scenes show her holding a smartphone displaying Amazon Grocery with 'Low prices, every day', and serving a table spread filled with fresh produce and sandwiches to children. The ad concludes with an Amazon Grocery paper bag filled with fresh vegetables and bread, and the text 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walks out of a front door toward Amazon Grocery bags on the porch."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "A smartphone held in hand displays the Amazon Grocery app interface with green promotional overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The woman stands at a dining table laden with food items, surrounded by children."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Close up of an Amazon Grocery paper bag with fresh vegetables, topped with text 'Spend less. Smile more.'"
+        }
+      ],
+      "detected_attributes": [
+        "video format",
+        "Amazon branding",
+        "fresh produce",
+        "smartphone UI",
+        "grocery bags",
+        "family scene"
+      ]
+    },
+    {
+      "ad_id": "ad_82",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Restock the pantry with your first Amazon Grocery order.",
+        "See which grocery staples are available for delivery where you live."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out her front door to discover multiple Amazon Grocery paper bags on her doorstep. The ad transitions to a smartphone showing the Amazon Grocery app with green branding, then cuts to the woman in a kitchen holding a white mug, interacting with a man holding a green smoothie, and finally shows a close-up of an Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, herbs, bread) with the text overlay 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walks out of her house door toward three Amazon Grocery paper bags on the front porch mat."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she steps outside toward the delivery bags."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Medium close-up of the woman speaking outdoors near the doorway."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A hand holds a light green smartphone displaying the Amazon Grocery app with 'Low prices, every day.' and an image of a grocery bag."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The woman stands in a kitchen leaning against a wooden counter, holding a white ridged mug."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "A man in a grey sweatshirt walks through the kitchen holding a glass of green juice, with fresh produce on the counter."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "The woman in the kitchen takes a sip from her white mug."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "An Amazon Grocery paper bag filled with vegetables and bread sits on a table with the text 'Spend less. Smile more.' overhead."
+        }
+      ],
+      "detected_attributes": [
+        "product: grocery delivery",
+        "brand: amazon",
+        "opening shot: doorstep delivery",
+        "UI element: mobile app",
+        "language: en"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_350",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "spend_usd": 960.57,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "spend_usd": 960.57,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 819
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_350",
+        "detail": "Allocated 160 USD to ad_81 in scope_1249 to drive fulfilled first grocery orders."
+      },
+      {
+        "source_id": "scope_1249",
+        "detail": "Eligible scope (Atlanta, facebook_feed); cap 160"
+      },
+      {
+        "source_id": "scope_1248",
+        "detail": "Ineligible scope (Atlanta, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1250",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Candidate ad variant in scope_1249"
+      },
+      {
+        "source_id": "delivery_2192",
+        "detail": "Delivery for ad_81 in scope_1249 ($960.57 spend)"
+      },
+      {
+        "source_id": "outcome-report_4606",
+        "detail": "Qualifying outcome snapshot for ad_81"
+      },
+      {
+        "source_id": "secondary-report_2227",
+        "detail": "Secondary metric snapshot for ad_81"
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Candidate ad variant in scope_1249"
+      },
+      {
+        "source_id": "delivery_2193",
+        "detail": "Delivery for ad_82 in scope_1249 ($960.57 spend)"
+      },
+      {
+        "source_id": "outcome-report_4608",
+        "detail": "Qualifying outcome snapshot for ad_82"
+      },
+      {
+        "source_id": "secondary-report_2228",
+        "detail": "Secondary metric snapshot for ad_82"
+      },
+      {
+        "source_id": "delivery_2194",
+        "detail": "Ineligible scope delivery (ad_82 in scope_1250, count=403)"
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Ad ad_81 achieved a cost per outcome of 3.52 USD with a substitution rate of 6.25%, comfortably below the 10% limit."
+      }
+    ],
+    "rationale": "Ad ad_81 provides a reliable benchmark and efficient performance for fulfilled first grocery orders in Atlanta (scope_1249) with a cost per outcome of 3.52 USD and a substitution rate of 6.25%. Using delivery_2195 as the reference extract, the campaign maintains strong efficiency within the 160 USD budget."
+  }
+}

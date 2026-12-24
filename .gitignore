@@ -1,0 +1,25 @@
+# Secrets & environment files (never commit real API keys)
+.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies & caches
+node_modules/
+**/node_modules/
+.cache/
+**/.cache/
+
+# Archives & temporary staging directories
+*.zip
+**/*.zip
+_verify_*/
+**/_verify_*/
+submission-stage/
+**/submission-stage/
+agent-trace/
+**/agent-trace/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db

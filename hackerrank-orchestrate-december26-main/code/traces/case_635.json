@@ -1,0 +1,140 @@
+{
+  "case_id": "case_635",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "decision_deadline": "2026-11-14",
+  "retrieved_scope_ids": [
+    "scope_654"
+  ],
+  "eligible_scope_ids": [
+    "scope_654"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_635",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 106.94,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_635",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-11-11, secondary workflow_verification_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_654",
+        "detail": "Ad ad_139 achieved a cost_per_outcome of $5.09 with a workflow_verification_failure_rate of 10.53%, which is within the 12% limit."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Candidate ad variant in scope_654"
+      },
+      {
+        "source_id": "delivery_1312",
+        "detail": "Delivery for ad_139 in scope_654 ($106.94 spend)"
+      },
+      {
+        "source_id": "outcome-report_2766",
+        "detail": "Qualifying outcome snapshot for ad_139"
+      },
+      {
+        "source_id": "secondary-report_1381",
+        "detail": "Secondary metric snapshot for ad_139"
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Candidate ad variant in scope_654"
+      },
+      {
+        "source_id": "delivery_1313",
+        "detail": "Delivery for ad_140 in scope_654 ($106.94 spend)"
+      },
+      {
+        "source_id": "outcome-report_2764",
+        "detail": "Qualifying outcome snapshot for ad_140"
+      },
+      {
+        "source_id": "secondary-report_1382",
+        "detail": "Secondary metric snapshot for ad_140"
+      },
+      {
+        "source_id": "ad-limit_130",
+        "detail": "Active ad limit for ad_140 in scope_654"
+      }
+    ],
+    "rationale": "Ad ad_139 is the recommended allocation as it maintains a workflow_verification_failure_rate of 10.53%, successfully meeting the secondary rule threshold. This variant provides a more efficient cost_per_outcome of $5.09 compared to the alternative."
+  }
+}

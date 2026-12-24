@@ -1,0 +1,334 @@
+{
+  "case_id": "case_397",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "decision_deadline": "2026-05-11",
+  "retrieved_scope_ids": [
+    "scope_1277",
+    "scope_1278"
+  ],
+  "eligible_scope_ids": [
+    "scope_1277"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1277",
+        "limit_id": "ad-limit_874",
+        "requirement_summary": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "scope_id": "scope_1277",
+        "limit_id": "ad-limit_873",
+        "requirement_summary": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_208",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A blonde woman wearing glasses and a yellow top on a moving subway train pulls out a Hershey's Creme Bar, inspects the wrapper, unwraps it, and takes a bite.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Blonde woman wearing glasses and a yellow top pulls a Hershey's bar out of her black bag inside a subway train."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "She lifts the Hershey's Creme Bar wrapper up to examine it."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "Close-up of the Hershey's Creme Bar packaging held in her hand."
+        },
+        {
+          "timestamp": "00:01.2",
+          "description": "She brings the unwrapped chocolate bar to her mouth to take a bite."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up profile of her biting into the chocolate bar."
+        },
+        {
+          "timestamp": "00:01.6",
+          "description": "Close-up showing the bite mark on the chocolate bar."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "She pulls the bitten chocolate bar away from her mouth, revealing the textured filling."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Close-up of her looking at the bitten chocolate bar with satisfaction."
+        }
+      ],
+      "detected_attributes": [
+        "product finish",
+        "flavor",
+        "english",
+        "opening shot on subway",
+        "food close-up"
+      ]
+    },
+    {
+      "ad_id": "ad_209",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check which featured HERSHEY’S Creme Bars are available at a participating retailer."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A video featuring a person with stylized manicured nails holding different Hershey's Creme Bar king-size candy bars against a blurred metallic background. The bars shown include Salted Caramel Creme and Affogato.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A hand with chrome-tipped stiletto nails holds a Hershey's Salted Caramel Creme king size candy bar."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the hand and Salted Caramel Creme bar against a blurred industrial background."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The hand slightly shifts position while holding the Salted Caramel Creme bar."
+        },
+        {
+          "timestamp": "00:01.2",
+          "description": "Transition to holding a Hershey's Affogato king size candy bar with pearlescent purple and white nails."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up of the hand holding the Affogato creme bar."
+        },
+        {
+          "timestamp": "00:01.6",
+          "description": "Continuing close-up shot of the Affogato bar packaging."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "Slight pan/movement of the hand holding the Affogato bar."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Final frame showing the hand holding the Hershey's Affogato bar."
+        }
+      ],
+      "detected_attributes": [
+        "king size",
+        "salted caramel creme",
+        "affogato",
+        "manicured nails",
+        "product showcase",
+        "chocolate bar"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_397",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "visual_summary",
+        "proposed_change": "Use the subway scene opening at timestamp 00:00.2 showing the blonde woman pulling out the Hershey's Creme Bar from her black bag.",
+        "reference": "ad_208",
+        "reason": "Arm_01 (ad_208) outperformed arm_02 (ad_209) with a significantly lower cost per outcome ($7.84 vs $10.55).",
+        "source_id": "ab-test_397"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_397",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_208, deliveries delivery_2232): $791.44 spend, 101 outcomes ($7.84 CPO), secondary 6.52% (24/368, passes <= 10%) | arm_02 (ad_209, deliveries delivery_2233): $791.44 spend, 75 outcomes ($10.55 CPO), secondary 7.41% (32/432, passes <= 10%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Test a variation of the rollout-ready ad_208 creative with an updated CTA text variant while keeping the audience and offer fixed."
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA."
+        ],
+        "decision_rule": "Proceed with follow-up testing if incremental CPO improvement meets threshold."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_397",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-05-07, secondary featured_bar_substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1277",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 160"
+      },
+      {
+        "source_id": "scope_1278",
+        "detail": "Ineligible scope (Midwest, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_208",
+        "detail": "Candidate ad variant in scope_1277"
+      },
+      {
+        "source_id": "delivery_2232",
+        "detail": "Delivery playback shows the opening scene at 00:00.2 featuring the blonde woman in a subway train."
+      },
+      {
+        "source_id": "outcome-report_5252",
+        "detail": "Qualifying outcome snapshot for ad_208"
+      },
+      {
+        "source_id": "secondary-report_2260",
+        "detail": "Secondary metric snapshot for ad_208"
+      },
+      {
+        "source_id": "ad-limit_873",
+        "detail": "Active ad limit for ad_208 in scope_1277"
+      },
+      {
+        "source_id": "ad_209",
+        "detail": "Candidate ad variant in scope_1277"
+      },
+      {
+        "source_id": "delivery_2233",
+        "detail": "Delivery for ad_209 in scope_1277 ($791.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_5253",
+        "detail": "Qualifying outcome snapshot for ad_209"
+      },
+      {
+        "source_id": "secondary-report_2261",
+        "detail": "Secondary metric snapshot for ad_209"
+      },
+      {
+        "source_id": "ad-limit_874",
+        "detail": "Active ad limit for ad_209 in scope_1277"
+      },
+      {
+        "source_id": "delivery_2234",
+        "detail": "Ineligible scope delivery (ad_130 in scope_1278, count=147)"
+      },
+      {
+        "source_id": "ab-test_397",
+        "detail": "Arm_01 (ad_208) achieved 101 outcomes at $7.84 CPO with a 6.52% substitution rate, outperforming arm_02 (ad_209) which had a $10.55 CPO."
+      },
+      {
+        "source_id": "video-segment_609",
+        "detail": "Segment 0-1000ms: 15070->11905 playbacks, 47 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_610",
+        "detail": "Segment 1000-2219ms: 11905->9343 playbacks, 79 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_611",
+        "detail": "Segment 2219-3100ms: 9343->8288 playbacks, 63 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_612",
+        "detail": "Segment 0-1000ms: 15685->12391 playbacks, 61 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_613",
+        "detail": "Segment 1000-2220ms: 12391->9724 playbacks, 102 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_614",
+        "detail": "Segment 2220-3100ms: 9724->8626 playbacks, 82 CTA clicks"
+      }
+    ],
+    "rationale": "The completed A/B test demonstrates that ad_208 (arm_01) is the superior creative, achieving a lower cost per outcome of $7.84 compared to ad_209's $10.55 while maintaining a safe substitution rate of 6.52%. We recommend going live with ad_208, matching the opening scene at timestamp 00:00.2 on the subway train, and proposing a follow-up A/B test to further optimize performance."
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "case_id": "case_514",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "decision_deadline": "2026-09-27",
+  "retrieved_scope_ids": [
+    "scope_982",
+    "scope_983"
+  ],
+  "eligible_scope_ids": [
+    "scope_982",
+    "scope_983"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_982",
+        "limit_id": "ad-limit_401",
+        "requirement_summary": "Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_92",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single Nike Air Monarch IV athletic shoe in white with navy blue accents displayed against a plain white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "footwear",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_93",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Get the gear not afraid to put in the work.",
+        "Nike Air Monarch IV"
+      ],
+      "cta": "See available sizes",
+      "visual_summary": "A single still image of an all-black Nike Air Monarch IV sneaker shown from the side profile against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black",
+        "sneaker",
+        "footwear",
+        "still image",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_514",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_982"
+        },
+        "spend_usd": 811.25,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 891
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_983"
+        },
+        "spend_usd": 811.25,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 942
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_514",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-09-24, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_982",
+        "detail": "Eligible scope (California, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_983",
+        "detail": "Ad_93 is the only eligible variant for additional spend, with a 7.64% return rate."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_982"
+      },
+      {
+        "source_id": "delivery_1812",
+        "detail": "Delivery for ad_92 in scope_982 ($811.25 spend)"
+      },
+      {
+        "source_id": "outcome-report_3807",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_1881",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad-limit_401",
+        "detail": "Active ad limit for ad_92 in scope_982"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_983"
+      },
+      {
+        "source_id": "delivery_1813",
+        "detail": "Delivery for ad_93 in scope_983 ($811.25 spend)"
+      },
+      {
+        "source_id": "outcome-report_3809",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_1882",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "ad-limit_403",
+        "detail": "Active ad limit for ad_93 in scope_983"
+      }
+    ],
+    "rationale": "Ad_92 is currently ineligible due to zero capacity, leaving ad_93 as the only available option for additional spend. You can utilize the full $125 budget for ad_93 in New York, as it maintains a return rate of 7.64%, well within the 10% limit."
+  }
+}

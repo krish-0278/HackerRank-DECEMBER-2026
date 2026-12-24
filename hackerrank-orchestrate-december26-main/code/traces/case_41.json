@@ -1,0 +1,263 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "decision_deadline": "2026-12-14",
+  "retrieved_scope_ids": [
+    "scope_140",
+    "scope_141"
+  ],
+  "eligible_scope_ids": [
+    "scope_140"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_147",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Find a participating Secret Santa poster to start your gift claim.",
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A Cadbury Secret Santa Postal Service booth set against a purple backdrop. A postal worker wearing a uniform vest rolls up the purple front banner to reveal himself holding a sign that says 'Send a free gift secretly'. The booth is decorated with festive lights and a small Christmas tree. At the end, the banner rolls back down.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A closed purple Cadbury Secret Santa Postal Service booth with a banner showing the logo."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker begins rolling up the purple window banner."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The worker stands in the window opening, holding a purple sign that reads 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "The worker speaks while holding the sign in the decorated booth."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "The worker continues to talk and present the sign."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "The worker finishes speaking before the banner rolls back down."
+        },
+        {
+          "timestamp": "00:05.0",
+          "description": "The booth window is closed again by the purple Cadbury Secret Santa banner."
+        }
+      ],
+      "detected_attributes": [
+        "cadbury branding",
+        "secret santa postal service",
+        "christmas theme",
+        "video ad",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_41",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 714
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "ad_copy",
+        "proposed_change": "Include the opening hook: 'Find a participating Secret Santa poster to start your gift claim.'",
+        "source_id": "case_41"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Cadbury treatment in Greater London. The caption opens with “Find a participating Secret Santa poster to start your gift claim.” The button reads “Learn More”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cadbury control ran on Facebook feed in Greater London on 2026-11-23."
+        ],
+        "finding": "arm_01 (ad_21, deliveries delivery_543): $665.35 spend, 77 outcomes ($8.64 CPO), secondary 7.27% (56/770, passes <= 8%) | arm_02 (ad_147, deliveries delivery_544): $665.35 spend, 175 outcomes ($3.8 CPO), secondary 6.86% (49/714, passes <= 8%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_41",
+        "detail": "ad_147 achieved a cost per outcome of $3.80 with a rejected eligible area claim rate of 6.86%, outperforming ad_21."
+      },
+      {
+        "source_id": "scope_140",
+        "detail": "Eligible scope (Greater London, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_141",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Candidate ad variant in scope_140"
+      },
+      {
+        "source_id": "delivery_543",
+        "detail": "Delivery for ad_21 in scope_140 ($665.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_1142",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_633",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Candidate ad variant in scope_140"
+      },
+      {
+        "source_id": "delivery_544",
+        "detail": "Delivery for ad_147 in scope_140 ($665.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_1144",
+        "detail": "Qualifying outcome snapshot for ad_147"
+      },
+      {
+        "source_id": "secondary-report_634",
+        "detail": "Secondary metric snapshot for ad_147"
+      },
+      {
+        "source_id": "delivery_545",
+        "detail": "Ineligible scope delivery (ad_23 in scope_141, count=210)"
+      },
+      {
+        "source_id": "ab-test_41",
+        "detail": "Completed A/B comparison reported 2026-12-02"
+      }
+    ],
+    "rationale": "The single creative edit introducing the opening line in ad_147 successfully improved confirmed free-gift claims, lowering cost per outcome to $3.80 while maintaining the secondary rule below 8%. We can claim this performance gain and repeat the winning copy across similar regional campaigns."
+  }
+}

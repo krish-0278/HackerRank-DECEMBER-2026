@@ -1,0 +1,277 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "decision_deadline": "2026-07-20",
+  "retrieved_scope_ids": [
+    "scope_227",
+    "scope_228"
+  ],
+  "eligible_scope_ids": [
+    "scope_227"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_117",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what open-ear clips look like on?",
+        "Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 43-second video featuring two women on a trip together, visiting an airport, driving at night, dancing in a restaurant, hanging out in a hotel room, and attending an outdoor concert/event featuring JBL branding.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman with curly hair walking through a bright airport terminal."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks in the airport."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging happily indoors."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Interior view from a car driving at night through a lit bridge/tunnel."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "The women dancing inside a room with patterned floral wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "One woman sitting on a hotel bed wearing a green and yellow Brazil crop top."
+        },
+        {
+          "timestamp": "00:22",
+          "description": "A photo of the two women posing in front of fireworks with a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "An outdoor daytime event with a DJ and a red JBL branded canopy tent."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway"
+      ]
+    },
+    {
+      "ad_id": "ad_181",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See how the clip sits around your ear before choosing a pair.",
+        "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "Video showing two women traveling, hugging at an airport, riding in a car at night, entering a room, and enjoying an outdoor party with JBL branding in the background. Open-ear clip headphones are featured.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walking excitedly through a brightly lit terminal with text overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging each other happily."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Nighttime car view looking through the windshield onto a bridge."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "Women entering a boutique room with patterned wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "Woman sitting on a bed in a hotel room wearing a Brazil crop top."
+        },
+        {
+          "timestamp": "00:22.0",
+          "description": "Framed photo or screen showing both women together with fireworks behind them and a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "Outdoor daytime party with a DJ booth, crowd, and a red JBL canopy tent overhead."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway",
+        "outdoor party"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_479",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 472
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 618
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "element": "ad copy opening line",
+        "proposed_change": "Add the opening line 'See how the clip sits around your ear before choosing a pair.' to the existing ad caption.",
+        "reference": "ad_181",
+        "reason": "Arm 02 (ad_181) reduced cost per outcome from $10.28 to $5.87 in A/B testing while keeping the return rate at 8.74%, passing the <= 10% limit.",
+        "source_id": "ad_181"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_479",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the JBL control in California. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”.",
+          "This is the JBL treatment in California. Added an opening line to the existing ad copy. The caption opens with “See how the clip sits around your ear before choosing a pair.” The button reads “Shop now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-05-10."
+        ],
+        "finding": "arm_01 (ad_117, deliveries delivery_675): $1109.88 spend, 108 outcomes ($10.28 CPO), secondary 9.32% (44/472, passes <= 10%) | arm_02 (ad_181, deliveries delivery_676): $1109.88 spend, 189 outcomes ($5.87 CPO), secondary 8.74% (54/618, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_479",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-07-17, secondary eligible_soundgear_clips_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_227",
+        "detail": "In California (scope_227), ad_181 recorded a confirmed cost per outcome of $5.87 and an 8.74% return rate."
+      },
+      {
+        "source_id": "scope_228",
+        "detail": "Ineligible scope (Florida, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_227"
+      },
+      {
+        "source_id": "delivery_675",
+        "detail": "Delivery for ad_117 in scope_227 ($1109.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_1406",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_770",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad_181",
+        "detail": "Candidate ad variant in scope_227"
+      },
+      {
+        "source_id": "delivery_676",
+        "detail": "Delivery for ad_181 in scope_227 ($1109.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_1408",
+        "detail": "Qualifying outcome snapshot for ad_181"
+      },
+      {
+        "source_id": "secondary-report_771",
+        "detail": "Secondary metric snapshot for ad_181"
+      },
+      {
+        "source_id": "delivery_677",
+        "detail": "Ineligible scope delivery (ad_118 in scope_228, count=234)"
+      },
+      {
+        "source_id": "ab-test_479",
+        "detail": "In ab-test_479, Arm 02 (ad_181) delivered 189 outcomes at $5.87 CPO compared to Arm 01 (ad_117) with 108 outcomes at $10.28 CPO."
+      }
+    ],
+    "rationale": "Yes, the team can apply the proposed creative edit (ad_181) in California before the next flight. In A/B test ab-test_479, ad_181 significantly improved performance by reducing the cost per outcome from $10.28 to $5.87. In addition, ad_181 complies with the secondary constraint with an 8.74% return rate, remaining safely below the 10% maximum limit."
+  }
+}

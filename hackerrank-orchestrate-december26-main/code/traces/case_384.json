@@ -1,0 +1,244 @@
+{
+  "case_id": "case_384",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "decision_deadline": "2026-09-30",
+  "retrieved_scope_ids": [
+    "scope_1271",
+    "scope_1272"
+  ],
+  "eligible_scope_ids": [
+    "scope_1271"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_92",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single Nike Air Monarch IV athletic shoe in white with navy blue accents displayed against a plain white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "footwear",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_93",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Get the gear not afraid to put in the work.",
+        "Nike Air Monarch IV"
+      ],
+      "cta": "See available sizes",
+      "visual_summary": "A single still image of an all-black Nike Air Monarch IV sneaker shown from the side profile against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black",
+        "sneaker",
+        "footwear",
+        "still image",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_95",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Take up to 40% off select styles",
+        "Valid in participating stores now through December 28, 2026",
+        "Up to 40% off select styles",
+        "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026",
+        "Exclusions apply"
+      ],
+      "cta": "Get Directions",
+      "visual_summary": "A still image with a beige background featuring the New Balance logo at the top, black serif text reading 'Up to 40% off select styles', and three shopping bags at the bottom in white, red, and grey with white tissue paper. Smaller disclaimer text appears at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "shopping bags",
+        "holiday",
+        "sale",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_384",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 748
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate seasonal discount messaging or clear promotional framing inspired by New Balance's style (ad_95) to set an engagement target.",
+        "source_id": "scope_1270"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_384",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-09-27, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1271",
+        "detail": "California allocation of $125 USD maintains a return rate of 6.25% for ad_92 and 7.35% for ad_93, meeting the <= 10% threshold."
+      },
+      {
+        "source_id": "scope_1272",
+        "detail": "Ineligible scope (New York, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_1271"
+      },
+      {
+        "source_id": "delivery_2222",
+        "detail": "Delivery for ad_92 in scope_1271 ($1061.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_4670",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_2251",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_1271"
+      },
+      {
+        "source_id": "delivery_2223",
+        "detail": "Delivery for ad_93 in scope_1271 ($1061.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_4672",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_2252",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "delivery_2224",
+        "detail": "Ineligible scope delivery (ad_93 in scope_1272, count=375)"
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer benchmark ad (New Balance)"
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Peer benchmark delivery in scope_1091"
+      },
+      {
+        "source_id": "scope_1091",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_2225",
+        "detail": "Reference delivery extract used for reviewing retained eligible Air Monarch IV orders."
+      },
+      {
+        "source_id": "scope_1270",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_738",
+        "detail": "Peer benchmark delivery in scope_275"
+      },
+      {
+        "source_id": "scope_275",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_739",
+        "detail": "Peer benchmark delivery in scope_276"
+      },
+      {
+        "source_id": "scope_276",
+        "detail": "Peer benchmark scope (New York)"
+      }
+    ],
+    "rationale": "We can use New Balance's promotional framing to set an engagement target for future creative tests. Retained eligible Air Monarch IV orders continue to make sense under the current $125 client spend in California (scope_1271) referencing delivery_2225. Inspired by New Balance peer creative ad_95, adding promotional context can improve engagement."
+  }
+}

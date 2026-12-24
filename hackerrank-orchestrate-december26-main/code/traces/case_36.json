@@ -1,0 +1,154 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieved_scope_ids": [
+    "scope_1379"
+  ],
+  "eligible_scope_ids": [
+    "scope_1379"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_09",
+        "value_usd": 22,
+        "effective_on": "2026-12-15"
+      },
+      {
+        "ad_id": "ad_11",
+        "value_usd": 25,
+        "effective_on": "2026-12-15"
+      }
+    ],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_36",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 280,
+        "primary": {
+          "name": "net_value",
+          "value": 4819.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 1162
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 4259.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 728
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "ad_copy",
+        "proposed_change": "Retain copy highlighting Apple Watch Series 12 and Target Circle Card savings, while prioritizing ad_09 for the $125 allocation.",
+        "source_id": "case_36"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_36",
+        "detail": "ad_11 achieved net value of 4259.36 USD with a late gift fulfillment rate of 3.85%."
+      },
+      {
+        "source_id": "scope_1379",
+        "detail": "Eligible scope (Twin Cities, instagram_feed); cap 125"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_1379"
+      },
+      {
+        "source_id": "delivery_2372",
+        "detail": "Delivery for ad_09 in scope_1379 ($1340.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4980",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_2383",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_1379"
+      },
+      {
+        "source_id": "delivery_2373",
+        "detail": "Delivery for ad_11 in scope_1379 ($1340.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4982",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_2384",
+        "detail": "Secondary metric snapshot for ad_11"
+      }
+    ],
+    "rationale": "Product ad_09 should lead the $125 block as it delivers a higher net value of $4,819.36 compared to $4,259.36 for ad_11 in scope_1379, while safely maintaining the late gift fulfillment rate under the 6% limit at 3.61%."
+  }
+}

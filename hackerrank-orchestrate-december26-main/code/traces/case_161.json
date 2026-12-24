@@ -1,0 +1,229 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "decision_deadline": "2026-09-29",
+  "retrieved_scope_ids": [
+    "scope_208",
+    "scope_209",
+    "scope_210"
+  ],
+  "eligible_scope_ids": [
+    "scope_208"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_173",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check available Air Monarch IV sizes before ordering.",
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single still image displaying a white Nike Air Monarch IV sneaker with dark navy blue accents and swoosh logo on a clean white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "footwear",
+        "sneaker",
+        "white and navy",
+        "Nike",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_92",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single Nike Air Monarch IV athletic shoe in white with navy blue accents displayed against a plain white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "footwear",
+        "studio shot"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_161",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 57,
+          "denominator": 545
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "ad_copy",
+        "proposed_change": "Retain the original copy without the prefix 'Check available Air Monarch IV sizes before ordering.' to keep the eligible return rate at 9.35% (passing the <= 10% limit).",
+        "reference": "ad_92",
+        "reason": "arm_01 achieved a confirmed CPO of $9.83 and an eligible Air Monarch IV return rate of 9.35% (50/535), whereas arm_02 failed the secondary limit with 10.46%.",
+        "source_id": "ab-test_161"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “Check available Air Monarch IV sizes before ordering.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "arm_01 (ad_92) had $638.85 spend, 65 outcomes ($9.83 CPO), and a 9.35% secondary return rate (passing <= 10%). arm_02 (ad_173) had $638.85 spend, 113 outcomes ($5.65 CPO), and a 10.46% secondary return rate (failing <= 10%)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_161",
+        "detail": "Deterministic allocation of $125 goes to ad_92 in California to adhere to the secondary rule threshold of <= 10%."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "Eligible scope (California, instagram_feed); cap 125"
+      },
+      {
+        "source_id": "scope_209",
+        "detail": "Ineligible scope (New York, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_210",
+        "detail": "Ineligible scope (California, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_208"
+      },
+      {
+        "source_id": "delivery_647",
+        "detail": "Delivery for ad_92 in scope_208 ($638.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1350",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_741",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad_173",
+        "detail": "Candidate ad variant in scope_208"
+      },
+      {
+        "source_id": "delivery_648",
+        "detail": "Delivery for ad_173 in scope_208 ($638.85 spend)"
+      },
+      {
+        "source_id": "delivery_649",
+        "detail": "Delivery for ad_173 in scope_208 ($638.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1352",
+        "detail": "Qualifying outcome snapshot for ad_173"
+      },
+      {
+        "source_id": "outcome-report_5217",
+        "detail": "Qualifying outcome snapshot for ad_173"
+      },
+      {
+        "source_id": "secondary-report_742",
+        "detail": "Secondary metric snapshot for ad_173"
+      },
+      {
+        "source_id": "secondary-report_2500",
+        "detail": "Secondary metric snapshot for ad_173"
+      },
+      {
+        "source_id": "delivery_650",
+        "detail": "Ineligible scope delivery (ad_93 in scope_209, count=145)"
+      },
+      {
+        "source_id": "ab-test_161",
+        "detail": "Completed A/B test ab-test_161 demonstrates arm_01 (ad_92) meets the secondary return rate rule with 9.35% while arm_02 (ad_173) fails with 10.46%."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_161) supports that adding the size check prefix in arm_02 (ad_173) lowers CPO to $5.65 but breaches the secondary rule by yielding a 10.46% return rate. Therefore, the incumbent ad_92 must remain live with its $125 budget allocation to satisfy the eligible Air Monarch IV return rate limit of <= 10% (achieving 9.35%)."
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "case_id": "case_643",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "decision_deadline": "2026-10-27",
+  "retrieved_scope_ids": [
+    "scope_1464",
+    "scope_1465"
+  ],
+  "eligible_scope_ids": [
+    "scope_1464"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_107",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Try the Payment Link workflow in test mode.",
+        "Share your link, open it as a customer, and complete your first test checkout."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a dark baseball cap and clear-framed glasses speaks directly to the camera in an indoor setting. Throughout the video, various Stripe UI dashboard screens and checkout flows are displayed above him.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Host wearing a cap and glasses speaks to camera with caption TESTING"
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of host talking with TESTING caption"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Host talking with caption SYSTEMS"
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Host talking with caption BUSINESS"
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe dashboard product creation screen shown above host speaking with caption TAKES"
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe checkout preview screen shown above host speaking with caption PAYMENT"
+        },
+        {
+          "timestamp": "00:23.7",
+          "description": "Stripe customer checkout and payment options interface shown above host speaking with caption WALLETS"
+        },
+        {
+          "timestamp": "00:31.4",
+          "description": "Stripe analytics and reporting dashboard shown above host speaking with caption SECURITY"
+        }
+      ],
+      "detected_attributes": [
+        "stripe dashboard",
+        "payment link workflow",
+        "test mode",
+        "checkout ui",
+        "video explainer"
+      ]
+    },
+    {
+      "ad_id": "ad_191",
+      "copy_language": "es",
+      "key_copy_elements": [
+        "Prueba el proceso de Payment Link en modo de prueba",
+        "Comparte tu enlace",
+        "ábrelo como si fueras un cliente",
+        "completa tu primer pago de prueba"
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a dark baseball cap, clear-framed glasses, and a black t-shirt is speaking directly to the camera in a room setting. Throughout the video, screen recordings and UI interfaces of Stripe dashboard, product setup, and checkout forms are overlaid on the top half of the screen with captions appearing below.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Man talking to camera with caption TESTING"
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of speaker talking"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Speaker talking with caption SYSTEMS"
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Speaker talking with caption BUSINESS"
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe 'Add a product' interface displayed on top of speaker"
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe 'Buy button' configuration and preview screen on top"
+        },
+        {
+          "timestamp": "00:23.7",
+          "description": "Stripe checkout payment methods interface on top"
+        },
+        {
+          "timestamp": "00:31.4",
+          "description": "Stripe analytics dashboard charts on top"
+        }
+      ],
+      "detected_attributes": [
+        "Spanish language",
+        "Talking head",
+        "UI screen recording",
+        "Stripe dashboard",
+        "Payment Link"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_643",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 101
+        }
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_643",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Spanish"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "The Spanish variant (ad_191) has 1 misroute among 98 adjudicated checkouts, with 2 checkouts unresolved."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_643",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-10-24, secondary live_mode_misrouting_rate <= 2%"
+      },
+      {
+        "source_id": "scope_1464",
+        "detail": "Eligible scope (US Eastern, facebook_feed); cap 140"
+      },
+      {
+        "source_id": "scope_1465",
+        "detail": "Ineligible scope (US Pacific, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Candidate ad variant in scope_1464"
+      },
+      {
+        "source_id": "delivery_2485",
+        "detail": "Delivery for ad_107 in scope_1464 ($112.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_5206",
+        "detail": "Qualifying outcome snapshot for ad_107"
+      },
+      {
+        "source_id": "secondary-report_2496",
+        "detail": "Secondary metric snapshot for ad_107"
+      },
+      {
+        "source_id": "ad_191",
+        "detail": "Candidate ad variant in scope_1464"
+      },
+      {
+        "source_id": "delivery_2486",
+        "detail": "Delivery for ad_191 in scope_1464 ($112.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_5208",
+        "detail": "Qualifying outcome snapshot for ad_191"
+      },
+      {
+        "source_id": "secondary-report_2497",
+        "detail": "The Spanish variant (ad_191) has 1 misroute in 98 adjudicated checkouts, resulting in a best-case rate of 1% and a worst-case rate of 3%."
+      },
+      {
+        "source_id": "delivery_2487",
+        "detail": "Ineligible scope delivery (ad_108 in scope_1465, count=33)"
+      },
+      {
+        "source_id": "ab-test_643",
+        "detail": "Completed A/B comparison reported 2026-10-22"
+      }
+    ],
+    "rationale": "The Spanish variant's worst-case misrouting rate is 3% (3/100), which exceeds the 2% limit. Consequently, the variant is ineligible for today's budget. The option can tolerate 1 additional misroute to remain at the 2% limit."
+  }
+}

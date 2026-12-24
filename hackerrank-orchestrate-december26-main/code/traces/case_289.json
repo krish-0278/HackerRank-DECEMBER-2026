@@ -1,0 +1,225 @@
+{
+  "case_id": "case_289",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "decision_deadline": "2026-10-12",
+  "retrieved_scope_ids": [
+    "scope_821",
+    "scope_822",
+    "scope_823"
+  ],
+  "eligible_scope_ids": [
+    "scope_821",
+    "scope_822"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_289",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 116
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 244
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 340
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_289",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-10-09, secondary first_exercise_test_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_821",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_822",
+        "detail": "Ad variant ad_136 in scope_822 delivers the most efficient qualified delivery for first submitted reviews at $3.11 cost per outcome with a 9.41% failure rate."
+      },
+      {
+        "source_id": "scope_823",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Candidate ad variant in scope_821"
+      },
+      {
+        "source_id": "delivery_1576",
+        "detail": "Delivery for ad_135 in scope_821 ($298.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3317",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1645",
+        "detail": "Secondary metric snapshot for ad_135"
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Candidate ad variant in scope_821"
+      },
+      {
+        "source_id": "delivery_1577",
+        "detail": "Delivery for ad_136 in scope_821 ($298.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3319",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1646",
+        "detail": "Secondary metric snapshot for ad_136"
+      },
+      {
+        "source_id": "delivery_1578",
+        "detail": "Delivery for ad_135 in scope_822 ($298.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3321",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1647",
+        "detail": "Secondary metric snapshot for ad_135"
+      },
+      {
+        "source_id": "delivery_1579",
+        "detail": "Delivery for ad_136 in scope_822 ($298.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_3323",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1648",
+        "detail": "Secondary metric snapshot for ad_136"
+      },
+      {
+        "source_id": "delivery_1581",
+        "detail": "Ineligible scope delivery (ad_136 in scope_823, count=128)"
+      }
+    ],
+    "rationale": "The next spend should be backed by ad variant ad_136 in scope_822, which achieves the most efficient cost per outcome of $3.11 while maintaining a first exercise test failure rate of 9.41% (well below the 12% limit). The breakdown by scope and ad variant matters to isolate the top-performing combination."
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "case_id": "case_628",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "decision_deadline": "2026-07-05",
+  "retrieved_scope_ids": [
+    "scope_1449",
+    "scope_1450"
+  ],
+  "eligible_scope_ids": [
+    "scope_1449",
+    "scope_1450"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_81",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning dinners for the week?",
+        "Build your first Amazon Grocery basket",
+        "check delivery for your ZIP code"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out of a front door where Amazon Grocery paper bags are waiting on the porch. Later scenes show her holding a smartphone displaying Amazon Grocery with 'Low prices, every day', and serving a table spread filled with fresh produce and sandwiches to children. The ad concludes with an Amazon Grocery paper bag filled with fresh vegetables and bread, and the text 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walks out of a front door toward Amazon Grocery bags on the porch."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "A smartphone held in hand displays the Amazon Grocery app interface with green promotional overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The woman stands at a dining table laden with food items, surrounded by children."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Close up of an Amazon Grocery paper bag with fresh vegetables, topped with text 'Spend less. Smile more.'"
+        }
+      ],
+      "detected_attributes": [
+        "video format",
+        "Amazon branding",
+        "fresh produce",
+        "smartphone UI",
+        "grocery bags",
+        "family scene"
+      ]
+    },
+    {
+      "ad_id": "ad_82",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Restock the pantry with your first Amazon Grocery order.",
+        "See which grocery staples are available for delivery where you live."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out her front door to discover multiple Amazon Grocery paper bags on her doorstep. The ad transitions to a smartphone showing the Amazon Grocery app with green branding, then cuts to the woman in a kitchen holding a white mug, interacting with a man holding a green smoothie, and finally shows a close-up of an Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, herbs, bread) with the text overlay 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walks out of her house door toward three Amazon Grocery paper bags on the front porch mat."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she steps outside toward the delivery bags."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Medium close-up of the woman speaking outdoors near the doorway."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A hand holds a light green smartphone displaying the Amazon Grocery app with 'Low prices, every day.' and an image of a grocery bag."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The woman stands in a kitchen leaning against a wooden counter, holding a white ridged mug."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "A man in a grey sweatshirt walks through the kitchen holding a glass of green juice, with fresh produce on the counter."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "The woman in the kitchen takes a sip from her white mug."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "An Amazon Grocery paper bag filled with vegetables and bread sits on a table with the text 'Spend less. Smile more.' overhead."
+        }
+      ],
+      "detected_attributes": [
+        "product: grocery delivery",
+        "brand: amazon",
+        "opening shot: doorstep delivery",
+        "UI element: mobile app",
+        "language: en"
+      ]
+    },
+    {
+      "ad_id": "ad_84",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Fibermaxxing leading to walletmaxxing?",
+        "Spend less on your latest health trends on Amazon Grocery.",
+        "Spend Less. Amazon Grocery.",
+        "Shop 1000+ items under $5",
+        "Spend less. Smile more."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman stands by her front door with Amazon Grocery paper bags on the porch, then indoors drinking from a white mug. A smartphone displays the Amazon app with green overlay and text 'Low prices, every day.'. A man in a grey sweatshirt holds a green smoothie in the kitchen. The final scene shows an Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, greens, bread) with text overlay 'Spend less. Smile more.'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walks out front door toward multiple Amazon Grocery paper bags on the porch."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Woman looking at camera holding a phone near front door."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close up of woman talking."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Smartphone screen showing Amazon Grocery interface with green banner 'Low prices, every day.'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Woman inside kitchen leaning on counter holding a white mug."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Man in grey sweatshirt holding a green juice glass in the kitchen."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Woman sipping from a white mug at the kitchen counter."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Amazon Grocery paper bag filled with vegetables and bread with text 'Spend less. Smile more.'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte paper bags",
+        "flavor: none",
+        "language: en",
+        "opening shot: exterior porch with delivery bags",
+        "ui_element: Amazon mobile shopping app interface"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_628",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1450"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 525
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1450"
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 608
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 310,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 14.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 80,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "copy_order",
+        "proposed_change": "Move the ZIP availability check call-to-action to the first sentence of the ad copy.",
+        "reason": "Testing if front-loading the ZIP check reduces low-intent clicks by qualifying users earlier.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_628",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-07-01, secondary substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1449",
+        "detail": "Atlanta (ad_81) has a $3.91 CPO and 6.67% substitution rate."
+      },
+      {
+        "source_id": "scope_1450",
+        "detail": "Chicago (ad_82) has a $5.62 CPO and 7.89% substitution rate."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Candidate ad variant in scope_1449"
+      },
+      {
+        "source_id": "delivery_2462",
+        "detail": "Delivery for ad_81 in scope_1449 ($898.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_5160",
+        "detail": "Qualifying outcome snapshot for ad_81"
+      },
+      {
+        "source_id": "secondary-report_2473",
+        "detail": "Secondary metric snapshot for ad_81"
+      },
+      {
+        "source_id": "ad-limit_618",
+        "detail": "Active ad limit for ad_81 in scope_1449"
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Candidate ad variant in scope_1450"
+      },
+      {
+        "source_id": "delivery_2463",
+        "detail": "Delivery for ad_82 in scope_1450 ($898.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_5162",
+        "detail": "Qualifying outcome snapshot for ad_82"
+      },
+      {
+        "source_id": "secondary-report_2474",
+        "detail": "Secondary metric snapshot for ad_82"
+      },
+      {
+        "source_id": "ad-limit_619",
+        "detail": "Active ad limit for ad_82 in scope_1450"
+      },
+      {
+        "source_id": "ad_84",
+        "detail": "Candidate ad variant in scope_1449"
+      },
+      {
+        "source_id": "delivery_2464",
+        "detail": "Delivery for ad_84 in scope_1449 ($898.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_5164",
+        "detail": "Qualifying outcome snapshot for ad_84"
+      },
+      {
+        "source_id": "secondary-report_2475",
+        "detail": "Secondary metric snapshot for ad_84"
+      }
+    ],
+    "rationale": "With $160 total, we recommend allocating $60 to Atlanta (ad_81) and $90 to Chicago (ad_82), leaving $10 unallocated. The proposed creative comparison should not affect today's spend until the test is approved. The current allocation prioritizes the lower CPO in Atlanta while maintaining the secondary substitution rate limit."
+  }
+}

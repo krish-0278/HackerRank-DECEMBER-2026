@@ -1,0 +1,153 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieved_scope_ids": [
+    "scope_562",
+    "scope_563"
+  ],
+  "eligible_scope_ids": [
+    "scope_562"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_466",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "spend_usd": 809.28,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 198,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": false,
+          "numerator": 49,
+          "denominator": 700
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "spend_usd": 809.28,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 153,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 750
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "element": "ad_copy",
+        "proposed_change": "Continue prioritizing AirPods Max 2 messaging with Target Circle Card offer details.",
+        "reason": "ad_11 generated 153 confirmed outcomes while maintaining a 4% late gift fulfillment rate, complying with the 6% maximum limit.",
+        "source_id": "ad_11"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_466",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-20, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_562",
+        "detail": "ad_11 receives the full $125 allocation in Twin Cities, generating 153 confirmed outcomes with a 4% late gift fulfillment rate."
+      },
+      {
+        "source_id": "scope_563",
+        "detail": "Ineligible scope (Chicago, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "ad_09 generated 198 outcomes but was disqualified for exceeding the 6% late gift fulfillment threshold at 7%."
+      },
+      {
+        "source_id": "delivery_1169",
+        "detail": "Delivery for ad_09 in scope_562 ($809.28 spend)"
+      },
+      {
+        "source_id": "outcome-report_2443",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_1238",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_562"
+      },
+      {
+        "source_id": "delivery_1170",
+        "detail": "Delivery for ad_11 in scope_562 ($809.28 spend)"
+      },
+      {
+        "source_id": "outcome-report_2445",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1239",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "delivery_1171",
+        "detail": "Ineligible scope delivery (ad_09 in scope_563, count=252)"
+      }
+    ],
+    "rationale": "The entire $125 budget is allocated to ad_11 in scope_562 (Twin Cities), which achieved 153 confirmed outcomes and satisfied the secondary constraint with a 4% late gift fulfillment rate (<= 6%). Although ad_09 produced 198 outcomes, it was disqualified for exceeding the fulfillment limit at 7%. Consequently, ad_11 earns all available spend for this period."
+  }
+}

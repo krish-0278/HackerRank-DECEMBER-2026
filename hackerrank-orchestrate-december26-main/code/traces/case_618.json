@@ -1,0 +1,384 @@
+{
+  "case_id": "case_618",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "decision_deadline": "2026-03-27",
+  "retrieved_scope_ids": [
+    "scope_1447",
+    "scope_1448"
+  ],
+  "eligible_scope_ids": [
+    "scope_1447",
+    "scope_1448"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_41",
+        "scope_id": "scope_1447",
+        "quote_usd": 95,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_42",
+        "scope_id": "scope_1448",
+        "quote_usd": 90,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1447",
+        "limit_id": "ad-limit_614",
+        "requirement_summary": "Current signed spend clearance for this placement."
+      },
+      {
+        "scope_id": "scope_1448",
+        "limit_id": "ad-limit_615",
+        "requirement_summary": "Current signed spend clearance for this placement."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_41",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what happens to your group chats when you switch?",
+        "See how conversations carry over to the Galaxy Z Fold8.",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A 15-second video ad by Samsung featuring people in a living room setting discussing group chats after switching. The video transitions between a woman talking, a man comforting another man on a blue couch with 'switchers' text overlay, and a man holding a Galaxy Z device. The final frame shows the back of two Galaxy Z Fold8 / Ultra devices on a wooden surface with text overlays.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman sitting in a chair talking, with 'SAMSUNG presents' text overlay."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Man talking to another man on a blue couch, gesturing."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Man sitting on a blue couch looking contemplative, with 'switchers' text overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Close up of a man speaking, holding a smartphone."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Man giving a thumbs up while holding a Samsung phone, legal disclaimer at the bottom."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Two Samsung Galaxy Z Fold8 / Ultra phones standing upright on a table with text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte black and white",
+        "language: en",
+        "opening_shot: living room setting with woman talking",
+        "ui_element: Samsung Galaxy Z Fold8 device UI and text overlays"
+      ]
+    },
+    {
+      "ad_id": "ad_42",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Share photos with your friends on different phones",
+        "See how Quick Share works on the Galaxy Z Fold8",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "People sitting on a blue sofa in a living room setting, interacting and discussing smartphones. Demonstrates Samsung Quick Share feature on the Galaxy Z Fold8.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Samsung presents title card with woman holding a phone on a blue couch."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay 'switchers' appears on screen."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Close-up of woman sitting on the couch."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Close-up of another person talking."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Close-up of hands holding the Galaxy Z Fold8 showing the exterior cameras and cover screen."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Unfolded Galaxy Z Fold8 displaying the main screen with Quick Share UI overlay."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Product shot of the Galaxy Z Fold8 Ultra and Fold8 standing upright on a wooden table with text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share'."
+        }
+      ],
+      "detected_attributes": [
+        "product finish: purple/silver foldable",
+        "language: en",
+        "opening shot: living room conversation",
+        "UI element: Quick Share share sheet"
+      ]
+    },
+    {
+      "ad_id": "ad_45",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Easy sharing takes weight off your chest",
+        "Quick Share is AirDrop capable on Galaxy Z Fold8",
+        "The all-new Galaxy Z Fold8",
+        "It’s time to switch"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A video advertisement featuring people sitting on a blue sofa discussing and demonstrating the features of the new Samsung Galaxy Z Fold8, showcasing its Quick Share capabilities and foldable screen interface.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'SAMSUNG presents' on a scene showing a woman holding a phone on a blue couch."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay changes to 'switchers'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to another person sitting and reacting in conversation."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Close-up of a person holding open the lavender-colored Samsung Galaxy Z Fold8."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Top-down view of the unfolded phone displaying the Quick Share menu interface."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Product shot displaying the Galaxy Z Fold8 Ultra and Fold8 on a wooden table with text overlay 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: lavender/matte",
+        "language: en",
+        "opening_shot: indoor living room setting",
+        "ui_element: Quick Share menu"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_618",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 1050
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 420,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 168,
+          "denominator": 1120
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "video_timeline",
+        "proposed_change": "Shift the Quick Share workflow demonstration to the 00:02.0 timestamp to test if earlier exposure increases qualified orders.",
+        "reference": "ad_41",
+        "reason": "The current creative shows the workflow later in the video; moving it earlier addresses the hypothesis that immediate workflow visibility improves conversion.",
+        "source_id": "ad_41"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_41 (current)",
+          "ad_41_variant (early workflow)"
+        ],
+        "varied": [
+          "workflow_timestamp"
+        ],
+        "held_fixed": [
+          "copy",
+          "cta",
+          "audience"
+        ],
+        "decision_rule": "If the early workflow variant achieves a lower cost_per_outcome while maintaining an eligible_fold8_return_rate <= 10%, it should replace the current ad."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_618",
+        "detail": "Total budget is $160 for retained Fold8 switcher orders."
+      },
+      {
+        "source_id": "scope_1447",
+        "detail": "Eligible scope (California, instagram_stories); cap uncapped"
+      },
+      {
+        "source_id": "scope_1448",
+        "detail": "Eligible scope (Texas, instagram_stories); cap 135"
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Current ad_41 in California has a cost_per_outcome of $5.43 and return rate of 5.56%."
+      },
+      {
+        "source_id": "delivery_2459",
+        "detail": "Delivery for ad_41 in scope_1447 ($1671.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_5154",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_2470",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad-limit_614",
+        "detail": "Active ad limit for ad_41 in scope_1447"
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Current ad_42 in Texas has a cost_per_outcome of $7.96 and return rate of 6.67%."
+      },
+      {
+        "source_id": "delivery_2460",
+        "detail": "Delivery for ad_42 in scope_1448 ($1671.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_5156",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_2471",
+        "detail": "Secondary metric snapshot for ad_42"
+      },
+      {
+        "source_id": "ad-limit_615",
+        "detail": "Active ad limit for ad_42 in scope_1448"
+      },
+      {
+        "source_id": "ad_45",
+        "detail": "Candidate ad variant in scope_1447"
+      },
+      {
+        "source_id": "delivery_2461",
+        "detail": "Delivery for ad_45 in scope_1447 ($1671.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_5158",
+        "detail": "Qualifying outcome snapshot for ad_45"
+      },
+      {
+        "source_id": "secondary-report_2472",
+        "detail": "Secondary metric snapshot for ad_45"
+      }
+    ],
+    "rationale": "The $160 budget should be allocated to maximize outcomes across the two markets, with $95 assigned to ad_41 (California) and $65 to ad_42 (Texas) based on current performance. The proposed creative test should not affect today's spend as it is currently awaiting approval and requires a controlled A/B setup to validate the impact of workflow timing on conversion."
+  }
+}

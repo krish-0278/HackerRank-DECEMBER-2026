@@ -1,0 +1,312 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "decision_deadline": "2026-02-07",
+  "retrieved_scope_ids": [
+    "scope_1385",
+    "scope_1386"
+  ],
+  "eligible_scope_ids": [
+    "scope_1385",
+    "scope_1386"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1385",
+        "limit_id": "ad-limit_500",
+        "requirement_summary": "Next allocation window after the current booking closes."
+      },
+      {
+        "scope_id": "scope_1386",
+        "limit_id": "ad-limit_499",
+        "requirement_summary": "Current signed spend clearance for this placement."
+      },
+      {
+        "scope_id": "scope_1385",
+        "limit_id": "ad-limit_498",
+        "requirement_summary": "Current signed spend clearance for this placement."
+      }
+    ],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_113",
+          "ad_114"
+        ],
+        "max_spend_usd": 145,
+        "effective_on": "2026-02-03"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_113",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Ready to share your first Lovable project?",
+        "Verify that the required workflow works, then publish it and check the URL."
+      ],
+      "cta": null,
+      "visual_summary": "A 15-second video demonstrating the creation of a shift scheduling web application using Lovable. The video starts with text 'Still sorting shifts in the group chat?' over a mock group chat message bubble. It transitions to a prompt typing interface where 'Create a shared shift schedule with attendance and leave' is typed in. It then shows a fully rendered app UI ('Damson & Rye Shifts') with weekly schedules for employees like Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair. Final frame displays 'Build what you need with [Lovable logo]'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay: 'Still sorting shifts in' with a group chat preview box showing messages from Maya, Sam, and Priya."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay completes to: 'Still sorting shifts in the group chat?'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "An input text bar appears with the cursor typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input text bar continues typing: 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Full prompt text entered: 'Create a shared shift schedule with attendance and leave' with the send arrow highlighted."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Transition to a dashboard interface 'Damson & Rye Shifts' showing weekly schedule grid and time-off requests."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Dashboard view with text overlay: 'One schedule the whole team can see'."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text: 'Build what you need with' and a white heart/Lovable logo."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: digital app",
+        "language: en",
+        "opening_shot: group chat overlay",
+        "ui_element: shift schedule builder"
+      ]
+    },
+    {
+      "ad_id": "ad_114",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with the example brief and build a working version in Lovable.",
+        "Check the starter workflow before you publish.",
+        "Still sorting shifts in the group chat?",
+        "Create a shared shift schedule with attendance and leave",
+        "One schedule the whole team can see",
+        "Build what you need with [heart icon]"
+      ],
+      "cta": null,
+      "visual_summary": "Video demonstration showing a messaging interface and chat box transitioning into a shift scheduling dashboard app called 'Damson & Rye Shifts' with team members Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair. The background features a dark gradient with purple and blue tones.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'Still sorting shifts in' above a chat preview card showing crew messages about shifts."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Complete question overlay 'Still sorting shifts in the group chat?' with the chat preview card below."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Chat input box appears with cursor typing 'Cre'."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Input box shows typed text 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Input box shows complete prompt 'Create a shared shift schedule with attendance and leave' with submit button being clicked."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Transition to UI dashboard 'Damson & Rye Shifts' showing weekly schedule, today's attendance, and time off requests."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Dashboard view with text overlay 'One schedule the whole team can see'."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Final black screen with white text 'Build what you need with' and a white heart icon representing Lovable."
+        }
+      ],
+      "detected_attributes": [
+        "video",
+        "app interface",
+        "scheduling app",
+        "dark background",
+        "gradient",
+        "software demonstration",
+        "productivity tool"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_143",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 442
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_113",
+          "ad_114"
+        ],
+        "varied": [
+          "workflow check position in ad copy"
+        ],
+        "held_fixed": [
+          "budget",
+          "scope",
+          "objective"
+        ],
+        "decision_rule": "Test ad_113 and ad_114 to determine optimal placement of workflow check once approved."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_143",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-02-04, secondary post_publish_verification_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1385",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 110"
+      },
+      {
+        "source_id": "scope_1386",
+        "detail": "Eligible scope (West Coast, youtube_in_feed); cap 90"
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Candidate ad variant in scope_1385"
+      },
+      {
+        "source_id": "delivery_2381",
+        "detail": "Rollout allocation allocates $82 to ad_113 and $63 to ad_114."
+      },
+      {
+        "source_id": "outcome-report_4998",
+        "detail": "Qualifying outcome snapshot for ad_113"
+      },
+      {
+        "source_id": "secondary-report_2392",
+        "detail": "Secondary metric snapshot for ad_113"
+      },
+      {
+        "source_id": "ad-limit_498",
+        "detail": "Active ad limit for ad_113 in scope_1385"
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Candidate ad variant in scope_1386"
+      },
+      {
+        "source_id": "delivery_2382",
+        "detail": "Delivery for ad_114 in scope_1386 ($516.95 spend)"
+      },
+      {
+        "source_id": "outcome-report_5000",
+        "detail": "Qualifying outcome snapshot for ad_114"
+      },
+      {
+        "source_id": "secondary-report_2393",
+        "detail": "Secondary metric snapshot for ad_114"
+      },
+      {
+        "source_id": "ad-limit_499",
+        "detail": "Active ad limit for ad_114 in scope_1386"
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Shared cap published and effective on 2026-02-03 is $145."
+      }
+    ],
+    "rationale": "The shared cap published and effective on 2026-02-03 provides a budget of $145 for next week to support verified first published working projects. Current rollout allocation assigns $82 to ad_113 in scope_1385 and $63 to ad_114 in scope_1386. A proposed comparison between ad_113 and ad_114 can evaluate the draft creative question regarding when the workflow check should appear."
+  }
+}

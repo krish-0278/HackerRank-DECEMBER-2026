@@ -1,0 +1,192 @@
+{
+  "case_id": "case_133",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "decision_deadline": "2026-01-21",
+  "retrieved_scope_ids": [
+    "scope_1129",
+    "scope_1130",
+    "scope_1131"
+  ],
+  "eligible_scope_ids": [
+    "scope_1130"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_54",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Need to know which teams own your AI spend?",
+        "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A still image with a blurred gradient green background. White text overlays at the top read \"AI costs. Clearer ownership.\" and \"See spend by team, project or key where available.\". The Ramp logo appears in the top left. In the lower portion, a white UI dashboard card displays \"$884K spent this week\" and a progress bar for \"Claude Opus 4.6\" showing \"$598,400\". Two floating white cards overlap the main card: one showing \"Opus 4.6 Highest spend\" and the other showing \"984M Total tokens consumed\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "dashboard UI",
+        "finance software",
+        "green gradient background",
+        "Ramp branding",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_55",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management",
+        "Explore it in a demo"
+      ],
+      "cta": "Request a demo",
+      "visual_summary": "An ad image showing the Ramp logo and text overlays reading 'AI spend changed. Know why.' and 'Trace changes by provider and model.' Below, a dashboard UI overlay shows 'AI token spend', 'Total spend', 'Price per million tokens', and floating cards for 'Cursor' and '2.46B Output tokens' against a green blurred background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "dashboard UI",
+        "financial software",
+        "AI spend management",
+        "green background",
+        "ramp logo"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_133",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 102
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_133",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-01-17, secondary qualified_demo_no_show_rate <= 20%"
+      },
+      {
+        "source_id": "scope_1130",
+        "detail": "Northeast scope_1130 achieves a cost per outcome of $4.60 with ad_54."
+      },
+      {
+        "source_id": "scope_1129",
+        "detail": "Ineligible scope (Northeast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1131",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Candidate ad variant in scope_1130"
+      },
+      {
+        "source_id": "delivery_2028",
+        "detail": "Delivery for ad_54 in scope_1130 ($276.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4261",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_2089",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Candidate ad variant in scope_1130"
+      },
+      {
+        "source_id": "delivery_2029",
+        "detail": "Delivery for ad_55 in scope_1130 ($276.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4263",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_2090",
+        "detail": "Secondary metric snapshot for ad_55"
+      },
+      {
+        "source_id": "delivery_2030",
+        "detail": "Ineligible scope delivery (ad_55 in scope_1131, count=90)"
+      },
+      {
+        "source_id": "delivery_2031",
+        "detail": "delivery_2031 serves as the reference extract for attended qualified demos."
+      }
+    ],
+    "rationale": "Past campaign reports offer useful historical baselines, and spending should be allocated to scope_1130 with ad_54 to secure efficient attended qualified demos within the qualified demo no-show rate limit."
+  }
+}

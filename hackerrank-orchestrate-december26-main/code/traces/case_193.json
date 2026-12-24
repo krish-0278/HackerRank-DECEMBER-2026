@@ -1,0 +1,237 @@
+{
+  "case_id": "case_193",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "decision_deadline": "2026-07-28",
+  "retrieved_scope_ids": [
+    "scope_1163",
+    "scope_1164",
+    "scope_1165"
+  ],
+  "eligible_scope_ids": [
+    "scope_1164"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_101",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "A promotional still image for CHAGEE featuring two plastic cups of tiramisu tea inside a polaroid-style frame. Top text says 'CHAGEE' with logo. Inside the frame, cup 1 shows a matcha tea base with a tiramisu base. Cup 2 shows a layered drink with a silky cap. Hand-written style text annotations point to 'tiramisu base', 'Matcha tea base', and 'silky cap'. Outside the frame, text lists '1 tea’ramisu Matcha Latte (earthy, creamy, smooth)' and '2 tea’ramisu Matcha Latte with Cap (layered, creamy, indulgent)'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "matcha",
+        "Da Hong Pao oolong",
+        "beverage",
+        "still image",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    },
+    {
+      "ad_id": "ad_105",
+      "copy_language": "vi",
+      "key_copy_elements": [
+        "🪄TRIPLE MINT JOY ❄️",
+        "Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!"
+      ],
+      "cta": null,
+      "visual_summary": "Still image featuring three mint-flavored drinks from Gong Cha on a light blue background. The scene includes holiday decorations such as a red paper Christmas tree, Christmas ornaments, mint leaves, and chocolate cookies. The script text 'Mint' is overlaid in blue at the top center.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "mint series",
+        "vietnamese",
+        "holiday theme",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_193",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 299
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual_and_theme",
+        "proposed_change": "Incorporate a seasonal holiday-themed flavor variant similar to the Gong Cha Vietnam Mint Series inspiration.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_193",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-07-26, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1164",
+        "detail": "Eligible scope (Los Angeles, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_1163",
+        "detail": "Ineligible scope (Los Angeles, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1165",
+        "detail": "Ineligible scope (Orange County, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "ad_102 is allocated $135 and achieves a cost per outcome of $3.92 with a 4.35% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "delivery_2075",
+        "detail": "Delivery for ad_102 in scope_1164 ($596.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_4360",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_2128",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Candidate ad variant in scope_1164"
+      },
+      {
+        "source_id": "delivery_2076",
+        "detail": "Delivery for ad_101 in scope_1164 ($596.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_4362",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_2129",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "delivery_2077",
+        "detail": "Ineligible scope delivery (ad_101 in scope_1165, count=232)"
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Gong Cha Vietnam peer creative ad_105 uses a holiday theme ('TRIPLE_MINT_JOY') that inspires seasonal flavor framing."
+      },
+      {
+        "source_id": "delivery_740",
+        "detail": "Peer benchmark delivery in scope_277"
+      },
+      {
+        "source_id": "scope_277",
+        "detail": "Peer benchmark scope (Ho Chi Minh City)"
+      },
+      {
+        "source_id": "delivery_741",
+        "detail": "Peer benchmark delivery in scope_278"
+      },
+      {
+        "source_id": "scope_278",
+        "detail": "Peer benchmark scope (Hanoi)"
+      }
+    ],
+    "rationale": "Gong Cha Vietnam's engagement target can inform future creative tests by adopting themed seasonal series like the Mint Series seen in ad_105. Client spend of $135 should remain fully allocated to ad_102 in Los Angeles (scope_1164) where it successfully delivers fulfilled paid featured-drink orders at a strong $3.92 CPO and 4.35% cancellation rate."
+  }
+}

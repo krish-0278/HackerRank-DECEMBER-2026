@@ -1,0 +1,201 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "decision_deadline": "2026-09-28",
+  "retrieved_scope_ids": [
+    "scope_389",
+    "scope_390"
+  ],
+  "eligible_scope_ids": [
+    "scope_389"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_93",
+        "value_usd": 18,
+        "effective_on": "2026-09-24"
+      },
+      {
+        "ad_id": "ad_92",
+        "value_usd": 28,
+        "effective_on": "2026-09-24"
+      }
+    ],
+    "block_quotes": [
+      {
+        "ad_id": "ad_93",
+        "scope_id": "scope_389",
+        "quote_usd": 125,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_92",
+        "scope_id": "scope_389",
+        "quote_usd": 125,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_389",
+        "limit_id": "ad-limit_751",
+        "requirement_summary": "Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "scope_id": "scope_389",
+        "limit_id": "ad-limit_749",
+        "requirement_summary": "Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_145",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": 4265.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": 3143.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the performance-driven framing highlighting versatility and sizes for Nike Air Monarch IV.",
+        "reference": "ad_92",
+        "reason": "Ad 92 yields a higher net value of $4,265.13 compared to ad_93.",
+        "source_id": "campaign_20"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_145",
+        "detail": "net_value budget $125, cutoff 2026-09-25, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible scope (California, google_display); cap 125"
+      },
+      {
+        "source_id": "scope_390",
+        "detail": "Ineligible scope (São Paulo, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_389"
+      },
+      {
+        "source_id": "delivery_906",
+        "detail": "Delivery extract confirms the $125 reservation budget allocation for scope_389."
+      },
+      {
+        "source_id": "outcome-report_1844",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Active ad limit for ad_92 in scope_389"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_389"
+      },
+      {
+        "source_id": "delivery_907",
+        "detail": "Delivery for ad_93 in scope_389 ($1480.87 spend)"
+      },
+      {
+        "source_id": "outcome-report_1843",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Active ad limit for ad_93 in scope_389"
+      },
+      {
+        "source_id": "delivery_908",
+        "detail": "Ineligible scope delivery (ad_92 in scope_390, count=476)"
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign 20 tracks the California Nike media block performance and net values for ad_92 and ad_93."
+      }
+    ],
+    "rationale": "Ad_92 generates a net value of $4,265.13 with an eligible return rate of 7.14%, outperforming ad_93 which achieves $3,143.13. Both variants satisfy the secondary rule requirement of a return rate <= 10%. Therefore, ad_92 is recommended to fill the reserved media block under the $125 budget."
+  }
+}

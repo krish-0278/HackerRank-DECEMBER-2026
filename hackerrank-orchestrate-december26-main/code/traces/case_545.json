@@ -1,0 +1,140 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "decision_deadline": "2026-10-18",
+  "retrieved_scope_ids": [
+    "scope_608"
+  ],
+  "eligible_scope_ids": [
+    "scope_608"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_545",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_545",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-14, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_608",
+        "detail": "Eligible scope (Colorado, google_display); cap 130"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_608"
+      },
+      {
+        "source_id": "delivery_1240",
+        "detail": "Delivery for ad_97 in scope_608 ($118.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_2601",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_1309",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Ad_98 has 7 confirmed outcomes, failing the requirement of 9 outcomes to fund an unproven option."
+      },
+      {
+        "source_id": "delivery_1241",
+        "detail": "Delivery for ad_98 in scope_608 ($118.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_2600",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1310",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "ad-limit_119",
+        "detail": "Active ad limit for ad_98 in scope_608"
+      }
+    ],
+    "rationale": "We cannot commit the remaining $65 to an unproven option because ad_98 has only generated 7 confirmed outcomes, falling short of the 9-outcome threshold. We should continue to optimize the current allocation until the performance requirement is met."
+  }
+}

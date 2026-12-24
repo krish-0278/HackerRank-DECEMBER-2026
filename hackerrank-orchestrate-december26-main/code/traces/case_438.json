@@ -1,0 +1,203 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "decision_deadline": "2026-04-13",
+  "retrieved_scope_ids": [
+    "scope_179",
+    "scope_180"
+  ],
+  "eligible_scope_ids": [
+    "scope_179"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_163",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Open the preview and check both publishing destinations.",
+        "Schedule a test post",
+        "Open on the calendar"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "scheduling",
+        "calendar",
+        "publishing destinations"
+      ]
+    },
+    {
+      "ad_id": "ad_58",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Schedule a test post",
+        "Open on the calendar"
+      ],
+      "cta": "Schedule a test post",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "calendar",
+        "scheduling"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_438",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        }
+      },
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”.",
+          "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-09-29."
+        ],
+        "finding": "arm_01 (ad_58, deliveries delivery_602): $597.9 spend, 72 outcomes ($8.3 CPO), secondary 11.24% (60/534, passes <= 12%) | arm_02 (ad_163, deliveries delivery_603): $597.9 spend, 156 outcomes ($3.83 CPO), secondary 10.81% (72/666, passes <= 12%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_438",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-04-10, secondary two_channel_publication_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_179",
+        "detail": "Ad ad_163 passed the secondary publication failure rate at 10.81% (<= 12%) in US Eastern (scope_179)."
+      },
+      {
+        "source_id": "scope_180",
+        "detail": "Ineligible scope (US Pacific, workspace_home_prompt); excluded from booking"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Candidate ad variant in scope_179"
+      },
+      {
+        "source_id": "delivery_602",
+        "detail": "Delivery for ad_58 in scope_179 ($597.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_1260",
+        "detail": "Qualifying outcome snapshot for ad_58"
+      },
+      {
+        "source_id": "secondary-report_694",
+        "detail": "Secondary metric snapshot for ad_58"
+      },
+      {
+        "source_id": "ad_163",
+        "detail": "Candidate ad variant in scope_179"
+      },
+      {
+        "source_id": "delivery_603",
+        "detail": "Delivery for ad_163 in scope_179 ($597.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_1262",
+        "detail": "Qualifying outcome snapshot for ad_163"
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "Secondary metric snapshot for ad_163"
+      },
+      {
+        "source_id": "delivery_604",
+        "detail": "Ineligible scope delivery (ad_61 in scope_180, count=186)"
+      },
+      {
+        "source_id": "ab-test_438",
+        "detail": "Test ab-test_438 showed ad_163 reduced CPO to $3.83 (156 outcomes) compared to ad_58 at $8.30 (72 outcomes)."
+      }
+    ],
+    "rationale": "In A/B test ab-test_438, adding the opening line 'Open the preview and check both publishing destinations.' and updating the CTA to 'Learn More' (ad_163) reduced CPO from $8.30 to $3.83 while maintaining an eligible 10.81% failure rate. This successful edit is deployed in US Eastern (scope_179), where ad_163 holds the full $135 allocation."
+  }
+}

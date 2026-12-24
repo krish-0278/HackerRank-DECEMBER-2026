@@ -1,0 +1,212 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "decision_deadline": "2026-05-17",
+  "retrieved_scope_ids": [
+    "scope_1156",
+    "scope_1157"
+  ],
+  "eligible_scope_ids": [
+    "scope_1156"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1156",
+        "limit_id": "ad-limit_665",
+        "requirement_summary": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_33",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Stack Leatherette",
+        "A Finer Way To Stack",
+        "Simply Timeless",
+        "A Refined Silhouette of Rich Leatherette.",
+        "Elevated Protection",
+        "Raised Camera Bezel For Everyday Protection.",
+        "Always In Control",
+        "Intuitive Camera Control For Effortless Interaction.",
+        "Do More With Stack",
+        "Mix. Match. Make It Yours!"
+      ],
+      "cta": null,
+      "visual_summary": "Carousel of 8 still product images showcasing DailyObjects Stack Leatherette phone cases in various colors (navy blue, red, beige, black). The images highlight product features such as refined leatherette texture, raised camera bezels, camera control integration layers, lifestyle holding shots, and modular accessories like lanyards, card holders, and stands.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "product_finish: leatherette",
+        "language: en",
+        "opening_shot: multiple colored phone cases",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_34",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Find the Stack Leatherette case for your phone model",
+        "pick the colour that suits you"
+      ],
+      "cta": null,
+      "visual_summary": "A person wearing a black blazer and dark shirt holds a maroon or dark red leatherette phone case with circular design details on the back. The person is looking down at the phone.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "leatherette finish",
+        "phone case",
+        "maroon color",
+        "still image",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_188",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 118
+      }
+    ],
+    "unallocated_budget_usd": 32,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 424
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "visual",
+        "proposed_change": "Maintain the single still layout showcasing a person holding the maroon leatherette phone case as seen in ad_34.",
+        "reference": "ad_34 visual summary",
+        "reason": "Ad_34 achieved a lower return rate of 7.55% compared to the carousel format while maintaining an identical cost per outcome of 4.22 USD.",
+        "source_id": "case_188"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_188",
+        "detail": "Ad_34 yielded a cost per outcome of 4.22 USD and an eligible case return rate of 7.55%."
+      },
+      {
+        "source_id": "scope_1156",
+        "detail": "Eligible scope (Mumbai, instagram_feed); cap 150"
+      },
+      {
+        "source_id": "scope_1157",
+        "detail": "Ineligible scope (Delhi NCR, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Candidate ad variant in scope_1156"
+      },
+      {
+        "source_id": "delivery_2065",
+        "detail": "Delivery for ad_33 in scope_1156 ($539.52 spend)"
+      },
+      {
+        "source_id": "outcome-report_4340",
+        "detail": "Qualifying outcome snapshot for ad_33"
+      },
+      {
+        "source_id": "secondary-report_2119",
+        "detail": "Secondary metric snapshot for ad_33"
+      },
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Active ad limit for ad_33 in scope_1156"
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Candidate ad variant in scope_1156"
+      },
+      {
+        "source_id": "delivery_2066",
+        "detail": "Delivery for ad_34 in scope_1156 ($539.52 spend)"
+      },
+      {
+        "source_id": "outcome-report_4342",
+        "detail": "Qualifying outcome snapshot for ad_34"
+      },
+      {
+        "source_id": "secondary-report_2120",
+        "detail": "Secondary metric snapshot for ad_34"
+      },
+      {
+        "source_id": "ad-limit_662",
+        "detail": "Active ad limit for ad_34 in scope_1156"
+      },
+      {
+        "source_id": "delivery_2067",
+        "detail": "Ineligible scope delivery (ad_153 in scope_1157, count=176)"
+      }
+    ],
+    "rationale": "For the Mumbai mobile placement, ad_34 should stay if design creates a new still because it achieved a superior 7.55% return rate while maintaining the same 4.22 USD cost per outcome. The single-person lifestyle still layout effectively supports eligible Stack Leatherette purchases."
+  }
+}

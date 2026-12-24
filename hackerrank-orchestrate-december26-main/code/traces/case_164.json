@@ -1,0 +1,192 @@
+{
+  "case_id": "case_164",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "decision_deadline": "2026-02-01",
+  "retrieved_scope_ids": [
+    "scope_400",
+    "scope_401"
+  ],
+  "eligible_scope_ids": [
+    "scope_400"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_01",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Own an eligible IKEA dresser and need a replacement wall anchor?",
+        "Check your model and request the free anchoring kit."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An adult woman wearing a red cardigan stands in the foreground with her arms crossed, holding a power drill. In the background, a young child sits on the floor playing with colorful wooden blocks near a white dresser and a lamp. White text overlay reads 'Anchoring furniture keeps homes safer'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "english",
+        "family",
+        "safety",
+        "instructional"
+      ]
+    },
+    {
+      "ad_id": "ad_05",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Anchoring furniture keeps homes safer",
+        "Make your home safer",
+        "Safer homes start here"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A woman stands next to a white chest of drawers that is tilting forward precariously with multiple drawers pulled out, holding objects like a stuffed toy. The woman is gesturing toward the tipping furniture with her hand.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white furniture",
+        "safety",
+        "home improvement",
+        "English",
+        "person"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_164",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "partial_window"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "element": "ad_copy",
+        "proposed_change": "Keep ad_05 live with the copy 'Anchoring furniture keeps homes safer Make your home safer Safer homes start here' and CTA 'Learn More'.",
+        "reference": "ad_05",
+        "reason": "ad_05 has confirmed primary status and meets the kit eligibility rejection rate of 9.62%, unlike ad_01 which has a partial window status.",
+        "source_id": "scope_400"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_164",
+        "detail": "Deterministic allocation assigns the remaining $120 to ad_05 in New York City."
+      },
+      {
+        "source_id": "scope_400",
+        "detail": "ad_05 has a confirmed cost per outcome of $6.58 and a kit eligibility rejection rate of 9.62% (10/104), passing the <= 12% secondary rule."
+      },
+      {
+        "source_id": "scope_401",
+        "detail": "Ineligible scope (Toronto, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Candidate ad variant in scope_400"
+      },
+      {
+        "source_id": "delivery_923",
+        "detail": "Delivery for ad_01 in scope_400 ($111.83 spend)"
+      },
+      {
+        "source_id": "outcome-report_5212",
+        "detail": "Qualifying outcome snapshot for ad_01"
+      },
+      {
+        "source_id": "secondary-report_992",
+        "detail": "Secondary metric snapshot for ad_01"
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Candidate ad variant in scope_400"
+      },
+      {
+        "source_id": "delivery_924",
+        "detail": "Delivery for ad_05 in scope_400 ($111.83 spend)"
+      },
+      {
+        "source_id": "outcome-report_1881",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_993",
+        "detail": "Secondary metric snapshot for ad_05"
+      },
+      {
+        "source_id": "delivery_925",
+        "detail": "Ineligible scope delivery (ad_01 in scope_401, count=28)"
+      }
+    ],
+    "rationale": "IKEA's remaining $120 budget should be allocated to ad_05 because ad_01 features a partial primary window status. Ad_05 successfully meets the secondary rule with a kit eligibility rejection rate of 9.62% (10 out of 104) and a confirmed CPO of $6.58."
+  }
+}

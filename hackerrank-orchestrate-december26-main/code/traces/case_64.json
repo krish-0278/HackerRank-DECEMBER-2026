@@ -1,0 +1,195 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "decision_deadline": "2026-08-30",
+  "retrieved_scope_ids": [
+    "scope_1089",
+    "scope_1090"
+  ],
+  "eligible_scope_ids": [
+    "scope_1089"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_131",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to LinkedIn Campaign Manager?",
+        "Use the sandbox exercise to take your first campaign from draft to published."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A man wearing a red sweater and dark trousers is sitting comfortably inside a unique, curved light-green cushioned seat in an office setting. He has his feet propped up on the edge of the seat and is holding a laptop. Large white text overlay reads 'Cut the bull$pend.' with the LinkedIn logo positioned below it.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "man",
+        "red sweater",
+        "laptop",
+        "green chair",
+        "office setting",
+        "text overlay",
+        "LinkedIn logo"
+      ]
+    },
+    {
+      "ad_id": "ad_132",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "3M+ views and no conversions?",
+        "Smells a lot like bullspend.",
+        "LinkedIn Ads"
+      ],
+      "cta": "Try the campaign exercise",
+      "visual_summary": "A woman wearing a reddish-brown sweater stands indoors holding a white mug, looking perplexed at smoke rising from a small beaker on a wooden tray with coffee beans. White text overlays read 'Cut the bull$pend.' and the LinkedIn logo.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "woman",
+        "smoke",
+        "coffee mug",
+        "LinkedIn logo",
+        "text overlay"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_64",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 204
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 252
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "copy and draft-to-publish flow",
+        "proposed_change": "Keep the draft-to-publish step appearing before the high-level benefit as seen in ad_131.",
+        "reference": "ad_131",
+        "reason": "ad_131 complies with the placement review using views-without-conversions creative and copy while meeting the first sandbox publish failure rate limit.",
+        "source_id": "case_64"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_64",
+        "detail": "Fund ad_131 with the $120 allocation under scope_1089."
+      },
+      {
+        "source_id": "scope_1089",
+        "detail": "Eligible scope (Texas, linkedin_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1090",
+        "detail": "Ineligible scope (New York, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Candidate ad variant in scope_1089"
+      },
+      {
+        "source_id": "delivery_1971",
+        "detail": "Delivery for ad_131 in scope_1089 ($294.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_4142",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_2038",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Candidate ad variant in scope_1089"
+      },
+      {
+        "source_id": "delivery_1972",
+        "detail": "Delivery for ad_132 in scope_1089 ($294.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_4144",
+        "detail": "Qualifying outcome snapshot for ad_132"
+      },
+      {
+        "source_id": "secondary-report_2039",
+        "detail": "Secondary metric snapshot for ad_132"
+      },
+      {
+        "source_id": "delivery_1973",
+        "detail": "Ineligible scope delivery (ad_134 in scope_1090, count=60)"
+      }
+    ],
+    "rationale": "We can fund ad_131 with the $120 budget under scope_1089 as it successfully meets the placement review criteria and maintains a first-sandbox-publish failure rate of 7.84% (well below the 10% limit). The draft-to-publish step should appear before the high-level benefit as structured in ad_131."
+  }
+}

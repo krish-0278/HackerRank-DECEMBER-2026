@@ -1,0 +1,214 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "decision_deadline": "2026-08-25",
+  "retrieved_scope_ids": [
+    "scope_165",
+    "scope_166"
+  ],
+  "eligible_scope_ids": [
+    "scope_165"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_157",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start here if you are planning AI factory infrastructure.",
+        "Planning an AI factory?",
+        "Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A woman with long reddish-brown braided hair and a black top is standing in front of server racks, pulling open a textured, metallic beige NVIDIA DGX server unit.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "server racks",
+        "NVIDIA DGX",
+        "AI infrastructure",
+        "datacenter",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_46",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning an AI factory?",
+        "Read the NVIDIA DGX guide",
+        "overview of the systems and infrastructure choices you’ll need to make"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A woman with long reddish-brown box braids and a black shirt is standing in a server room, opening or adjusting a large server rack unit with NVIDIA branding visible on the vertical handle. The server units are light-colored with a textured metallic finish, set against rows of dark server racks.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "server infrastructure",
+        "NVIDIA DGX",
+        "data center",
+        "AI factory",
+        "technology"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_424",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 396
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "element": "ad_copy",
+        "proposed_change": "Add the opening hook line 'Start here if you are planning AI factory infrastructure.' before the body copy.",
+        "reference": "ab-test_424",
+        "reason": "Adding this opening line reduced CPO from $10.47 to $5.04 while maintaining secondary rule compliance.",
+        "source_id": "ab-test_424"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “Learn more”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-28."
+        ],
+        "finding": "arm_01 (ad_46, deliveries delivery_581): $544.24 spend, 52 outcomes ($10.47 CPO), secondary 7.14% (24/336, passes <= 8%) | arm_02 (ad_157, deliveries delivery_582): $544.24 spend, 108 outcomes ($5.04 CPO), secondary 7.07% (28/396, passes <= 8%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_424",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-22, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "The $120 budget is deterministically allocated to ad_157 in scope_165."
+      },
+      {
+        "source_id": "scope_166",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Candidate ad variant in scope_165"
+      },
+      {
+        "source_id": "delivery_581",
+        "detail": "Delivery for ad_46 in scope_165 ($544.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_1218",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_672",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Candidate ad variant in scope_165"
+      },
+      {
+        "source_id": "delivery_582",
+        "detail": "Delivery for ad_157 in scope_165 ($544.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_1220",
+        "detail": "Qualifying outcome snapshot for ad_157"
+      },
+      {
+        "source_id": "secondary-report_673",
+        "detail": "Secondary metric snapshot for ad_157"
+      },
+      {
+        "source_id": "delivery_583",
+        "detail": "Ineligible scope delivery (ad_47 in scope_166, count=128)"
+      },
+      {
+        "source_id": "ab-test_424",
+        "detail": "ab-test_424 confirmed ad_157 delivered 108 guide downloads at $5.04 CPO versus ad_46 at $10.47 CPO."
+      }
+    ],
+    "rationale": "Results from ab-test_424 demonstrate that adding the opening hook 'Start here if you are planning AI factory infrastructure.' cut the cost per guide download from $10.47 to $5.04. The $120 budget is allocated to ad_157 in scope_165. This winning copy modification can be repeated in other infrastructure campaign targets."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "case_id": "case_617",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "decision_deadline": "2026-09-27",
+  "retrieved_scope_ids": [
+    "scope_1066",
+    "scope_1067"
+  ],
+  "eligible_scope_ids": [
+    "scope_1066",
+    "scope_1067"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_92",
+        "scope_id": "scope_1066",
+        "quote_usd": 125,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_93",
+        "scope_id": "scope_1067",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1066",
+        "limit_id": "ad-limit_471",
+        "requirement_summary": "Next release for approved colorway and sizes available to ship."
+      },
+      {
+        "scope_id": "scope_1067",
+        "limit_id": "ad-limit_472",
+        "requirement_summary": "Approved local backup capacity."
+      },
+      {
+        "scope_id": "scope_1066",
+        "limit_id": "ad-limit_470",
+        "requirement_summary": "Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred."
+      },
+      {
+        "scope_id": "scope_1066",
+        "limit_id": "ad-limit_469",
+        "requirement_summary": "Provisional allocation before review of approved colorway and sizes available to ship."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_92",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single Nike Air Monarch IV athletic shoe in white with navy blue accents displayed against a plain white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "footwear",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_93",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Get the gear not afraid to put in the work.",
+        "Nike Air Monarch IV"
+      ],
+      "cta": "See available sizes",
+      "visual_summary": "A single still image of an all-black Nike Air Monarch IV sneaker shown from the side profile against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black",
+        "sneaker",
+        "footwear",
+        "still image",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_617",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 621
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1067"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 628
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_617",
+        "detail": "The total available budget for this campaign is $125."
+      },
+      {
+        "source_id": "scope_1066",
+        "detail": "The deterministic allocation for ad_92 in scope_1066 has fully utilized the $125 budget."
+      },
+      {
+        "source_id": "scope_1067",
+        "detail": "Eligible scope (New York, instagram_feed); cap 80"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_1066"
+      },
+      {
+        "source_id": "delivery_1940",
+        "detail": "Delivery for ad_92 in scope_1066 ($642.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4078",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_2009",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad-limit_470",
+        "detail": "Active ad limit for ad_92 in scope_1066"
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant in scope_1067"
+      },
+      {
+        "source_id": "delivery_1941",
+        "detail": "Delivery for ad_93 in scope_1067 ($642.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4080",
+        "detail": "Qualifying outcome snapshot for ad_93"
+      },
+      {
+        "source_id": "secondary-report_2010",
+        "detail": "Secondary metric snapshot for ad_93"
+      },
+      {
+        "source_id": "ad-limit_472",
+        "detail": "Active ad limit for ad_93 in scope_1067"
+      }
+    ],
+    "rationale": "There is no additional spend available for retained eligible Air Monarch IV orders. The entire $125 budget has been fully allocated to ad_92 in scope_1066, leaving an unallocated budget of $0."
+  }
+}

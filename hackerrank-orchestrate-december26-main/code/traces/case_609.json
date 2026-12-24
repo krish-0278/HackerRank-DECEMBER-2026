@@ -1,0 +1,138 @@
+{
+  "case_id": "case_609",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "decision_deadline": "2026-11-14",
+  "retrieved_scope_ids": [
+    "scope_646"
+  ],
+  "eligible_scope_ids": [
+    "scope_646"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_646",
+        "limit_id": "ad-limit_126",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_609",
+    "allocations_json": [],
+    "unallocated_budget_usd": 130,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_609",
+        "detail": "The remaining budget is $130 with a requirement of at least 10 confirmed outcomes."
+      },
+      {
+        "source_id": "scope_646",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 130"
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant ad_139 has 0 qualifying outcomes, failing the requirement for funding."
+      },
+      {
+        "source_id": "delivery_1298",
+        "detail": "Delivery for ad_139 in scope_646 ($106.09 spend)"
+      },
+      {
+        "source_id": "outcome-report_2732",
+        "detail": "Qualifying outcome snapshot for ad_139"
+      },
+      {
+        "source_id": "secondary-report_1367",
+        "detail": "Secondary metric snapshot for ad_139"
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant ad_140 has 12 qualifying outcomes and a workflow verification failure rate of 9.82%, meeting the <12% limit."
+      },
+      {
+        "source_id": "delivery_1299",
+        "detail": "Delivery for ad_140 in scope_646 ($106.09 spend)"
+      },
+      {
+        "source_id": "outcome-report_2731",
+        "detail": "Qualifying outcome snapshot for ad_140"
+      },
+      {
+        "source_id": "secondary-report_1368",
+        "detail": "Secondary metric snapshot for ad_140"
+      },
+      {
+        "source_id": "ad-limit_126",
+        "detail": "Active ad limit for ad_140 in scope_646"
+      }
+    ],
+    "rationale": "You can commit the remaining $130 to ad_140, as it is the only variant that meets the requirement of at least 10 confirmed outcomes while maintaining a workflow verification failure rate of 9.82%. Ad_139 is ineligible for funding due to having zero qualifying outcomes. Ad_140 is currently performing well within the established secondary metric constraints."
+  }
+}

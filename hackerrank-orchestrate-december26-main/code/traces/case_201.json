@@ -1,0 +1,213 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "decision_deadline": "2026-03-28",
+  "retrieved_scope_ids": [
+    "scope_760",
+    "scope_761"
+  ],
+  "eligible_scope_ids": [
+    "scope_760",
+    "scope_761"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_760",
+        "limit_id": "ad-limit_209",
+        "requirement_summary": "Placement approval for variant ad_42 in California with max delivery 80"
+      },
+      {
+        "scope_id": "scope_760",
+        "limit_id": "ad-limit_208",
+        "requirement_summary": "Placement approval for variant ad_41 in California with max delivery 80"
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_201",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 45,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1190
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 1024
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "spend_usd": 1320.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 1035
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "Ad copy and focus",
+        "proposed_change": "Fund ad_41 in California where it achieved a lower CPO of $5.55 compared to ad_42's $9.71.",
+        "reason": "ad_41 successfully drove switcher orders in California under the 10% return rate ceiling.",
+        "source_id": "scope_760"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_201",
+        "detail": "Budget of $160 is allocated across approved markets with $45 unallocated."
+      },
+      {
+        "source_id": "scope_760",
+        "detail": "California (scope_760) ran ad_41 at $5.55 CPO and ad_42 at $9.71 CPO."
+      },
+      {
+        "source_id": "scope_761",
+        "detail": "Eligible scope (Texas, instagram_feed); cap 35"
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Candidate ad variant in scope_760"
+      },
+      {
+        "source_id": "delivery_1476",
+        "detail": "Delivery for ad_41 in scope_760 ($1242.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_3105",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_1545",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad-limit_208",
+        "detail": "Active ad limit for ad_41 in scope_760"
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Candidate ad variant in scope_760"
+      },
+      {
+        "source_id": "delivery_1477",
+        "detail": "Delivery for ad_42 in scope_760 ($1242.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_3107",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_1546",
+        "detail": "Secondary metric snapshot for ad_42"
+      },
+      {
+        "source_id": "ad-limit_209",
+        "detail": "Active ad limit for ad_42 in scope_760"
+      },
+      {
+        "source_id": "delivery_1478",
+        "detail": "Delivery for ad_42 in scope_761 ($1320.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_3109",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_1547",
+        "detail": "Secondary metric snapshot for ad_42"
+      }
+    ],
+    "rationale": "The performance deck and delivery results credit ad_41 in California (scope_760) with a superior cost per outcome of $5.55 and an eligible Fold8 return rate of 7.06%. Funding should prioritize ad_41 in California using the available room within the $160 budget."
+  }
+}

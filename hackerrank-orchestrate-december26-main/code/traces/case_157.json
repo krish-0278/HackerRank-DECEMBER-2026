@@ -1,0 +1,197 @@
+{
+  "case_id": "case_157",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "decision_deadline": "2026-10-20",
+  "retrieved_scope_ids": [
+    "scope_1141",
+    "scope_1142"
+  ],
+  "eligible_scope_ids": [
+    "scope_1141"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_97",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Looking for early-access drops?",
+        "Check what’s available in the PUMA app",
+        "before placing your first order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A still image featuring two models posing in a retro-styled room with beige walls. A male model sits on a speaker box wearing a dark patterned tracksuit with orange stripes and red and white sneakers, alongside a cap and an orange t-shirt. A female model stands behind him wearing a long red plaid skirt, a dark patterned top, and a headband. The room contains a wooden table, a boombox, framed posters on the wall, a small fan on a rolling cart, and the white PUMA logo in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "PUMA logo",
+        "app download",
+        "fashion",
+        "retro aesthetic",
+        "apparel",
+        "footwear",
+        "en"
+      ]
+    },
+    {
+      "ad_id": "ad_98",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping PUMA on your phone?",
+        "Open the app to browse what’s available",
+        "place your first app order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A woman wearing a black and white PUMA track jacket leans against a white block in a studio lit with pink and purple tones. She is holding a smartphone in her hand. The PUMA logo is visible in white in the upper right corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app install",
+        "PUMA logo",
+        "smartphone",
+        "track jacket",
+        "purple lighting",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_157",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "spend_usd": 513.18,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "spend_usd": 513.18,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 342
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate first app order browsing wording and visual cue earlier to reduce low-intent installs.",
+        "reference": "ad_98 copy",
+        "reason": "ad_98 explicitly highlights placing your first app order and meets the secondary uninstall rate limit of 7.02%.",
+        "source_id": "case_157"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_157",
+        "detail": "ad_98 achieves a cost per outcome of 4.5 USD with a 7.02% 7-day uninstall rate."
+      },
+      {
+        "source_id": "scope_1141",
+        "detail": "Eligible scope (Colorado, instagram_feed); cap 130"
+      },
+      {
+        "source_id": "scope_1142",
+        "detail": "Ineligible scope (Texas, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_1141"
+      },
+      {
+        "source_id": "delivery_2044",
+        "detail": "Delivery for ad_97 in scope_1141 ($513.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_4295",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_2101",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Candidate ad variant in scope_1141"
+      },
+      {
+        "source_id": "delivery_2045",
+        "detail": "Delivery for ad_98 in scope_1141 ($513.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_4297",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_2102",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "delivery_2046",
+        "detail": "Ineligible scope delivery (ad_99 in scope_1142, count=150)"
+      }
+    ],
+    "rationale": "Under the placement review, ad_98 can be funded with the allocated $130 budget as it meets the 7% uninstall requirement and features first-order app browsing copy. Moving the first-order cue earlier helps clarify expectations and preserves strong intent."
+  }
+}

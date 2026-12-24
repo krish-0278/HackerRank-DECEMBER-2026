@@ -1,0 +1,169 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "decision_deadline": "2026-06-05",
+  "retrieved_scope_ids": [
+    "scope_879",
+    "scope_880"
+  ],
+  "eligible_scope_ids": [
+    "scope_879",
+    "scope_880"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_13",
+        "scope_id": "scope_879",
+        "quote_usd": 0,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_12",
+        "scope_id": "scope_880",
+        "quote_usd": 65,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_879",
+        "limit_id": "ad-limit_301",
+        "requirement_summary": "Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_367",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_879"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 567
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 217
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_367",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-06-03, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_879",
+        "detail": "Eligible scope (Seattle, facebook_feed); cap 130"
+      },
+      {
+        "source_id": "scope_880",
+        "detail": "Boston allocation of $65 has confirmed cost per outcome of $8.16 and 7-day uninstall rate of 6.45%."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Candidate ad variant in scope_879"
+      },
+      {
+        "source_id": "delivery_1664",
+        "detail": "Delivery for ad_13 in scope_879 ($742.91 spend)"
+      },
+      {
+        "source_id": "outcome-report_3499",
+        "detail": "Qualifying outcome snapshot for ad_13"
+      },
+      {
+        "source_id": "secondary-report_1733",
+        "detail": "Secondary metric snapshot for ad_13"
+      },
+      {
+        "source_id": "ad-limit_301",
+        "detail": "Active ad limit for ad_13 in scope_879"
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Candidate ad variant in scope_880"
+      },
+      {
+        "source_id": "delivery_1665",
+        "detail": "Delivery for ad_12 in scope_880 ($742.91 spend)"
+      },
+      {
+        "source_id": "outcome-report_3501",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_1734",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "ad-limit_303",
+        "detail": "Active ad limit for ad_12 in scope_880"
+      }
+    ],
+    "rationale": "With an unallocated budget of $65.00 and deterministic allocation of $65.00 to ad_variant_id ad_12 in scope_880, all available funds are fully committed. The Boston scope meets secondary rules with a 6.45% uninstall rate against the 10% limit."
+  }
+}

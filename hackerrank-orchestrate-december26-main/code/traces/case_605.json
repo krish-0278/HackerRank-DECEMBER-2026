@@ -1,0 +1,213 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_1053",
+    "scope_1054"
+  ],
+  "eligible_scope_ids": [
+    "scope_1053",
+    "scope_1054"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1053",
+        "limit_id": "ad-limit_467",
+        "requirement_summary": "Placement approval for this variant and segment."
+      },
+      {
+        "scope_id": "scope_1053",
+        "limit_id": "ad-limit_466",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_605",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "spend_usd": 1126.58,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 952
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "element": "ad_copy",
+        "proposed_change": "Standardize the 'Check availability' messaging across all regions to match the high-performing ad_68 variant.",
+        "reason": "Ad_68 consistently delivers a lower cost_per_outcome in Greater London ($4.73) compared to ad_67 ($7.57), indicating that the specific call to action regarding retailer availability is more effective.",
+        "source_id": "ad_68"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_605",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-12-17, secondary stock_related_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1053",
+        "detail": "Ad_68 in Greater London achieved a cost_per_outcome of $4.73, significantly lower than ad_67 at $7.57."
+      },
+      {
+        "source_id": "scope_1054",
+        "detail": "Ad_68 in West Midlands shows a cost_per_outcome of $11.50, indicating lower efficiency than the London market."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Candidate ad variant in scope_1053"
+      },
+      {
+        "source_id": "delivery_1917",
+        "detail": "Delivery for ad_67 in scope_1053 ($1060.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4030",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_1986",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad-limit_466",
+        "detail": "Active ad limit for ad_67 in scope_1053"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_1053"
+      },
+      {
+        "source_id": "delivery_1918",
+        "detail": "Delivery for ad_68 in scope_1053 ($1060.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4032",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1987",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "ad-limit_467",
+        "detail": "Active ad limit for ad_68 in scope_1053"
+      },
+      {
+        "source_id": "delivery_1919",
+        "detail": "Delivery for ad_68 in scope_1054 ($1126.58 spend)"
+      },
+      {
+        "source_id": "outcome-report_4034",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1988",
+        "detail": "Secondary metric snapshot for ad_68"
+      }
+    ],
+    "rationale": "Ad_68 is the most efficient creative for driving fulfilled multipack orders, particularly in Greater London. We should fund ad_68 in Greater London with the remaining $38, as it maintains a stock-related cancellation rate of 5.45%, well within the 8% limit."
+  }
+}

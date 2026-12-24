@@ -1,0 +1,299 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "decision_deadline": "2026-03-31",
+  "retrieved_scope_ids": [
+    "scope_1154",
+    "scope_1155"
+  ],
+  "eligible_scope_ids": [
+    "scope_1154"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_41",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what happens to your group chats when you switch?",
+        "See how conversations carry over to the Galaxy Z Fold8.",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A 15-second video ad by Samsung featuring people in a living room setting discussing group chats after switching. The video transitions between a woman talking, a man comforting another man on a blue couch with 'switchers' text overlay, and a man holding a Galaxy Z device. The final frame shows the back of two Galaxy Z Fold8 / Ultra devices on a wooden surface with text overlays.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman sitting in a chair talking, with 'SAMSUNG presents' text overlay."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Man talking to another man on a blue couch, gesturing."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Man sitting on a blue couch looking contemplative, with 'switchers' text overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Close up of a man speaking, holding a smartphone."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Man giving a thumbs up while holding a Samsung phone, legal disclaimer at the bottom."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Two Samsung Galaxy Z Fold8 / Ultra phones standing upright on a table with text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte black and white",
+        "language: en",
+        "opening_shot: living room setting with woman talking",
+        "ui_element: Samsung Galaxy Z Fold8 device UI and text overlays"
+      ]
+    },
+    {
+      "ad_id": "ad_42",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Share photos with your friends on different phones",
+        "See how Quick Share works on the Galaxy Z Fold8",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "People sitting on a blue sofa in a living room setting, interacting and discussing smartphones. Demonstrates Samsung Quick Share feature on the Galaxy Z Fold8.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Samsung presents title card with woman holding a phone on a blue couch."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay 'switchers' appears on screen."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Close-up of woman sitting on the couch."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Close-up of another person talking."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Close-up of hands holding the Galaxy Z Fold8 showing the exterior cameras and cover screen."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Unfolded Galaxy Z Fold8 displaying the main screen with Quick Share UI overlay."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Product shot of the Galaxy Z Fold8 Ultra and Fold8 standing upright on a wooden table with text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share'."
+        }
+      ],
+      "detected_attributes": [
+        "product finish: purple/silver foldable",
+        "language: en",
+        "opening shot: living room conversation",
+        "UI element: Quick Share share sheet"
+      ]
+    },
+    {
+      "ad_id": "ad_44",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Your inner circle just got brighter.",
+        "HiLight now glows with Google Messages and @WhatsApp 🔦"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A close-up shot of a dark square smartwatch interface against a pink background. A single glowing turquoise light/indicator is visible on the screen, accompanied by a green WhatsApp message bubble overlaying the bottom with the text 'You're glowing' and a timestamp of 10:01 AM with double checkmarks.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "smartwatch",
+        "messaging feature",
+        "WhatsApp UI",
+        "glowing indicator",
+        "pink background"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_176",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_44",
+        "element": "Messaging integration and glowing highlight UI",
+        "proposed_change": "Incorporate Google Messages and WhatsApp notification highlights into the Galaxy Z Fold8 switcher ad copy, inspired by the Google Pixel HiLight peer creative.",
+        "reference": "ad_44",
+        "reason": "Leveraging peer engagement cues from Google Pixel benchmarks (such as ad_44) helps set clearer messaging engagement targets for future tests.",
+        "source_id": "delivery_2064"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_176",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-03-28, secondary eligible_fold8_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Eligible scope (California, facebook_feed); cap 160"
+      },
+      {
+        "source_id": "scope_1155",
+        "detail": "Ineligible scope (Texas, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Candidate ad variant in scope_1154"
+      },
+      {
+        "source_id": "delivery_2061",
+        "detail": "Delivery for ad_41 in scope_1154 ($1205.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4331",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_2116",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Candidate ad variant in scope_1154"
+      },
+      {
+        "source_id": "delivery_2062",
+        "detail": "Delivery for ad_42 in scope_1154 ($1205.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4333",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_2117",
+        "detail": "Secondary metric snapshot for ad_42"
+      },
+      {
+        "source_id": "delivery_2063",
+        "detail": "Ineligible scope delivery (ad_42 in scope_1155, count=325)"
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer benchmark ad (Google Pixel)"
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Confirmed delivery_2064 as the reference extract for review, showing ad_41 achieves a cost per outcome of $6.18 with a 7.69% return rate."
+      },
+      {
+        "source_id": "scope_1153",
+        "detail": "Google Pixel peer benchmarks show active spend patterns ranging across scopes like scope_1153 ($1531.20) and scope_1209 ($1080.00)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer benchmark delivery in scope_1209"
+      },
+      {
+        "source_id": "scope_1209",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_728",
+        "detail": "Peer benchmark delivery in scope_265"
+      },
+      {
+        "source_id": "scope_265",
+        "detail": "Peer benchmark scope (California)"
+      },
+      {
+        "source_id": "delivery_729",
+        "detail": "Peer benchmark delivery in scope_266"
+      },
+      {
+        "source_id": "scope_266",
+        "detail": "Peer benchmark scope (Texas)"
+      }
+    ],
+    "rationale": "Yes, Google Pixel benchmarks can help establish an engagement target for future creative tests using insights from peer ads like ad_44. For retained Fold8 switcher orders, client spend makes sense to maintain on ad_41 in scope_1154, which successfully delivers a cost per outcome of $6.18 and an eligible return rate of 7.69% (meeting the <= 10% secondary rule). Reference extract delivery_2064 confirms these verified figures."
+  }
+}

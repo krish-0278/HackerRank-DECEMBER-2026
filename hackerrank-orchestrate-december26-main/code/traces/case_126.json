@@ -1,0 +1,377 @@
+{
+  "case_id": "case_126",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "decision_deadline": "2026-02-09",
+  "retrieved_scope_ids": [
+    "scope_1120",
+    "scope_1121"
+  ],
+  "eligible_scope_ids": [
+    "scope_1120"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Follow-up A/B test on rollout-ready creative",
+        "arm_media_cost_usd": 0,
+        "setup_fee_usd": 0,
+        "slot_start_date": null,
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1120",
+        "limit_id": "ad-limit_808",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+      },
+      {
+        "scope_id": "scope_1120",
+        "limit_id": "ad-limit_807",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+      },
+      {
+        "scope_id": "scope_1120",
+        "limit_id": "ad-limit_805",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule."
+      },
+      {
+        "scope_id": "scope_1120",
+        "limit_id": "ad-limit_803",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_198",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Build the assigned starter workflow",
+        "check that it works",
+        "verify the URL after you publish"
+      ],
+      "cta": null,
+      "visual_summary": "A video demonstrating a shift scheduling app creation. It starts with a group chat simulation showing shift questions, then types out a prompt to create a shared shift schedule with attendance and leave, displaying a fully populated web interface UI with employee schedules, check-in options, and time-off approval.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Group chat interface showing messages about shifts against a dark and purple gradient background."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay reads 'Still sorting shifts in the group chat?'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Input box appears with text being typed starting with 'Cre'."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Input box shows 'Create a shared shift schedule wi'."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Input box displays full prompt: 'Create a shared shift schedule with attendance and leave' with the send button highlighted."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Transition to 'Damson & Rye Shifts' web app interface showing weekly schedules for employees Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair."
+        },
+        {
+          "timestamp": "00:07.1",
+          "description": "Cursor interacts with schedule grid, showing shift times and roles."
+        },
+        {
+          "timestamp": "00:07.8",
+          "description": "Dashboard view showing 'Today' check-in status and 'Time off' request with 'Decline' and 'Approve' buttons."
+        }
+      ],
+      "detected_attributes": [
+        "en",
+        "ui element",
+        "software demonstration",
+        "scheduling app",
+        "dark background",
+        "gradient"
+      ]
+    },
+    {
+      "ad_id": "ad_199",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Build the assigned starter workflow",
+        "check that it works",
+        "verify the URL after you publish"
+      ],
+      "cta": null,
+      "visual_summary": "A 15-second video ad with a dark gradient background showing text overlays and a chat/input interface. The top text reads 'Still sorting shifts in the group chat?'. A messaging interface shows group chat messages from 'Damson & Rye crew' concerning shifts ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri-Mon?'). The interface transitions into a text input bar where a prompt is being typed out character by character: 'Create a shared shift schedule with attenda'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'Still sorting shifts in' with a group chat preview box below showing messages from Damson & Rye crew."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Full headline visible: 'Still sorting shifts in the group chat?' with the group chat messages visible."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "Group chat preview remains on screen."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Chat preview transitions to a dark input box with text 'Cre|'."
+        },
+        {
+          "timestamp": "00:01.9",
+          "description": "Input box text updates to 'Create a sh|'."
+        },
+        {
+          "timestamp": "00:02.7",
+          "description": "Input box text updates to 'Create a shared shift sched|'."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Input box text updates to 'Create a shared shift schedule wi|'."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Input box text updates to 'Create a shared shift schedule with attenda|'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: digital interface",
+        "flavor: none",
+        "language: en",
+        "opening_shot: group chat interface",
+        "ui_element: chat box / text input field"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 0,
+      "available_for_test_usd": 0,
+      "fits_budget": true,
+      "budget_margin_usd": 0
+    }
+  ],
+  "output": {
+    "case_id": "case_126",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 53,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 558
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 612
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "element": "video_pacing",
+        "proposed_change": "Accelerate the transition from the group chat problem to the workflow solution by 1.5 seconds.",
+        "reference": "video-segment_547",
+        "reason": "The current ad (ad_199) outperforms ad_198 with a $15.13 CPO versus $20.56. Data shows higher engagement in the 1.7s-3.7s segment, suggesting users respond well to the prompt-typing sequence.",
+        "source_id": "ad_199"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_126",
+        "arms": [
+          "arm_01 (ad_198)",
+          "arm_02 (ad_199)"
+        ],
+        "varied": [
+          "Presentation of the workflow build sequence"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "ad_199 achieved a lower CPO of $15.13 compared to $20.56 for ad_198, while maintaining a secondary verification failure rate of 6.45%, well within the 10% limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_199)",
+          "Test (ad_199_v2)"
+        ],
+        "varied": [
+          "Transition timing between group chat and build interface"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA"
+        ],
+        "decision_rule": "If the accelerated transition reduces CPO below $15.00 without increasing the verification failure rate above 10%, adopt the new pacing.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_126",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-02-06, secondary post_publish_verification_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1120",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 145"
+      },
+      {
+        "source_id": "scope_1121",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_199",
+        "detail": "Ad_199 delivered 53 outcomes at $15.13 CPO with a 6.45% verification failure rate."
+      },
+      {
+        "source_id": "delivery_2015",
+        "detail": "Delivery for ad_199 in scope_1120 ($801.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_5230",
+        "detail": "Qualifying outcome snapshot for ad_199"
+      },
+      {
+        "source_id": "secondary-report_2077",
+        "detail": "Secondary metric snapshot for ad_199"
+      },
+      {
+        "source_id": "ad-limit_807",
+        "detail": "Active ad limit for ad_199 in scope_1120"
+      },
+      {
+        "source_id": "ad_198",
+        "detail": "Candidate ad variant in scope_1120"
+      },
+      {
+        "source_id": "delivery_2016",
+        "detail": "Delivery for ad_198 in scope_1120 ($801.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_5231",
+        "detail": "Qualifying outcome snapshot for ad_198"
+      },
+      {
+        "source_id": "secondary-report_2078",
+        "detail": "Secondary metric snapshot for ad_198"
+      },
+      {
+        "source_id": "ad-limit_808",
+        "detail": "Active ad limit for ad_198 in scope_1120"
+      },
+      {
+        "source_id": "delivery_2017",
+        "detail": "Ineligible scope delivery (ad_116 in scope_1121, count=153)"
+      },
+      {
+        "source_id": "ab-test_126",
+        "detail": "Completed A/B test confirms ad_199 is the superior variant for the Northeast account."
+      },
+      {
+        "source_id": "video-segment_546",
+        "detail": "Segment 0-1663ms: 13099->10348 playbacks, 39 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_547",
+        "detail": "Segment 1663-3691ms: 10348->8121 playbacks, 66 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_548",
+        "detail": "Segment 3691-5200ms: 8121->7204 playbacks, 52 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_543",
+        "detail": "Segment 6300-7963ms: 17299->13666 playbacks, 67 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_544",
+        "detail": "Segment 7963-9991ms: 13666->10725 playbacks, 112 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_545",
+        "detail": "Segment 9991-11500ms: 10725->9514 playbacks, 90 CTA clicks"
+      }
+    ],
+    "rationale": "The readout from ab-test_126 confirms that ad_199 is the most efficient creative for the Northeast account, meeting all secondary verification requirements. Based on the performance of the workflow-results segment, we recommend accelerating the transition to the build interface to further optimize engagement. The proposed follow-up test will validate if this pacing adjustment improves the primary cost-per-outcome metric."
+  }
+}

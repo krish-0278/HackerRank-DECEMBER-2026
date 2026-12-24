@@ -1,0 +1,154 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "decision_deadline": "2026-10-22",
+  "retrieved_scope_ids": [
+    "scope_558",
+    "scope_559"
+  ],
+  "eligible_scope_ids": [
+    "scope_558"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_453",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 66,
+          "denominator": 600
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 575
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate early-access incentive phrasing into ad_98's copy to test driving stronger conversion while maintaining an acceptable uninstall rate.",
+        "reference": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+        "reason": "ad_98 is eligible with an 8% seven-day uninstall rate ($5.10 CPO), whereas ad_97 failed the secondary constraint at 11% despite a lower CPO ($3.89).",
+        "source_id": "ad_98"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_453",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-18, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_558",
+        "detail": "Eligible scope (Colorado, google_display); cap uncapped"
+      },
+      {
+        "source_id": "scope_559",
+        "detail": "Ineligible scope (Texas, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "ad_97 achieved a $3.89 CPO but failed eligibility due to an 11% seven-day uninstall rate (66/600)."
+      },
+      {
+        "source_id": "delivery_1163",
+        "detail": "Delivery for ad_97 in scope_558 ($652.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_2431",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_1232",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "ad_98 achieved a confirmed CPO of $5.10 with an 8% seven-day uninstall rate (46/575), satisfying the <=10% threshold."
+      },
+      {
+        "source_id": "delivery_1164",
+        "detail": "Delivery for ad_98 in scope_558 ($652.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_2433",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_1233",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "delivery_1165",
+        "detail": "Ineligible scope delivery (ad_97 in scope_559, count=216)"
+      }
+    ],
+    "rationale": "The full $130 budget goes to ad_98 because it is the only creative that satisfies the seven-day uninstall rate cap of <=10%, recording an 8% rate at $5.10 CPO. ad_97 delivered a lower CPO ($3.89) but is ineligible due to exceeding the uninstall cap at 11%. Thus, ad_98 receives the deterministic allocation."
+  }
+}

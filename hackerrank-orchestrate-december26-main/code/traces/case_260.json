@@ -1,0 +1,203 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "decision_deadline": "2026-08-22",
+  "retrieved_scope_ids": [
+    "scope_457",
+    "scope_458"
+  ],
+  "eligible_scope_ids": [
+    "scope_457"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_47",
+        "scope_id": "scope_457",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_46",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning an AI factory?",
+        "Read the NVIDIA DGX guide",
+        "overview of the systems and infrastructure choices you’ll need to make"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "A woman with long reddish-brown box braids and a black shirt is standing in a server room, opening or adjusting a large server rack unit with NVIDIA branding visible on the vertical handle. The server units are light-colored with a textured metallic finish, set against rows of dark server racks.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "server infrastructure",
+        "NVIDIA DGX",
+        "data center",
+        "AI factory",
+        "technology"
+      ]
+    },
+    {
+      "ad_id": "ad_47",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Sizing your next AI deployment?",
+        "Download the NVIDIA DGX guide",
+        "explore cost and capacity considerations for your infrastructure team"
+      ],
+      "cta": "Download",
+      "visual_summary": "A modern data center aisle with rows of server racks, light-colored raised flooring, and bright overhead lighting. The server racks feature distinct gold-toned front panels.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "data center",
+        "server racks",
+        "infrastructure",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_260",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "proposed_change": "Revise copy to emphasize cost and capacity considerations like ad_47 to address the pending primary outcome status.",
+        "reference": "ad_47",
+        "reason": "ad_46 has a settled count of zero with pending primary status while ad_47 successfully achieved a confirmed cost per outcome of 5.29 USD.",
+        "source_id": "case_260"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_260",
+        "detail": "ad_46 has a pending primary outcome status and zero positive qualifying outcomes, whereas ad_47 achieved a confirmed cost per outcome of 5.29 USD."
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 120"
+      },
+      {
+        "source_id": "scope_458",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Candidate ad variant in scope_457"
+      },
+      {
+        "source_id": "delivery_1010",
+        "detail": "Delivery for ad_46 in scope_457 ($160.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_2082",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_1079",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Candidate ad variant in scope_457"
+      },
+      {
+        "source_id": "delivery_1011",
+        "detail": "Delivery for ad_47 in scope_457 ($190.41 spend)"
+      },
+      {
+        "source_id": "outcome-report_2081",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1080",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Active ad limit for ad_47 in scope_457"
+      },
+      {
+        "source_id": "delivery_1012",
+        "detail": "Ineligible scope delivery (ad_46 in scope_458, count=6)"
+      }
+    ],
+    "rationale": "Since ad_46 has a settled count of zero and pending primary status, we recommend a follow-up creative test for ad_46 as specified in the account notes. We commit the current unallocated budget to the successful variant ad_47 which has a confirmed cost per outcome of 5.29 USD in scope_457."
+  }
+}

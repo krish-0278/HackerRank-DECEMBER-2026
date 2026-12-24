@@ -1,0 +1,215 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_704",
+    "scope_705"
+  ],
+  "eligible_scope_ids": [
+    "scope_704",
+    "scope_705"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_704",
+        "limit_id": "ad-limit_156",
+        "requirement_summary": "Next release for eligible SKU units with a holiday pickup promise."
+      },
+      {
+        "scope_id": "scope_705",
+        "limit_id": "ad-limit_157",
+        "requirement_summary": "Approved local backup capacity."
+      },
+      {
+        "scope_id": "scope_704",
+        "limit_id": "ad-limit_155",
+        "requirement_summary": "Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred."
+      },
+      {
+        "scope_id": "scope_704",
+        "limit_id": "ad-limit_154",
+        "requirement_summary": "Provisional allocation before review of eligible SKU units with a holiday pickup promise."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_09",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Apple Watch Series 12",
+        "Buy now & save 5% with Target Circle Card",
+        "Restrictions apply",
+        "See Target.com/CircleCard for details",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An advertisement for Apple Watch Series 12 against a light grey background. At the top, a red banner reads 'New'. Main text reads 'The most accurate heart rate sensing in a wearable.'. Two brown Apple Watches with dark metallic mesh bands are displayed floating in the center, showing the front screen with a red heart rate interface (displaying 62 bpm) and the rear sensor glowing with green lights. Below the watches, the logo and text 'watch SERIES 12' appear, followed by legal fine print regarding heart rate accuracy studies.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown mesh band",
+        "heart rate sensor",
+        "English",
+        "Target"
+      ]
+    },
+    {
+      "ad_id": "ad_11",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Listening. Remastered.",
+        "Shop AirPods Max 2 and save 5% with Target Circle Card.",
+        "Restrictions apply.",
+        "See Target.com/CircleCard for details.",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A still image on a white background showing multiple pairs of Apple AirPods Max 2 headphones nested inside one another in a wave-like arch formation, in colors beige/gold, peach, white, and dark blue/grey. The text 'Apple AirPods Max 2' with the Apple logo appears centered above the headphones.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apple airpods max 2",
+        "headphones",
+        "multi-color",
+        "nested arches",
+        "white background",
+        "target circle card offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_115",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 408
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 553
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_115",
+        "detail": "Deterministic allocation uses $62 of the $125 budget, leaving an unallocated balance of $63 for net fulfilled featured Apple units."
+      },
+      {
+        "source_id": "scope_704",
+        "detail": "Eligible scope (Twin Cities, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_705",
+        "detail": "Eligible scope (Chicago, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_704"
+      },
+      {
+        "source_id": "delivery_1391",
+        "detail": "Delivery for ad_09 in scope_704 ($801.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_2930",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_1460",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad-limit_155",
+        "detail": "Active ad limit for ad_09 in scope_704"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_705"
+      },
+      {
+        "source_id": "delivery_1392",
+        "detail": "Delivery for ad_11 in scope_705 ($801.44 spend)"
+      },
+      {
+        "source_id": "outcome-report_2932",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1461",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "ad-limit_157",
+        "detail": "Active ad limit for ad_11 in scope_705"
+      }
+    ],
+    "rationale": "An additional spend of $63 is available and can be utilized for net fulfilled featured Apple units under scope_705 before the operating cutoff."
+  }
+}

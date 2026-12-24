@@ -1,0 +1,150 @@
+{
+  "case_id": "case_447",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "decision_deadline": "2026-02-02",
+  "retrieved_scope_ids": [
+    "scope_929",
+    "scope_930",
+    "scope_931"
+  ],
+  "eligible_scope_ids": [
+    "scope_930"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_447",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_930"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_930"
+        },
+        "spend_usd": 259.88,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 516
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_930"
+        },
+        "spend_usd": 259.88,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 258
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_447",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-01-30, secondary kit_eligibility_rejection_rate <= 12%"
+      },
+      {
+        "source_id": "scope_930",
+        "detail": "scope_930 in New York City is the active evaluation scope for the kit request campaign."
+      },
+      {
+        "source_id": "scope_929",
+        "detail": "Ineligible scope (New York City, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_931",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "ad_01 achieved a primary cost per outcome of $8.12 and a secondary kit eligibility rejection rate of 9.88%."
+      },
+      {
+        "source_id": "delivery_1735",
+        "detail": "Delivery for ad_01 in scope_930 ($259.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_3648",
+        "detail": "Qualifying outcome snapshot for ad_01"
+      },
+      {
+        "source_id": "secondary-report_1804",
+        "detail": "Secondary metric snapshot for ad_01"
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "ad_05 achieved a primary cost per outcome of $3.09 and a secondary kit eligibility rejection rate of 10.47%."
+      },
+      {
+        "source_id": "delivery_1736",
+        "detail": "Delivery for ad_05 in scope_930 ($259.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_3650",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_1805",
+        "detail": "Secondary metric snapshot for ad_05"
+      },
+      {
+        "source_id": "delivery_1738",
+        "detail": "Ineligible scope delivery (ad_05 in scope_931, count=116)"
+      }
+    ],
+    "rationale": "In scope_930 (New York City), ad_05 delivered a significantly lower cost per outcome ($3.09) than ad_01 ($8.12). Both variants satisfied the secondary limit of kit eligibility rejection rate <= 12%, with ad_05 registering 10.47%. Consequently, the $120 spend is allocated to ad_05 in scope_930."
+  }
+}

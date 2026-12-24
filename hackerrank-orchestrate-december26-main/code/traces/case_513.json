@@ -1,0 +1,193 @@
+{
+  "case_id": "case_513",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "decision_deadline": "2026-07-26",
+  "retrieved_scope_ids": [
+    "scope_1323",
+    "scope_1324"
+  ],
+  "eligible_scope_ids": [
+    "scope_1323"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1323",
+        "limit_id": "ad-limit_659",
+        "requirement_summary": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_101",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "A promotional still image for CHAGEE featuring two plastic cups of tiramisu tea inside a polaroid-style frame. Top text says 'CHAGEE' with logo. Inside the frame, cup 1 shows a matcha tea base with a tiramisu base. Cup 2 shows a layered drink with a silky cap. Hand-written style text annotations point to 'tiramisu base', 'Matcha tea base', and 'silky cap'. Outside the frame, text lists '1 tea’ramisu Matcha Latte (earthy, creamy, smooth)' and '2 tea’ramisu Matcha Latte with Cap (layered, creamy, indulgent)'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "matcha",
+        "Da Hong Pao oolong",
+        "beverage",
+        "still image",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_513",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_513",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-07-24, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Ad_102 is the only eligible variant with a 5.88% cancellation rate, meeting the 8% limit."
+      },
+      {
+        "source_id": "scope_1324",
+        "detail": "Ineligible scope (Orange County, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Candidate ad variant in scope_1323"
+      },
+      {
+        "source_id": "delivery_2295",
+        "detail": "Delivery for ad_102 in scope_1323 ($736.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_4821",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_2314",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Active ad limit for ad_102 in scope_1323"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Candidate ad variant in scope_1323"
+      },
+      {
+        "source_id": "delivery_2296",
+        "detail": "Delivery for ad_101 in scope_1323 ($736.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_4823",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_2499",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Active ad limit for ad_101 in scope_1323"
+      },
+      {
+        "source_id": "delivery_2297",
+        "detail": "Ineligible scope delivery (ad_106 in scope_1324, count=174)"
+      }
+    ],
+    "rationale": "Ad_102 is the only viable option for the Los Angeles pickup slot as ad_101 failed the secondary cancellation rate limit. You can reserve the full $135 budget for ad_102 today, as it is currently performing within the required cost-per-outcome and cancellation thresholds."
+  }
+}

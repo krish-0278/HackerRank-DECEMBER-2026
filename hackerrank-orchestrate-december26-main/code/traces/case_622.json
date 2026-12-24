@@ -1,0 +1,150 @@
+{
+  "case_id": "case_622",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "decision_deadline": "2026-10-19",
+  "retrieved_scope_ids": [
+    "scope_1070",
+    "scope_1071"
+  ],
+  "eligible_scope_ids": [
+    "scope_1070",
+    "scope_1071"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_622",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 735
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1071"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 930
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_622",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-15, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1070",
+        "detail": "Ad variant ad_97 maintains a 6.12% seven-day uninstall rate, well within the 10% limit."
+      },
+      {
+        "source_id": "scope_1071",
+        "detail": "Eligible scope (Texas, google_display); cap 115"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_1070"
+      },
+      {
+        "source_id": "delivery_1945",
+        "detail": "Delivery for ad_97 in scope_1070 ($1642.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_4089",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_2014",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad-limit_476",
+        "detail": "Active ad limit for ad_97 in scope_1070"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Candidate ad variant in scope_1071"
+      },
+      {
+        "source_id": "delivery_1946",
+        "detail": "Delivery for ad_98 in scope_1071 ($1642.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_4091",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_2015",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "ad-limit_478",
+        "detail": "Active ad limit for ad_98 in scope_1071"
+      }
+    ],
+    "rationale": "Ad variant ad_97 is eligible for the $130 allocation as it satisfies the secondary rule with a 6.12% uninstall rate. This placement is confirmed for fulfilled first app orders."
+  }
+}

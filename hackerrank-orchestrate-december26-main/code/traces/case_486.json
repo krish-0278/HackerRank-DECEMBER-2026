@@ -1,0 +1,215 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "decision_deadline": "2026-09-20",
+  "retrieved_scope_ids": [
+    "scope_183",
+    "scope_184"
+  ],
+  "eligible_scope_ids": [
+    "scope_183"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_165",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Eligible adults can open the fantasy app to see the Battle Royale format.",
+        "Want to see how Battle Royale works?",
+        "Eligible adults can open the DraftKings fantasy app and explore the format."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An ad graphic featuring a black background with scale-like or armor patterns at the top and bottom corners. An orange banner at the top reads 'INTRODUCING'. Large bold white text in the center reads 'BATTLE ROYALE' with an orange crown icon above 'BATTLE' and orange corner bracket frames. At the bottom left, small disclaimer text provides gambling helpline info and age restrictions. At the bottom right, the DraftKings logo and NFL official partner logo are displayed.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app",
+        "fantasy sports",
+        "orange and black",
+        "text overlay",
+        "DraftKings logo",
+        "NFL logo"
+      ]
+    },
+    {
+      "ad_id": "ad_63",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Want to see how Battle Royale works?",
+        "Eligible adults can open the DraftKings fantasy app and explore the format."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A dark vertical still ad featuring a scale-patterned background in black and metallic tones. An orange banner at the top reads \"INTRODUCING\". In the center, bold white text with an orange crown logo and brackets reads \"BATTLE ROYALE\". At the bottom left, standard gambling helpline disclosure text is visible, alongside DraftKings and NFL partner logos on the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "fantasy app",
+        "sports betting",
+        "dark background",
+        "crown logo",
+        "text overlay",
+        "gambling disclosure"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_486",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 410
+        }
+      },
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 552
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "element": "Copy and CTA",
+        "proposed_change": "Add the opening hook 'Eligible adults can open the fantasy app to see the Battle Royale format.' and update the CTA button from 'Install Now' to 'Learn More'.",
+        "reference": "ab-test_486",
+        "reason": "Ad ad_165 reduced cost per outcome from $6.75 to $3.25 while maintaining an acceptable rejection rate of 4.35% (<= 5%).",
+        "source_id": "ad_165"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_486",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+          "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04."
+        ],
+        "finding": "arm_01 (ad_63, deliveries delivery_608): $614.18 spend, 91 outcomes ($6.75 CPO), secondary 3.66% (15/410, passes <= 5%) | arm_02 (ad_165, deliveries delivery_609): $614.18 spend, 189 outcomes ($3.25 CPO), secondary 4.35% (24/552, passes <= 5%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_486",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-09-18, secondary install_eligibility_rejection_rate <= 5%"
+      },
+      {
+        "source_id": "scope_183",
+        "detail": "Eligible scope (designated area A, facebook_feed); cap 140"
+      },
+      {
+        "source_id": "scope_184",
+        "detail": "Ineligible scope (designated area B, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Candidate ad variant in scope_183"
+      },
+      {
+        "source_id": "delivery_608",
+        "detail": "Delivery for ad_63 in scope_183 ($614.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_1272",
+        "detail": "Qualifying outcome snapshot for ad_63"
+      },
+      {
+        "source_id": "secondary-report_700",
+        "detail": "Secondary metric snapshot for ad_63"
+      },
+      {
+        "source_id": "ad_165",
+        "detail": "ad_165 achieved a primary CPO of $3.25 USD with a 4.35% rejection rate, passing the secondary threshold of <= 5%."
+      },
+      {
+        "source_id": "delivery_609",
+        "detail": "Delivery for ad_165 in scope_183 ($614.18 spend)"
+      },
+      {
+        "source_id": "outcome-report_1274",
+        "detail": "Qualifying outcome snapshot for ad_165"
+      },
+      {
+        "source_id": "secondary-report_701",
+        "detail": "Secondary metric snapshot for ad_165"
+      },
+      {
+        "source_id": "delivery_610",
+        "detail": "Ineligible scope delivery (ad_64 in scope_184, count=224)"
+      },
+      {
+        "source_id": "ab-test_486",
+        "detail": "A/B test ab-test_486 showed ad_165 reduced CPO to $3.25 compared to ad_63 at $6.75."
+      }
+    ],
+    "rationale": "In A/B test ab-test_486, adding an opening line to the copy and changing the CTA to 'Learn More' in ad_165 reduced the cost per outcome from $6.75 to $3.25 while maintaining a 4.35% rejection rate (below the 5% threshold). This copy edit can be applied to other placements aiming to drive attributed first app opens."
+  }
+}

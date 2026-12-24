@@ -1,0 +1,169 @@
+{
+  "case_id": "case_440",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "decision_deadline": "2026-03-17",
+  "retrieved_scope_ids": [
+    "scope_556",
+    "scope_557"
+  ],
+  "eligible_scope_ids": [
+    "scope_556"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_29",
+        "scope_id": "scope_556",
+        "quote_usd": 138,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_28",
+        "scope_id": "scope_556",
+        "quote_usd": 65,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_556",
+        "limit_id": "ad-limit_712",
+        "requirement_summary": "Signed indivisible booking for the next flight: $138 total, one market and ad. No partial placement."
+      },
+      {
+        "scope_id": "scope_556",
+        "limit_id": "ad-limit_710",
+        "requirement_summary": "Signed indivisible booking for the next flight: $65 total, one market and ad. No partial placement."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_440",
+    "allocations_json": [],
+    "unallocated_budget_usd": 145,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 88,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_440",
+        "detail": "max_confirmed_outcomes budget $145, cutoff 2026-03-13, secondary number_transfer_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_556",
+        "detail": "Dallas–Fort Worth scope where both ad_28 and ad_29 were evaluated."
+      },
+      {
+        "source_id": "scope_557",
+        "detail": "Ineligible scope (Monterrey, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "ad_28 in scope_556 generated 88 confirmed outcomes with a 7.69% number transfer failure rate (36/468)."
+      },
+      {
+        "source_id": "delivery_1160",
+        "detail": "Delivery for ad_28 in scope_556 ($447.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_2424",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_1229",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad-limit_710",
+        "detail": "Active ad limit for ad_28 in scope_556"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "ad_29 in scope_556 generated 64 confirmed outcomes with a 7.46% number transfer failure rate (20/268)."
+      },
+      {
+        "source_id": "delivery_1161",
+        "detail": "Delivery for ad_29 in scope_556 ($447.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_2426",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_1230",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "ad-limit_712",
+        "detail": "Active ad limit for ad_29 in scope_556"
+      },
+      {
+        "source_id": "delivery_1162",
+        "detail": "Ineligible scope delivery (ad_28 in scope_557, count=108)"
+      }
+    ],
+    "rationale": "Ad variant ad_28 in Dallas–Fort Worth (scope_556) is selected because it delivers 88 confirmed outcomes, outperforming ad_29 which achieved 64 outcomes. Both ad variants pass the secondary rule with number transfer failure rates of 7.69% for ad_28 and 7.46% for ad_29, well within the 10% maximum limit."
+  }
+}

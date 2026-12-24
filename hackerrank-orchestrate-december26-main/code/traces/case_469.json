@@ -1,0 +1,190 @@
+{
+  "case_id": "case_469",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "decision_deadline": "2026-11-12",
+  "retrieved_scope_ids": [
+    "scope_1308",
+    "scope_1309",
+    "scope_1310"
+  ],
+  "eligible_scope_ids": [
+    "scope_1309"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_37",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Save on a new iPhone 18 Pro",
+        "by trading in your Android phone"
+      ],
+      "cta": "Check trade-in value",
+      "visual_summary": "Still image showing two black smartphones, one displaying the rear camera module with three lenses and the Apple logo, and the other displaying the front screen with a dynamic island and abstract dark wallpaper.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black finish",
+        "iPhone 18 Pro",
+        "still image",
+        "trade-in offer"
+      ]
+    },
+    {
+      "ad_id": "ad_38",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Thinking about an upgrade?",
+        "Check the trade-in estimate for your current iPhone based on its model and condition."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An image showing the back and front views of a silver/white iPhone against a plain white background. The back view features a triple-lens camera module and the Apple logo. The front view displays a white abstract pattern on the screen and a pill-shaped notch at the top.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "silver/white finish",
+        "iPhone",
+        "trade-in",
+        "product showcase",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_469",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 476
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_469",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-11-08, secondary invalid_estimate_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1309",
+        "detail": "Eligible scope (California, facebook_feed); cap 155"
+      },
+      {
+        "source_id": "scope_1308",
+        "detail": "Ineligible scope (California, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1310",
+        "detail": "Ineligible scope (New York, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "ad_37 on scope_1309 yields a cost per outcome of $5.31 with an invalid estimate rate of 5.41%."
+      },
+      {
+        "source_id": "delivery_2275",
+        "detail": "Delivery for ad_37 in scope_1309 ($796.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_4779",
+        "detail": "Qualifying outcome snapshot for ad_37"
+      },
+      {
+        "source_id": "secondary-report_2299",
+        "detail": "Secondary metric snapshot for ad_37"
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Candidate ad variant in scope_1309"
+      },
+      {
+        "source_id": "delivery_2276",
+        "detail": "Delivery for ad_38 in scope_1309 ($796.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_4781",
+        "detail": "Qualifying outcome snapshot for ad_38"
+      },
+      {
+        "source_id": "secondary-report_2300",
+        "detail": "Secondary metric snapshot for ad_38"
+      },
+      {
+        "source_id": "delivery_2277",
+        "detail": "Ineligible scope delivery (ad_38 in scope_1310, count=250)"
+      },
+      {
+        "source_id": "delivery_2278",
+        "detail": "delivery_2278 is the reference extract reviewed for campaign benchmark data."
+      }
+    ],
+    "rationale": "The full $155 budget is allocated to ad_37 on scope_1309, achieving the best cost per outcome at $5.31 while complying with the secondary rule (invalid estimate rate of 5.41% vs. 8% limit). ad_38 on the same scope resulted in a higher cost per outcome of $7.24. Delivery record delivery_2278 serves as the reference extract for historical performance comparison."
+  }
+}

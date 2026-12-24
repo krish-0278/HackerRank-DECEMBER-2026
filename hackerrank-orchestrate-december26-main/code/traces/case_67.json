@@ -1,0 +1,154 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "decision_deadline": "2026-06-22",
+  "retrieved_scope_ids": [
+    "scope_349",
+    "scope_350"
+  ],
+  "eligible_scope_ids": [
+    "scope_349"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_67",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "net_value",
+          "value": 2401.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 488
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 3745.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 190
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "element": "ad copy",
+        "proposed_change": "Keep the limited-edition Coastal Collection messaging visible for ad_124.",
+        "reference": "ad_124",
+        "reason": "ad_124 generated a higher net_value of $3,745.92 while keeping the coastal collection return rate at 6.32% (under the 8% limit).",
+        "source_id": "case_67"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_67",
+        "detail": "Allocate the $155 budget to ad_124 under scope_349."
+      },
+      {
+        "source_id": "scope_349",
+        "detail": "Eligible scope (New York, instagram_feed); cap 155"
+      },
+      {
+        "source_id": "scope_350",
+        "detail": "Ineligible scope (Osaka, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Candidate ad variant in scope_349"
+      },
+      {
+        "source_id": "delivery_843",
+        "detail": "Delivery for ad_123 in scope_349 ($958.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_1696",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_912",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Candidate ad variant in scope_349"
+      },
+      {
+        "source_id": "delivery_844",
+        "detail": "Delivery for ad_124 in scope_349 ($958.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_1695",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_913",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "delivery_845",
+        "detail": "Ineligible scope delivery (ad_123 in scope_350, count=200)"
+      }
+    ],
+    "rationale": "The next $155 should go to ad_124 under scope_349, which achieved a superior net value of $3,745.92 with a compliant coastal collection return rate of 6.32%."
+  }
+}

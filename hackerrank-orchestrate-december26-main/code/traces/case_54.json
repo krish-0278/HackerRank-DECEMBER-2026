@@ -1,0 +1,175 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "decision_deadline": "2026-03-29",
+  "retrieved_scope_ids": [
+    "scope_336",
+    "scope_337"
+  ],
+  "eligible_scope_ids": [
+    "scope_336"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_42",
+        "scope_id": "scope_336",
+        "quote_usd": 71,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336",
+        "quote_usd": 150,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_54",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 1180
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 156,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "ad_copy",
+        "proposed_change": "Update copy to match the higher performing engagement and clearer value proposition seen in ad_42.",
+        "reference": "ad_42",
+        "reason": "ad_42 yielded higher confirmed outcomes (156 vs 108) while maintaining an eligible return rate under the 10% ceiling.",
+        "source_id": "scope_336"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_54",
+        "detail": "max_confirmed_outcomes budget $160, cutoff 2026-03-26, secondary eligible_fold8_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_336",
+        "detail": "ad_41 achieved 108 confirmed outcomes with a 7.63% eligible return rate, while ad_42 achieved 156 outcomes with a 7.41% rate."
+      },
+      {
+        "source_id": "scope_337",
+        "detail": "Ineligible scope (Seoul, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Candidate ad variant in scope_336"
+      },
+      {
+        "source_id": "delivery_825",
+        "detail": "Delivery for ad_41 in scope_336 ($1453.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_1654",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_894",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Active ad limit for ad_41 in scope_336"
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Candidate ad variant in scope_336"
+      },
+      {
+        "source_id": "delivery_826",
+        "detail": "Delivery for ad_42 in scope_336 ($1453.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_1653",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_895",
+        "detail": "Secondary metric snapshot for ad_42"
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Active ad limit for ad_42 in scope_336"
+      },
+      {
+        "source_id": "delivery_827",
+        "detail": "Ineligible scope delivery (ad_41 in scope_337, count=288)"
+      }
+    ],
+    "rationale": "Variant ad_42 supports more retained orders with 156 confirmed outcomes and a 7.41% eligible return rate, which satisfies the secondary rule threshold of <= 10%."
+  }
+}

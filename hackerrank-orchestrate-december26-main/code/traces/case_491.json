@@ -1,0 +1,150 @@
+{
+  "case_id": "case_491",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "decision_deadline": "2026-08-31",
+  "retrieved_scope_ids": [
+    "scope_963",
+    "scope_964",
+    "scope_965"
+  ],
+  "eligible_scope_ids": [
+    "scope_964"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_491",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "spend_usd": 648.76,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 105,
+          "denominator": 1337
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_964"
+        },
+        "spend_usd": 648.76,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 196
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_491",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-28, secondary first_sandbox_publish_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_964",
+        "detail": "Scope 964 is the only eligible region for the remaining $120 budget."
+      },
+      {
+        "source_id": "scope_963",
+        "detail": "Ineligible scope (Texas, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_965",
+        "detail": "Ineligible scope (New York, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant ad_131 achieved a cost_per_outcome of $7.13 with a failure rate of 7.85%."
+      },
+      {
+        "source_id": "delivery_1783",
+        "detail": "Delivery for ad_131 in scope_964 ($648.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_3746",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_1852",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant ad_132 achieved a cost_per_outcome of $3.56 with a failure rate of 7.14%."
+      },
+      {
+        "source_id": "delivery_1784",
+        "detail": "Delivery for ad_132 in scope_964 ($648.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_3748",
+        "detail": "Qualifying outcome snapshot for ad_132"
+      },
+      {
+        "source_id": "secondary-report_1853",
+        "detail": "Secondary metric snapshot for ad_132"
+      },
+      {
+        "source_id": "delivery_1786",
+        "detail": "Ineligible scope delivery (ad_132 in scope_965, count=238)"
+      }
+    ],
+    "rationale": "The most efficient delivery is found within scope_964, where ad_132 significantly outperforms ad_131 with a cost_per_outcome of $3.56 compared to $7.13. The failure rate breakdown is critical here, as both variants meet the secondary metric requirement of <= 10%, but ad_132 demonstrates superior conversion efficiency. Consequently, the remaining $120 budget is allocated to ad_132 to maximize qualified sandbox campaign publications."
+  }
+}

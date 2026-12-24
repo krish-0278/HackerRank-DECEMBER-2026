@@ -1,0 +1,254 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "decision_deadline": "2026-01-30",
+  "retrieved_scope_ids": [
+    "scope_289",
+    "scope_290"
+  ],
+  "eligible_scope_ids": [
+    "scope_289",
+    "scope_290"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "New York test slot",
+        "arm_media_cost_usd": 22,
+        "setup_fee_usd": 6,
+        "slot_start_date": "2026-01-28",
+        "min_recipients_per_arm": 15,
+        "available_recipients_per_arm": 34,
+        "daily_capacity_per_arm": 18,
+        "review_days": 2
+      }
+    ],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_289",
+        "limit_id": "ad-limit_13",
+        "requirement_summary": "Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+      },
+      {
+        "scope_id": "scope_289",
+        "limit_id": "ad-limit_12",
+        "requirement_summary": "Provisional clearance before the placement review."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_01",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Own an eligible IKEA dresser and need a replacement wall anchor?",
+        "Check your model and request the free anchoring kit."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An adult woman wearing a red cardigan stands in the foreground with her arms crossed, holding a power drill. In the background, a young child sits on the floor playing with colorful wooden blocks near a white dresser and a lamp. White text overlay reads 'Anchoring furniture keeps homes safer'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "english",
+        "family",
+        "safety",
+        "instructional"
+      ]
+    },
+    {
+      "ad_id": "ad_05",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Anchoring furniture keeps homes safer",
+        "Make your home safer",
+        "Safer homes start here"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A woman stands next to a white chest of drawers that is tilting forward precariously with multiple drawers pulled out, holding objects like a stuffed toy. The woman is gesturing toward the tipping furniture with her hand.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white furniture",
+        "safety",
+        "home improvement",
+        "English",
+        "person"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 50,
+      "available_for_test_usd": 98,
+      "fits_budget": true,
+      "budget_margin_usd": 48,
+      "fits_capacity": true,
+      "delivery_days": 1,
+      "result_date": "2026-01-31",
+      "fits_deadline": false
+    }
+  ],
+  "output": {
+    "case_id": "case_88",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 98,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_88",
+        "detail": "The test feasibility analysis indicates that while the estimated cost of $50 fits within the available unallocated budget of $98, it does not fit the deadline (fits_deadline: false for January 31 result deadline)."
+      },
+      {
+        "source_id": "scope_289",
+        "detail": "Eligible scope (New York City, facebook_feed); cap 99"
+      },
+      {
+        "source_id": "scope_290",
+        "detail": "Eligible scope (Chicago, facebook_feed); cap 68"
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Candidate ad variant in scope_289"
+      },
+      {
+        "source_id": "delivery_753",
+        "detail": "Delivery for ad_01 in scope_289 ($91 spend)"
+      },
+      {
+        "source_id": "outcome-report_1505",
+        "detail": "Qualifying outcome snapshot for ad_01"
+      },
+      {
+        "source_id": "secondary-report_822",
+        "detail": "Secondary metric snapshot for ad_01"
+      },
+      {
+        "source_id": "ad-limit_13",
+        "detail": "Active ad limit for ad_01 in scope_289"
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Candidate ad variant in scope_290"
+      },
+      {
+        "source_id": "delivery_754",
+        "detail": "Delivery for ad_05 in scope_290 ($91 spend)"
+      },
+      {
+        "source_id": "outcome-report_1507",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_823",
+        "detail": "Secondary metric snapshot for ad_05"
+      },
+      {
+        "source_id": "delivery_755",
+        "detail": "Delivery for ad_05 in scope_289 ($91 spend)"
+      },
+      {
+        "source_id": "outcome-report_1509",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_824",
+        "detail": "Secondary metric snapshot for ad_05"
+      }
+    ],
+    "rationale": "Bookings in New York City and Chicago are approved using the signed quote. However, the balance cannot buy the model-check opening test in New York City because the test cannot meet the January 31 result deadline, despite fitting the available budget of $98."
+  }
+}

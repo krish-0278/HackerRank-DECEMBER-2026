@@ -1,0 +1,152 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "decision_deadline": "2026-07-28",
+  "retrieved_scope_ids": [
+    "scope_387",
+    "scope_388"
+  ],
+  "eligible_scope_ids": [
+    "scope_387"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_141",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 750
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "ad_copy",
+        "proposed_change": "Maintain current copy emphasizing choice of Da Hong Pao oolong or matcha at participating CHAGEE shops.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_141",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-07-26, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_387",
+        "detail": "Eligible scope (Los Angeles, facebook_feed); cap 135"
+      },
+      {
+        "source_id": "scope_388",
+        "detail": "Ineligible scope (Orange County, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad variant ad_102 failed the secondary limit with a 9% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "delivery_903",
+        "detail": "Delivery for ad_102 in scope_387 ($898.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_1835",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_972",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad variant ad_101 has a confirmed cost per outcome of $5.62 and a 6% paid pickup cancellation rate."
+      },
+      {
+        "source_id": "delivery_904",
+        "detail": "Delivery for ad_101 in scope_387 ($898.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_1837",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_973",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "delivery_905",
+        "detail": "Ineligible scope delivery (ad_102 in scope_388, count=270)"
+      }
+    ],
+    "rationale": "Ad variant ad_101 successfully meets the secondary rule with a 6% cancellation rate and a cost per outcome of $5.62. Ad_102 is ineligible due to a 9% cancellation rate exceeding the 8% cap."
+  }
+}

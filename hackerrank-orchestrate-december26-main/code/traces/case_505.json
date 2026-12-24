@@ -1,0 +1,208 @@
+{
+  "case_id": "case_505",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "decision_deadline": "2026-07-18",
+  "retrieved_scope_ids": [
+    "scope_975",
+    "scope_976"
+  ],
+  "eligible_scope_ids": [
+    "scope_975",
+    "scope_976"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_975",
+        "limit_id": "ad-limit_397",
+        "requirement_summary": "Placement approval for this variant and segment."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_505",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 255
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 435
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "spend_usd": 623.7,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 604
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "copy",
+        "proposed_change": "Scale ad_117 in California.",
+        "reason": "Ad_117 achieved the lowest cost_per_outcome of 3.62 USD while remaining well within the return rate limit.",
+        "source_id": "outcome-report_3781"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_505",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-07-15, secondary eligible_soundgear_clips_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_975",
+        "detail": "Eligible scope (California, instagram_stories); cap 75"
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Eligible scope (Florida, instagram_stories); cap 35"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Candidate ad variant in scope_975"
+      },
+      {
+        "source_id": "delivery_1800",
+        "detail": "Delivery for ad_118 in scope_975 ($587.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_3781",
+        "detail": "Ad_117 in California shows a 3.62 USD CPO and 7.59% return rate, outperforming ad_118 in the same region."
+      },
+      {
+        "source_id": "secondary-report_1869",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "ad-limit_396",
+        "detail": "Active ad limit for ad_118 in scope_975"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_975"
+      },
+      {
+        "source_id": "delivery_1801",
+        "detail": "Delivery for ad_117 in scope_975 ($587.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_3783",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_1870",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad-limit_397",
+        "detail": "Active ad limit for ad_117 in scope_975"
+      },
+      {
+        "source_id": "delivery_1802",
+        "detail": "Delivery for ad_118 in scope_976 ($623.7 spend)"
+      },
+      {
+        "source_id": "outcome-report_3785",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_1871",
+        "detail": "Secondary metric snapshot for ad_118"
+      }
+    ],
+    "rationale": "Ad_117 is the most efficient creative for Soundgear Clips, providing a 3.62 USD CPO in California. We recommend allocating the remaining budget to this variant to maximize fulfilled orders within the return window."
+  }
+}

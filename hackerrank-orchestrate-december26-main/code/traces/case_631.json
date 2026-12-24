@@ -1,0 +1,269 @@
+{
+  "case_id": "case_631",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "decision_deadline": "2026-10-18",
+  "retrieved_scope_ids": [
+    "scope_1451",
+    "scope_1452"
+  ],
+  "eligible_scope_ids": [
+    "scope_1451",
+    "scope_1452"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_97",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Looking for early-access drops?",
+        "Check what’s available in the PUMA app",
+        "before placing your first order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A still image featuring two models posing in a retro-styled room with beige walls. A male model sits on a speaker box wearing a dark patterned tracksuit with orange stripes and red and white sneakers, alongside a cap and an orange t-shirt. A female model stands behind him wearing a long red plaid skirt, a dark patterned top, and a headband. The room contains a wooden table, a boombox, framed posters on the wall, a small fan on a rolling cart, and the white PUMA logo in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "PUMA logo",
+        "app download",
+        "fashion",
+        "retro aesthetic",
+        "apparel",
+        "footwear",
+        "en"
+      ]
+    },
+    {
+      "ad_id": "ad_98",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping PUMA on your phone?",
+        "Open the app to browse what’s available",
+        "place your first app order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A woman wearing a black and white PUMA track jacket leans against a white block in a studio lit with pink and purple tones. She is holding a smartphone in her hand. The PUMA logo is visible in white in the upper right corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app install",
+        "PUMA logo",
+        "smartphone",
+        "track jacket",
+        "purple lighting",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_99",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shop the PUMA App for exclusive drops, offers, and more.",
+        "It's Better On The App"
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A still image featuring a person wearing a black and white PUMA track jacket with a white t-shirt underneath, holding a smartphone. The setting is a brightly lit studio with purple and white background lighting. The PUMA leaping cat logo is visible in the top right corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app promotion",
+        "puma brand",
+        "track jacket",
+        "smartphone",
+        "studio setting",
+        "purple lighting",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_631",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 234
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 444
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "spend_usd": 642.6,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 60,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "copy_order",
+        "proposed_change": "Move the 'before placing your first order' cue to the start of the ad copy.",
+        "reason": "This addresses the hypothesis that moving the first-order cue earlier reduces low-intent installs.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_631",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-14, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1451",
+        "detail": "Colorado (ad_97) has a $5.36 CPO and 7.69% uninstall rate."
+      },
+      {
+        "source_id": "scope_1452",
+        "detail": "Texas (ad_98) has an $8.24 CPO and 6.76% uninstall rate."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_1451"
+      },
+      {
+        "source_id": "delivery_2465",
+        "detail": "Delivery for ad_97 in scope_1451 ($642.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_5166",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_2476",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad-limit_622",
+        "detail": "Active ad limit for ad_97 in scope_1451"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Candidate ad variant in scope_1452"
+      },
+      {
+        "source_id": "delivery_2466",
+        "detail": "Delivery for ad_98 in scope_1452 ($642.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_5168",
+        "detail": "Qualifying outcome snapshot for ad_98"
+      },
+      {
+        "source_id": "secondary-report_2477",
+        "detail": "Secondary metric snapshot for ad_98"
+      },
+      {
+        "source_id": "ad-limit_623",
+        "detail": "Active ad limit for ad_98 in scope_1452"
+      },
+      {
+        "source_id": "ad_99",
+        "detail": "Candidate ad variant in scope_1451"
+      },
+      {
+        "source_id": "delivery_2467",
+        "detail": "Delivery for ad_99 in scope_1451 ($642.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_5170",
+        "detail": "Qualifying outcome snapshot for ad_99"
+      },
+      {
+        "source_id": "secondary-report_2478",
+        "detail": "Secondary metric snapshot for ad_99"
+      }
+    ],
+    "rationale": "We recommend maintaining the current $80 allocation for Colorado (ad_97) and $50 for Texas (ad_98) to optimize for the lower CPO in Colorado. The proposed creative comparison should not impact today's spend until the test is officially approved. This strategy keeps both markets within the 10% seven-day uninstall rate limit."
+  }
+}

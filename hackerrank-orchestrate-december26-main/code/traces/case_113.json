@@ -1,0 +1,247 @@
+{
+  "case_id": "case_113",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "decision_deadline": "2026-04-10",
+  "retrieved_scope_ids": [
+    "scope_311",
+    "scope_312"
+  ],
+  "eligible_scope_ids": [
+    "scope_311",
+    "scope_312"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "text-only A/B test for the workspace prompt",
+        "arm_media_cost_usd": 24,
+        "setup_fee_usd": 0,
+        "slot_start_date": null,
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_311",
+        "limit_id": "ad-limit_46",
+        "requirement_summary": "Signed placement clearance for the current rollout."
+      },
+      {
+        "scope_id": "scope_311",
+        "limit_id": "ad-limit_45",
+        "requirement_summary": "Provisional clearance before the placement review."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 48,
+      "available_for_test_usd": 65,
+      "fits_budget": true,
+      "budget_margin_usd": 17
+    }
+  ],
+  "output": {
+    "case_id": "case_113",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "allocation_usd": 45
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Update copy to emphasize instant calendar scheduling and open preview features to improve dual-channel engagement.",
+        "reference": "ad_58",
+        "reason": "Grounded in variant ad_58 metrics showing valid two-channel publication performance.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_58",
+          "ad_61"
+        ],
+        "varied": [
+          "workspace prompt text and preview instructions"
+        ],
+        "held_fixed": [
+          "region and budget cap"
+        ],
+        "decision_rule": "Switch to the variant yielding lower cost per outcome while maintaining two_channel_publication_failure_rate <= 12%.",
+        "estimated_cost_usd": 48,
+        "available_for_test_usd": 65,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_113",
+        "detail": "Budget is $174 with $65 unallocated, supporting the proposed test cost of $48."
+      },
+      {
+        "source_id": "scope_311",
+        "detail": "Eligible scope (US Eastern, workspace_prompt); cap 101"
+      },
+      {
+        "source_id": "scope_312",
+        "detail": "Eligible scope (US Pacific, workspace_prompt); cap 64"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Candidate ad variant in scope_311"
+      },
+      {
+        "source_id": "delivery_786",
+        "detail": "Delivery for ad_58 in scope_311 ($109 spend)"
+      },
+      {
+        "source_id": "outcome-report_1571",
+        "detail": "Qualifying outcome snapshot for ad_58"
+      },
+      {
+        "source_id": "secondary-report_855",
+        "detail": "Secondary metric snapshot for ad_58"
+      },
+      {
+        "source_id": "ad-limit_46",
+        "detail": "Active ad limit for ad_58 in scope_311"
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Candidate ad variant in scope_312"
+      },
+      {
+        "source_id": "delivery_787",
+        "detail": "Delivery for ad_61 in scope_312 ($109 spend)"
+      },
+      {
+        "source_id": "outcome-report_1573",
+        "detail": "Qualifying outcome snapshot for ad_61"
+      },
+      {
+        "source_id": "secondary-report_856",
+        "detail": "Secondary metric snapshot for ad_61"
+      },
+      {
+        "source_id": "delivery_788",
+        "detail": "Delivery for ad_61 in scope_311 ($109 spend)"
+      },
+      {
+        "source_id": "outcome-report_1575",
+        "detail": "Qualifying outcome snapshot for ad_61"
+      },
+      {
+        "source_id": "secondary-report_857",
+        "detail": "Secondary metric snapshot for ad_61"
+      }
+    ],
+    "rationale": "The unallocated balance of $65 fully supports the proposed text-only A/B test estimated at $48, satisfying the $24 minimum per arm requirement. The budget and review timeline provide adequate support for the test in US Eastern."
+  }
+}

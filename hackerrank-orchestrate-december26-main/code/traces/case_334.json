@@ -1,0 +1,216 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "decision_deadline": "2026-12-12",
+  "retrieved_scope_ids": [
+    "scope_850",
+    "scope_851"
+  ],
+  "eligible_scope_ids": [
+    "scope_850",
+    "scope_851"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_23",
+        "scope_id": "scope_850",
+        "quote_usd": 67,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_21",
+        "scope_id": "scope_850",
+        "quote_usd": 67,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_334",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 988
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "spend_usd": 1189.5,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 637
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "ad_copy",
+        "proposed_change": "Maintain proven copy for free-gift claims across approved regions",
+        "reference": "delivery_1616",
+        "reason": "Delivers confirmed free-gift claims efficiently in Greater London with ad_23.",
+        "source_id": "delivery_1616"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_334",
+        "detail": "ad_23 achieved a cost per outcome of $6.15 in Greater London (scope_850) and $18.30 in West Midlands (scope_851)."
+      },
+      {
+        "source_id": "scope_850",
+        "detail": "Eligible scope (Greater London, instagram_reels); cap 67"
+      },
+      {
+        "source_id": "scope_851",
+        "detail": "Eligible scope (West Midlands, instagram_reels); cap 35"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Candidate ad variant in scope_850"
+      },
+      {
+        "source_id": "delivery_1616",
+        "detail": "Delivery for ad_21 in scope_850 ($1119.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_3399",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_1685",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad-limit_280",
+        "detail": "Active ad limit for ad_21 in scope_850"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Candidate ad variant in scope_850"
+      },
+      {
+        "source_id": "delivery_1617",
+        "detail": "Delivery for ad_23 in scope_850 ($1119.43 spend)"
+      },
+      {
+        "source_id": "outcome-report_3401",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1686",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "ad-limit_281",
+        "detail": "Active ad limit for ad_23 in scope_850"
+      },
+      {
+        "source_id": "delivery_1618",
+        "detail": "Delivery for ad_23 in scope_851 ($1189.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_3403",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_1687",
+        "detail": "Secondary metric snapshot for ad_23"
+      }
+    ],
+    "rationale": "Fund ad_23 in Greater London (scope_850) with its lower cost per outcome of $6.15 compared to ad_21 ($10.76), and continue funding scope_851 in West Midlands where delivery results support it. With deterministic allocations of $67 and $35, $33 remains unallocated from the $135 budget."
+  }
+}

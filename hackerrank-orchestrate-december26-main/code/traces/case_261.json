@@ -1,0 +1,216 @@
+{
+  "case_id": "case_261",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "decision_deadline": "2026-01-31",
+  "retrieved_scope_ids": [
+    "scope_804",
+    "scope_805"
+  ],
+  "eligible_scope_ids": [
+    "scope_804",
+    "scope_805"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_05",
+        "scope_id": "scope_804",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_01",
+        "scope_id": "scope_804",
+        "quote_usd": 60,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_261",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 740
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "spend_usd": 348.9,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 565
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "element": "allocation",
+        "proposed_change": "Fund ad_05 across approved markets including scope_804 and scope_805 based on favorable delivery results.",
+        "reference": "ad_05",
+        "reason": "ad_05 delivered superior performance with a cost per outcome of 3.13 USD in scope_804 and 5.82 USD in scope_805.",
+        "source_id": "case_261"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_261",
+        "detail": "ad_05 achieved a confirmed cost per outcome of 3.13 USD in scope_804 and 5.82 USD in scope_805, meeting the kit eligibility rejection rate limit."
+      },
+      {
+        "source_id": "scope_804",
+        "detail": "Eligible scope (New York City, google_display); cap 60"
+      },
+      {
+        "source_id": "scope_805",
+        "detail": "Eligible scope (Chicago, google_display); cap 35"
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Candidate ad variant in scope_804"
+      },
+      {
+        "source_id": "delivery_1551",
+        "detail": "Delivery for ad_01 in scope_804 ($328.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_3262",
+        "detail": "Qualifying outcome snapshot for ad_01"
+      },
+      {
+        "source_id": "secondary-report_1620",
+        "detail": "Secondary metric snapshot for ad_01"
+      },
+      {
+        "source_id": "ad-limit_234",
+        "detail": "Active ad limit for ad_01 in scope_804"
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Candidate ad variant in scope_804"
+      },
+      {
+        "source_id": "delivery_1552",
+        "detail": "Delivery for ad_05 in scope_804 ($328.35 spend)"
+      },
+      {
+        "source_id": "outcome-report_3264",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_1621",
+        "detail": "Secondary metric snapshot for ad_05"
+      },
+      {
+        "source_id": "ad-limit_235",
+        "detail": "Active ad limit for ad_05 in scope_804"
+      },
+      {
+        "source_id": "delivery_1553",
+        "detail": "Delivery for ad_05 in scope_805 ($348.9 spend)"
+      },
+      {
+        "source_id": "outcome-report_3266",
+        "detail": "Qualifying outcome snapshot for ad_05"
+      },
+      {
+        "source_id": "secondary-report_1622",
+        "detail": "Secondary metric snapshot for ad_05"
+      }
+    ],
+    "rationale": "We fund ad_05 across scope_804 and scope_805 using available budget room, as it achieved strong verified outcomes with low rejection rates. Variant ad_05 outperformed ad_01 in New York City with a lower cost per outcome of 3.13 USD."
+  }
+}

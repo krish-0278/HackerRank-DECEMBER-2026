@@ -1,0 +1,316 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "decision_deadline": "2026-10-26",
+  "retrieved_scope_ids": [
+    "scope_1333",
+    "scope_1334"
+  ],
+  "eligible_scope_ids": [
+    "scope_1333"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1333",
+        "limit_id": "ad-limit_850",
+        "requirement_summary": "The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "scope_id": "scope_1333",
+        "limit_id": "ad-limit_849",
+        "requirement_summary": "The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "scope_id": "scope_1333",
+        "limit_id": "ad-limit_847",
+        "requirement_summary": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only."
+      },
+      {
+        "scope_id": "scope_1333",
+        "limit_id": "ad-limit_845",
+        "requirement_summary": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_204",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An animated video with a blue background showing text overlays, geometric circles merging, a cursor clicking through a Stripe UI to create a payment link, and a chat interface showing a shared Stripe link.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white text saying 'Now that you' and abstract line graphics."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text changes to 'Now that you can build faster' with circle animations."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Concentric circle animations continuing under the text 'Now that you can build faster'."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Circles condensing into a small target with a dot in the center."
+        },
+        {
+          "timestamp": "00:04.8",
+          "description": "Text updates to 'Launch sooner with Stripe' with a dot bouncing on a line."
+        },
+        {
+          "timestamp": "00:09.1",
+          "description": "Transition to a light interface showing a menu with Invoice, Subscription, and Payment link options."
+        },
+        {
+          "timestamp": "00:13.5",
+          "description": "UI screen showing product configuration with a product named Lora.app priced at $15.00 USD."
+        },
+        {
+          "timestamp": "00:17.8",
+          "description": "Chat interface showing messages 'do we have a link to share?' and 'here it is!' with a Stripe buy link preview."
+        }
+      ],
+      "detected_attributes": [
+        "en",
+        "video",
+        "UI animation",
+        "Stripe Payment Link"
+      ]
+    },
+    {
+      "ad_id": "ad_205",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+      ],
+      "cta": "Sign Up",
+      "visual_summary": "A man wearing a black shirt, glasses, and a dark cap is speaking to the camera. The video transitions to show Stripe dashboard and checkout UI screens including product creation, payment link settings, and payment methods like card, WeChat, and Alipay.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Host speaking to the camera with caption 'TESTING'."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Host speaking to camera with caption 'TESTING'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Host speaking to camera with caption 'SYSTEMS'."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Host speaking to camera with caption 'BUSINESS'."
+        },
+        {
+          "timestamp": "00:08.2",
+          "description": "Stripe dashboard screen showing 'Add a product' configuration above host."
+        },
+        {
+          "timestamp": "00:15.9",
+          "description": "Stripe buy button configuration and preview screen above host."
+        },
+        {
+          "timestamp": "00:21.2",
+          "description": "Stripe checkout payment form screen showing card and alternative payment methods."
+        },
+        {
+          "timestamp": "00:21.8",
+          "description": "Stripe checkout payment form zoomed in with caption 'WHATEVER'."
+        }
+      ],
+      "detected_attributes": [
+        "language: en",
+        "opening_shot: person speaking to camera",
+        "ui_element: Stripe dashboard and checkout page"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_536",
+    "allocations_json": [],
+    "unallocated_budget_usd": 140,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "CTA",
+        "proposed_change": "Test 'Learn More' CTA against the current 'Sign Up' to see if it improves conversion efficiency.",
+        "reason": "Ad_205 outperformed ad_204 in cost per outcome ($7.87 vs $10.65) while maintaining a 0% misrouting rate.",
+        "source_id": "ab-test_536"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_536",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA and video presentation"
+        ],
+        "held_fixed": [
+          "Audience, placement, delivery dates, offer, and destination"
+        ],
+        "finding": "Ad_205 (arm_02) achieved a lower CPO of $7.87 compared to ad_204 (arm_01) at $10.65, both with 0% misrouting."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_536",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-10-23, secondary live_mode_misrouting_rate <= 2%"
+      },
+      {
+        "source_id": "scope_1333",
+        "detail": "Eligible scope (US Eastern, linkedin_feed); cap 140"
+      },
+      {
+        "source_id": "scope_1334",
+        "detail": "Ineligible scope (US Pacific, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_205",
+        "detail": "Candidate ad variant in scope_1333"
+      },
+      {
+        "source_id": "delivery_2309",
+        "detail": "Delivery for ad_205 in scope_1333 ($362.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_5244",
+        "detail": "Qualifying outcome snapshot for ad_205"
+      },
+      {
+        "source_id": "secondary-report_2326",
+        "detail": "Secondary metric snapshot for ad_205"
+      },
+      {
+        "source_id": "ad-limit_849",
+        "detail": "Active ad limit for ad_205 in scope_1333"
+      },
+      {
+        "source_id": "ad_204",
+        "detail": "Candidate ad variant in scope_1333"
+      },
+      {
+        "source_id": "delivery_2310",
+        "detail": "Delivery for ad_204 in scope_1333 ($362.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_5245",
+        "detail": "Qualifying outcome snapshot for ad_204"
+      },
+      {
+        "source_id": "secondary-report_2327",
+        "detail": "Secondary metric snapshot for ad_204"
+      },
+      {
+        "source_id": "ad-limit_850",
+        "detail": "Active ad limit for ad_204 in scope_1333"
+      },
+      {
+        "source_id": "delivery_2311",
+        "detail": "Ineligible scope delivery (ad_178 in scope_1334, count=72)"
+      },
+      {
+        "source_id": "ab-test_536",
+        "detail": "Ad_205 delivered 46 outcomes at $7.87 CPO, outperforming ad_204."
+      },
+      {
+        "source_id": "video-segment_588",
+        "detail": "Segment 21000-22547ms: 6520->5150 playbacks, 15 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_589",
+        "detail": "Segment 22547-24433ms: 5150->4042 playbacks, 26 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_590",
+        "detail": "Segment 24433-25800ms: 4042->3586 playbacks, 21 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_585",
+        "detail": "Segment 20700-21915ms: 5434->4292 playbacks, 15 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_586",
+        "detail": "Segment 21915-23397ms: 4292->3369 playbacks, 26 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_587",
+        "detail": "Segment 23397-24500ms: 3369->2988 playbacks, 20 CTA clicks"
+      }
+    ],
+    "rationale": "Ad_205 is the superior creative, delivering a $7.87 CPO compared to $10.65 for ad_204. We recommend rolling out ad_205 and testing the CTA to further optimize performance."
+  }
+}

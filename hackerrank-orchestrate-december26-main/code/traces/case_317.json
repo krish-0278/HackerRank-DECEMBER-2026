@@ -1,0 +1,222 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "decision_deadline": "2026-03-18",
+  "retrieved_scope_ids": [
+    "scope_148",
+    "scope_149"
+  ],
+  "eligible_scope_ids": [
+    "scope_148"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_151",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check all four devices before you start switching your household.",
+        "Bring four eligible phones",
+        "AT&T unlimited plan",
+        "Shop Now"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A vertical image with a solid blue background. At the top is the AT&T logo in white. Large white and blue text reads 'Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines'. Fine print at the bottom reads 'AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply.' At the bottom, four hands hold up four different colored smartphones (yellow, white, orange, and light blue/mint).",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue background",
+        "four phones",
+        "AT&T branding",
+        "unlimited plan offer",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_28",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Bring four eligible phones",
+        "AT&T unlimited plan",
+        "Review the terms before transferring your numbers"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "Solid blue background with white AT&T logo and white/blue text overlays stating 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'. Four hands hold four different colored smartphones (yellow, white, teal, orange) in the lower half of the image.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue background",
+        "four smartphones",
+        "AT&T logo",
+        "pricing text",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_317",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 280
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 504
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "Caption opening line",
+        "proposed_change": "Add the qualifying check line 'Check all four devices before you start switching your household.' to the top of the ad copy.",
+        "reference": "ab-test_317",
+        "reason": "Improves CPO from $9.15 to $4.40 while maintaining an acceptable number transfer failure rate.",
+        "source_id": "ab-test_317"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Control caption opening with 'Bring four eligible phones...'",
+          "Treatment caption opening with 'Check all four devices before you start switching your household.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_28) achieved 52 outcomes at $9.15 CPO with 8.57% transfer failure; arm_02 (ad_151) achieved 108 outcomes at $4.40 CPO with 8.73% transfer failure, passing the <= 10% secondary rule."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_317",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-03-14, secondary number_transfer_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible scope (Dallas–Fort Worth, instagram_feed); cap 145"
+      },
+      {
+        "source_id": "scope_149",
+        "detail": "Ineligible scope (Houston, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Candidate ad variant in scope_148"
+      },
+      {
+        "source_id": "delivery_555",
+        "detail": "Delivery for ad_28 in scope_148 ($475.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_1166",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_645",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Candidate ad variant in scope_148"
+      },
+      {
+        "source_id": "delivery_556",
+        "detail": "Delivery for ad_151 in scope_148 ($475.56 spend)"
+      },
+      {
+        "source_id": "outcome-report_1168",
+        "detail": "Qualifying outcome snapshot for ad_151"
+      },
+      {
+        "source_id": "secondary-report_646",
+        "detail": "Secondary metric snapshot for ad_151"
+      },
+      {
+        "source_id": "delivery_557",
+        "detail": "Ineligible scope delivery (ad_29 in scope_149, count=128)"
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "Adding the prefix line 'Check all four devices before you start switching your household.' reduced cost per outcome from $9.15 to $4.40 in Dallas–Fort Worth."
+      }
+    ],
+    "rationale": "We can claim a substantial improvement in household acquisition cost, reducing the cost per outcome from $9.15 (ad_28) down to $4.40 (ad_151) by adding an introductory qualifying prompt to the caption. This winning creative edit can be repeated in other regional markets targeting four-line family plan switches while keeping the transfer failure rate safely under the 10% limit."
+  }
+}

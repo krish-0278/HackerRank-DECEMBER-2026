@@ -1,0 +1,193 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "decision_deadline": "2026-09-21",
+  "retrieved_scope_ids": [
+    "scope_1231",
+    "scope_1232",
+    "scope_1233"
+  ],
+  "eligible_scope_ids": [
+    "scope_1232"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_63",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Want to see how Battle Royale works?",
+        "Eligible adults can open the DraftKings fantasy app and explore the format."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A dark vertical still ad featuring a scale-patterned background in black and metallic tones. An orange banner at the top reads \"INTRODUCING\". In the center, bold white text with an orange crown logo and brackets reads \"BATTLE ROYALE\". At the bottom left, standard gambling helpline disclosure text is visible, alongside DraftKings and NFL partner logos on the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "fantasy app",
+        "sports betting",
+        "dark background",
+        "crown logo",
+        "text overlay",
+        "gambling disclosure"
+      ]
+    },
+    {
+      "ad_id": "ad_64",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to the DraftKings fantasy app?",
+        "Eligible adults can download it and see what the first session looks like."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A dark background featuring a football field graphic. Text overlays state 'THIS PLAYER WON $50,000 WITH ONE $3 LINEUP', 'Could your lineup be next?', and 'Play for BIG weekly prizes.'. A smartphone displaying the DraftKings app interface is visible on the right, accompanied by a circular badge saying 'WINNING LINEUP!'. Legal disclaimers appear at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "fantasy app",
+        "football",
+        "NFL",
+        "app interface",
+        "text overlay",
+        "gambling disclaimer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_306",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_306",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-09-19, secondary install_eligibility_rejection_rate <= 5%"
+      },
+      {
+        "source_id": "scope_1232",
+        "detail": "Eligible scope (designated area A, facebook_feed); cap 140"
+      },
+      {
+        "source_id": "scope_1231",
+        "detail": "Ineligible scope (designated area A, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1233",
+        "detail": "Ineligible scope (designated area B, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Candidate ad variant in scope_1232"
+      },
+      {
+        "source_id": "delivery_2169",
+        "detail": "Delivery for ad_63 in scope_1232 ($1292.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_4556",
+        "detail": "Qualifying outcome snapshot for ad_63"
+      },
+      {
+        "source_id": "secondary-report_2209",
+        "detail": "Secondary metric snapshot for ad_63"
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Candidate ad variant in scope_1232"
+      },
+      {
+        "source_id": "delivery_2170",
+        "detail": "Delivery for ad_64 in scope_1232 ($1292.2 spend)"
+      },
+      {
+        "source_id": "outcome-report_4558",
+        "detail": "Qualifying outcome snapshot for ad_64"
+      },
+      {
+        "source_id": "secondary-report_2210",
+        "detail": "Secondary metric snapshot for ad_64"
+      },
+      {
+        "source_id": "delivery_2171",
+        "detail": "Ineligible scope delivery (ad_64 in scope_1233, count=406)"
+      },
+      {
+        "source_id": "delivery_2172",
+        "detail": "Reference extract delivery_2172 provides the latest metrics for evaluation."
+      }
+    ],
+    "rationale": "Using delivery_2172 as the reference extract, ad_63 achieves a confirmed cost per outcome of $4.86 with an install eligibility rejection rate of 2.56%, satisfying the secondary rule limit of <= 5%. Allocation is fully spent on ad_63 at $140."
+  }
+}

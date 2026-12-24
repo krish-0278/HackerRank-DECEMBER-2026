@@ -1,0 +1,223 @@
+{
+  "case_id": "case_492",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "decision_deadline": "2026-06-21",
+  "retrieved_scope_ids": [
+    "scope_966",
+    "scope_967"
+  ],
+  "eligible_scope_ids": [
+    "scope_966",
+    "scope_967"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_123",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Looking for the open-ear option?",
+        "Check availability for Bose Sport Open Earbuds in the Coastal Collection."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A two-panel split still image showing a person wearing blue Bose Sport Open Earbuds. The top panel features the person from the chest up wearing a blue jacket and green shirt, with the text overlay 'Flex a cool hue' and the Bose logo in the bottom right. The bottom panel provides a close-up of the ear wearing the blue open-ear bud, with the text overlay 'Sport Open Earbuds'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue earbuds",
+        "open-ear",
+        "coastal collection",
+        "bose",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_124",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "QuietComfort Headphones (2nd Gen)",
+        "Limited-edition Coastal Collection",
+        "Coastal",
+        "Limited-edition Collection",
+        "Soak up"
+      ],
+      "cta": "Check availability",
+      "visual_summary": "A video showcasing Bose audio products from the Coastal Collection against a blue background. The video features a stack of light blue and dark blue earbud cases alongside a light blue pair of over-ear headphones, text overlays such as 'COASTAL LIMITED-EDITION COLLECTION', a female model wearing the headphones while posing in a denim jacket, and a product close-up shot resting on denim fabric.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Product shot displaying stacked Bose earbud cases and over-ear headphones on a blue surface with the text 'COASTAL LIMITED-EDITION COLLECTION' at the bottom."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up product lineup shot from the collection."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Slight camera push-in on the product lineup."
+        },
+        {
+          "timestamp": "00:02.7",
+          "description": "Cut to a female model wearing the light blue Bose over-ear headphones and a denim jacket, adjusting her collar, with text 'Soak up' appearing."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Model continues posing in the denim jacket with headphones on."
+        },
+        {
+          "timestamp": "00:04.9",
+          "description": "Model poses dynamically with arms raised, wearing the headphones."
+        },
+        {
+          "timestamp": "00:07.1",
+          "description": "Close-up of the model looking at the camera with text 'QuietComfort Headphones (2nd Gen)' overlay."
+        },
+        {
+          "timestamp": "00:09.3",
+          "description": "Product shot of the light blue over-ear headphones placed on folded denim fabric."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: light blue and dark blue coastal collection",
+        "flavor: none",
+        "language: en",
+        "opening_shot: product lineup on blue background",
+        "ui_element: none"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_492",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_967"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_966"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 276,
+        "primary": {
+          "name": "net_value",
+          "value": 10648.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_967"
+        },
+        "spend_usd": 943.32,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "net_value",
+          "value": 7624.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 276
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_492",
+        "detail": "The total available budget for net contribution is $155, with $77 already allocated to ad_124."
+      },
+      {
+        "source_id": "scope_966",
+        "detail": "Eligible scope (New York, instagram_stories); cap 155"
+      },
+      {
+        "source_id": "scope_967",
+        "detail": "Eligible scope (Massachusetts, instagram_stories); cap 125"
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Candidate ad variant in scope_966"
+      },
+      {
+        "source_id": "delivery_1787",
+        "detail": "Delivery for ad_123 in scope_966 ($943.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_3754",
+        "detail": "Qualifying outcome snapshot for ad_123"
+      },
+      {
+        "source_id": "secondary-report_1856",
+        "detail": "Secondary metric snapshot for ad_123"
+      },
+      {
+        "source_id": "ad-limit_387",
+        "detail": "Ad variant ad_123 has a zero spend limit and zero remaining capacity, rendering it ineligible for additional spend."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Candidate ad variant in scope_967"
+      },
+      {
+        "source_id": "delivery_1788",
+        "detail": "Delivery for ad_124 in scope_967 ($943.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_3756",
+        "detail": "Qualifying outcome snapshot for ad_124"
+      },
+      {
+        "source_id": "secondary-report_1857",
+        "detail": "Secondary metric snapshot for ad_124"
+      },
+      {
+        "source_id": "ad-limit_389",
+        "detail": "Ad variant ad_124 has a remaining budget capacity of $48 based on the $125 scope cap and $77 current allocation."
+      }
+    ],
+    "rationale": "After accounting for the $77 already allocated to ad_124, there is $78 of unallocated budget remaining. However, ad_123 is ineligible due to a zero spend limit, and ad_124 is constrained by a scope cap of $125, leaving only $48 of additional capacity available for ad_124. Therefore, you can utilize $48 of the remaining budget for net contribution from retained Coastal Collection orders."
+  }
+}

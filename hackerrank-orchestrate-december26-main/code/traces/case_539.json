@@ -1,0 +1,212 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "decision_deadline": "2026-02-02",
+  "retrieved_scope_ids": [
+    "scope_127",
+    "scope_128"
+  ],
+  "eligible_scope_ids": [
+    "scope_127"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_01",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Own an eligible IKEA dresser and need a replacement wall anchor?",
+        "Check your model and request the free anchoring kit."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "An adult woman wearing a red cardigan stands in the foreground with her arms crossed, holding a power drill. In the background, a young child sits on the floor playing with colorful wooden blocks near a white dresser and a lamp. White text overlay reads 'Anchoring furniture keeps homes safer'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "english",
+        "family",
+        "safety",
+        "instructional"
+      ]
+    },
+    {
+      "ad_id": "ad_143",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your dresser model before requesting the free anchoring kit.",
+        "Own an eligible IKEA dresser and need a replacement wall anchor?",
+        "Check your model and request the free anchoring kit."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A woman stands in the foreground holding a power drill with her arms crossed, wearing a red cardigan and patterned shirt. Behind her, a young child plays with wooden blocks on the floor near a white dresser and a lit lamp. Text overlay reads 'Anchoring furniture keeps homes safer'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "safety",
+        "anchoring kit",
+        "drill",
+        "furniture",
+        "family",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_539",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 588
+        }
+      },
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 78,
+          "denominator": 708
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "Copy",
+        "proposed_change": "Retain the added opening line 'Check your dresser model before requesting the free anchoring kit.'",
+        "reason": "The addition of this line reduced CPO from $7.95 to $3.67.",
+        "source_id": "ab-test_539"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to ad copy"
+        ],
+        "held_fixed": [
+          "Audience, platform, placement, media asset, and CTA"
+        ],
+        "finding": "Ad_143 (arm_02) significantly improved CPO to $3.67 compared to $7.95 for the control (ad_01)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_539",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-01-30, secondary kit_eligibility_rejection_rate <= 12%"
+      },
+      {
+        "source_id": "scope_127",
+        "detail": "Eligible scope (New York City, instagram_feed); cap 120"
+      },
+      {
+        "source_id": "scope_128",
+        "detail": "Ineligible scope (Chicago, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Candidate ad variant in scope_127"
+      },
+      {
+        "source_id": "delivery_523",
+        "detail": "Delivery for ad_01 in scope_127 ($668.01 spend)"
+      },
+      {
+        "source_id": "outcome-report_1102",
+        "detail": "Qualifying outcome snapshot for ad_01"
+      },
+      {
+        "source_id": "secondary-report_612",
+        "detail": "Secondary metric snapshot for ad_01"
+      },
+      {
+        "source_id": "ad_143",
+        "detail": "Candidate ad variant in scope_127"
+      },
+      {
+        "source_id": "delivery_524",
+        "detail": "Delivery for ad_143 in scope_127 ($668.01 spend)"
+      },
+      {
+        "source_id": "outcome-report_1104",
+        "detail": "Qualifying outcome snapshot for ad_143"
+      },
+      {
+        "source_id": "secondary-report_613",
+        "detail": "Secondary metric snapshot for ad_143"
+      },
+      {
+        "source_id": "delivery_525",
+        "detail": "Ineligible scope delivery (ad_05 in scope_128, count=217)"
+      },
+      {
+        "source_id": "ab-test_539",
+        "detail": "The creative edit in ad_143 resulted in 182 outcomes at a $3.67 CPO."
+      }
+    ],
+    "rationale": "The creative edit in ad_143, which added a pre-request check instruction, successfully reduced the CPO by over 50%. This version should be scaled as it maintains a 11.02% rejection rate, meeting the 12% threshold."
+  }
+}

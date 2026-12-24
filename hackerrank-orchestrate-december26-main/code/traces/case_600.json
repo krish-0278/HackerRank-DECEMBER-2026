@@ -1,0 +1,282 @@
+{
+  "case_id": "case_600",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "decision_deadline": "2026-09-17",
+  "retrieved_scope_ids": [
+    "scope_1445",
+    "scope_1446"
+  ],
+  "eligible_scope_ids": [
+    "scope_1445",
+    "scope_1446"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_164",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Eligible adults can open the fantasy app to see the Battle Royale format.",
+        "Want to see how Battle Royale works?",
+        "Eligible adults can open the DraftKings fantasy app and explore the format."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A vertical still image featuring a dark background with overlapping scale-like patterns. At the top, an orange banner contains the text \"INTRODUCING\". In the center, large white stylized text reads \"BATTLE ROYALE\" with an orange crown icon above it and orange corner accents. At the bottom left, standard gambling problem helpline text and age/jurisdiction disclaimers are present. At the bottom right, the DraftKings logo with a crown and the NFL shield logo appear with the text \"Official Daily Fantasy Partner of the NFL\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app",
+        "fantasy sports",
+        "DraftKings logo",
+        "NFL partnership",
+        "orange and black color scheme",
+        "text overlay"
+      ]
+    },
+    {
+      "ad_id": "ad_63",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Want to see how Battle Royale works?",
+        "Eligible adults can open the DraftKings fantasy app and explore the format."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A dark vertical still ad featuring a scale-patterned background in black and metallic tones. An orange banner at the top reads \"INTRODUCING\". In the center, bold white text with an orange crown logo and brackets reads \"BATTLE ROYALE\". At the bottom left, standard gambling helpline disclosure text is visible, alongside DraftKings and NFL partner logos on the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "fantasy app",
+        "sports betting",
+        "dark background",
+        "crown logo",
+        "text overlay",
+        "gambling disclosure"
+      ]
+    },
+    {
+      "ad_id": "ad_64",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to the DraftKings fantasy app?",
+        "Eligible adults can download it and see what the first session looks like."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A dark background featuring a football field graphic. Text overlays state 'THIS PLAYER WON $50,000 WITH ONE $3 LINEUP', 'Could your lineup be next?', and 'Play for BIG weekly prizes.'. A smartphone displaying the DraftKings app interface is visible on the right, accompanied by a circular badge saying 'WINNING LINEUP!'. Legal disclaimers appear at the bottom.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "fantasy app",
+        "football",
+        "NFL",
+        "app interface",
+        "text overlay",
+        "gambling disclaimer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_600",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "allocation_usd": 50
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 749
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 429,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 9.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "copy",
+        "proposed_change": "Add a clear explanation of the first session experience to the existing copy.",
+        "reason": "The current test proposal aims to determine if explaining the first session more plainly improves verified opens.",
+        "source_id": "ad_63"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_63",
+          "ad_64"
+        ],
+        "varied": [
+          "copy_clarity"
+        ],
+        "held_fixed": [
+          "region",
+          "cta"
+        ],
+        "decision_rule": "If the proposed creative test shows a lower cost_per_outcome while maintaining an install_eligibility_rejection_rate <= 5%, it should be rolled out."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_600",
+        "detail": "cost_per_outcome budget $140, cutoff 2026-09-15, secondary install_eligibility_rejection_rate <= 5%"
+      },
+      {
+        "source_id": "scope_1445",
+        "detail": "Ad ad_63 has a cost_per_outcome of 3.03 USD and meets the rejection rate limit."
+      },
+      {
+        "source_id": "scope_1446",
+        "detail": "Ad ad_64 has a cost_per_outcome of 4.20 USD and meets the rejection rate limit."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Candidate ad variant in scope_1445"
+      },
+      {
+        "source_id": "delivery_2456",
+        "detail": "Delivery for ad_63 in scope_1445 ($983.58 spend)"
+      },
+      {
+        "source_id": "outcome-report_5148",
+        "detail": "Qualifying outcome snapshot for ad_63"
+      },
+      {
+        "source_id": "secondary-report_2467",
+        "detail": "Secondary metric snapshot for ad_63"
+      },
+      {
+        "source_id": "ad-limit_610",
+        "detail": "Active ad limit for ad_63 in scope_1445"
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Candidate ad variant in scope_1446"
+      },
+      {
+        "source_id": "delivery_2457",
+        "detail": "Delivery for ad_64 in scope_1446 ($983.58 spend)"
+      },
+      {
+        "source_id": "outcome-report_5150",
+        "detail": "Qualifying outcome snapshot for ad_64"
+      },
+      {
+        "source_id": "secondary-report_2468",
+        "detail": "Secondary metric snapshot for ad_64"
+      },
+      {
+        "source_id": "ad-limit_611",
+        "detail": "Active ad limit for ad_64 in scope_1446"
+      },
+      {
+        "source_id": "ad_164",
+        "detail": "Candidate ad variant in scope_1445"
+      },
+      {
+        "source_id": "delivery_2458",
+        "detail": "Delivery for ad_164 in scope_1445 ($983.58 spend)"
+      },
+      {
+        "source_id": "outcome-report_5152",
+        "detail": "Qualifying outcome snapshot for ad_164"
+      },
+      {
+        "source_id": "secondary-report_2469",
+        "detail": "Secondary metric snapshot for ad_164"
+      }
+    ],
+    "rationale": "The current budget of $140 is fully allocated to ad_63 ($50) and ad_64 ($80), leaving only $10 unallocated, which is insufficient for a full-scale test. The proposed creative comparison should not affect today's spend until the test is approved and additional budget is secured."
+  }
+}

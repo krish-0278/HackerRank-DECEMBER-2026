@@ -1,0 +1,153 @@
+{
+  "case_id": "case_551",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "decision_deadline": "2026-10-13",
+  "retrieved_scope_ids": [
+    "scope_613",
+    "scope_614"
+  ],
+  "eligible_scope_ids": [
+    "scope_613"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_551",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 26,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 260
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "ad_copy",
+        "proposed_change": "Continue using ad_136 as the primary creative for the Northeast market.",
+        "reason": "Ad_136 is the only eligible creative that meets the secondary failure rate limit of 12%, whereas ad_135 failed with a 13% rate.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_551",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-10-10, secondary first_exercise_test_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_613",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 125"
+      },
+      {
+        "source_id": "scope_614",
+        "detail": "Ineligible scope (West Coast, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Candidate ad variant in scope_613"
+      },
+      {
+        "source_id": "delivery_1248",
+        "detail": "Delivery for ad_135 in scope_613 ($307.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_2618",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_1317",
+        "detail": "Ad_135 failed the secondary requirement with a 13% failure rate."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Candidate ad variant in scope_613"
+      },
+      {
+        "source_id": "delivery_1249",
+        "detail": "Delivery for ad_136 in scope_613 ($307.74 spend)"
+      },
+      {
+        "source_id": "outcome-report_2620",
+        "detail": "Qualifying outcome snapshot for ad_136"
+      },
+      {
+        "source_id": "secondary-report_1318",
+        "detail": "Ad_136 achieved a first_exercise_test_failure_rate of 10%, meeting the 12% requirement."
+      },
+      {
+        "source_id": "delivery_1250",
+        "detail": "Ineligible scope delivery (ad_135 in scope_614, count=84)"
+      }
+    ],
+    "rationale": "Ad_136 is the only viable option for the next $125 allocation because it is the only creative that meets the secondary rule of a 12% or lower failure rate. Ad_135 is ineligible due to its 13% failure rate."
+  }
+}

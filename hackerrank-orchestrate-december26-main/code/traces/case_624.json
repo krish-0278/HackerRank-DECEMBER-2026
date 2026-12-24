@@ -1,0 +1,150 @@
+{
+  "case_id": "case_624",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "decision_deadline": "2026-07-20",
+  "retrieved_scope_ids": [
+    "scope_1074",
+    "scope_1075",
+    "scope_1076"
+  ],
+  "eligible_scope_ids": [
+    "scope_1074"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_624",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1020
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_624",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-07-17, secondary eligible_soundgear_clips_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1074",
+        "detail": "Ad variant ad_117 demonstrates a cost_per_outcome of $5.88 and a return rate of 7.62%, both meeting the efficiency and quality thresholds."
+      },
+      {
+        "source_id": "scope_1075",
+        "detail": "Ineligible scope (California, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1076",
+        "detail": "Ineligible scope (Florida, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_1074"
+      },
+      {
+        "source_id": "delivery_1949",
+        "detail": "Delivery for ad_117 in scope_1074 ($1059.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_4097",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_2018",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Candidate ad variant in scope_1074"
+      },
+      {
+        "source_id": "delivery_1950",
+        "detail": "Delivery for ad_118 in scope_1074 ($1059.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_4099",
+        "detail": "Qualifying outcome snapshot for ad_118"
+      },
+      {
+        "source_id": "secondary-report_2019",
+        "detail": "Secondary metric snapshot for ad_118"
+      },
+      {
+        "source_id": "delivery_1954",
+        "detail": "Ineligible scope delivery (ad_118 in scope_1076, count=324)"
+      }
+    ],
+    "rationale": "Ad variant ad_117 is the most efficient option for the $150 spend, yielding a cost per outcome of $5.88 compared to $12.61 for ad_118. The return rate of 7.62% confirms it meets the quality threshold for retained Soundgear Clips orders."
+  }
+}

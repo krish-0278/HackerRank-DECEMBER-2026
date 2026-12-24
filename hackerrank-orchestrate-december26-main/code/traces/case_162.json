@@ -1,0 +1,206 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "decision_deadline": "2026-04-28",
+  "retrieved_scope_ids": [
+    "scope_1146",
+    "scope_1147"
+  ],
+  "eligible_scope_ids": [
+    "scope_1146"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1146",
+        "limit_id": "ad-limit_689",
+        "requirement_summary": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title."
+      },
+      {
+        "scope_id": "scope_1146",
+        "limit_id": "ad-limit_686",
+        "requirement_summary": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_75",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Could the Kangoo E-Tech electric work for your next route?",
+        "Get a closer line at the van before you book a test drive."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A white Renault Kangoo Van parked against a grey studio background. Text overlay at the top left reads \"RENAULT KANGOO VAN\". The Renault diamond logo watermark is visible at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "studio background",
+        "renault logo",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_76",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run a small fleet?",
+        "Book a Kangoo E-Tech electric test drive",
+        "with a participating Renault dealer",
+        "and see how it fits your workday."
+      ],
+      "cta": "Book Now",
+      "visual_summary": "A white Renault Kangoo E-Tech Electric van parked outdoors on a street next to a blue brick building and a green wall under a clear blue sky. Text overlay reads 'RENAULT KANGOO E-TECH ELECTRIC' in the top left, and the Renault diamond logo appears in white at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "Renault",
+        "automotive",
+        "fleet",
+        "test drive",
+        "English"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_162",
+    "allocations_json": [],
+    "unallocated_budget_usd": 155,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 273
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "caption_and_button",
+        "proposed_change": "Reserve ad_75 which retains the caption 'Could the Kangoo E-Tech electric work for your next route? Get a closer line at the van before you book a test drive.' and the CTA 'Learn More'.",
+        "reference": "ad_75",
+        "reason": "ad_75 meets the secondary rule with a 14% dealer no-show rate while matching the required Greater London consideration slot conditions.",
+        "source_id": "scope_1146"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_162",
+        "detail": "Renault client allocation reserves $155 for the Greater London consideration slot using the qualified unit."
+      },
+      {
+        "source_id": "scope_1146",
+        "detail": "Greater London candidate ad_75 achieved a confirmed CPO of $6.33 and a dealer no-show rate of 14% (42/300), satisfying the <= 18% limit."
+      },
+      {
+        "source_id": "scope_1147",
+        "detail": "Ineligible scope (West Midlands, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_1146"
+      },
+      {
+        "source_id": "delivery_2051",
+        "detail": "Delivery for ad_75 in scope_1146 ($455.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4310",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_2107",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad-limit_686",
+        "detail": "Active ad limit for ad_75 in scope_1146"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Candidate ad variant in scope_1146"
+      },
+      {
+        "source_id": "delivery_2052",
+        "detail": "Delivery for ad_76 in scope_1146 ($455.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4312",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_2108",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "ad-limit_689",
+        "detail": "Active ad limit for ad_76 in scope_1146"
+      },
+      {
+        "source_id": "delivery_2053",
+        "detail": "Ineligible scope delivery (ad_169 in scope_1147, count=108)"
+      }
+    ],
+    "rationale": "Unit ad_75 should be reserved for the Greater London consideration slot as it achieves a confirmed CPO of $6.33 and a compliant dealer no-show rate of 14%, meeting the secondary rule limit of <= 18%. The caption and button must retain their exact signed phrasing ('Could the Kangoo E-Tech electric work for your next route?' and 'Learn More') to honor destination conditions."
+  }
+}

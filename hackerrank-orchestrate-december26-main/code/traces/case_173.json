@@ -1,0 +1,150 @@
+{
+  "case_id": "case_173",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieved_scope_ids": [
+    "scope_735",
+    "scope_736",
+    "scope_737"
+  ],
+  "eligible_scope_ids": [
+    "scope_736"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_173",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 612
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 744
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_173",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-12-19, secondary stock_related_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_736",
+        "detail": "Scope scope_736 in Greater London delivered fulfilled featured multipack orders at $4.43 per outcome for ad_68 compared to $11.62 for ad_67."
+      },
+      {
+        "source_id": "scope_735",
+        "detail": "Ineligible scope (Greater London, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_737",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Candidate ad variant in scope_736"
+      },
+      {
+        "source_id": "delivery_1436",
+        "detail": "Delivery for ad_67 in scope_736 ($929.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_3023",
+        "detail": "Qualifying outcome snapshot for ad_67"
+      },
+      {
+        "source_id": "secondary-report_1505",
+        "detail": "Secondary metric snapshot for ad_67"
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Candidate ad variant in scope_736"
+      },
+      {
+        "source_id": "delivery_1437",
+        "detail": "Delivery for ad_68 in scope_736 ($929.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_3025",
+        "detail": "Qualifying outcome snapshot for ad_68"
+      },
+      {
+        "source_id": "secondary-report_1506",
+        "detail": "Secondary metric snapshot for ad_68"
+      },
+      {
+        "source_id": "delivery_1439",
+        "detail": "Ineligible scope delivery (ad_68 in scope_737, count=290)"
+      }
+    ],
+    "rationale": "The next spend should be backed by scope_736 using ad_68, which achieved the most efficient qualified delivery for fulfilled featured multipack orders at $4.43 per outcome. The ad variant breakdown matters most here, as ad_68 significantly outperforms ad_67 within the same scope while staying well within the stock-related cancellation rate limit."
+  }
+}

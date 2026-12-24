@@ -1,0 +1,281 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "decision_deadline": "2026-10-12",
+  "retrieved_scope_ids": [
+    "scope_246",
+    "scope_247"
+  ],
+  "eligible_scope_ids": [
+    "scope_246"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_135",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta": "Open the starter exercise",
+      "visual_summary": "Video featuring a presenter talking about code review workflows in front of a whiteboard with diagrams and framed art, later sitting behind an Apple laptop.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A man in an olive green sweater seated at a table."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the man speaking."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Continuation of the man speaking at the table."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Man talking with whiteboard and framed art visible in the background."
+        },
+        {
+          "timestamp": "00:05.1",
+          "description": "Cut to another man in a dark blue sweater speaking directly to the camera."
+        },
+        {
+          "timestamp": "00:09.8",
+          "description": "Man in the dark blue sweater speaking behind an Apple laptop."
+        },
+        {
+          "timestamp": "00:14.4",
+          "description": "Presenter gesturing while talking behind the laptop."
+        },
+        {
+          "timestamp": "00:19.1",
+          "description": "Close-up profile shot of the presenter speaking."
+        }
+      ],
+      "detected_attributes": [
+        "software development",
+        "coding agent",
+        "video ad",
+        "person speaking",
+        "apple laptop"
+      ]
+    },
+    {
+      "ad_id": "ad_186",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run the starter tests before submitting your first agent-change review.",
+        "Run one prompt across multiple models.",
+        "Pick the best output, then ship.",
+        "Review your agent’s work, faster.",
+        "Review demos, not diffs."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a dark sweater sitting at a wooden table with an Apple laptop in front of them, talking directly to the camera in an office setting with a blackboard and framed artwork on the wall.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A man in an olive green sweater sits at a wooden table in an office setting."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The man continues speaking and nodding slightly."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close up on the man in the olive sweater talking."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Slight angle shift of the man speaking."
+        },
+        {
+          "timestamp": "00:05.1",
+          "description": "Cut to a different man wearing a dark sweater with a white collar showing, speaking to the camera."
+        },
+        {
+          "timestamp": "00:09.8",
+          "description": "Camera angle broadens to show the man behind an Apple laptop on a wooden table, gesturing with his hands."
+        },
+        {
+          "timestamp": "00:14.4",
+          "description": "The man continues talking behind the laptop with framed art visible on the wall behind him."
+        },
+        {
+          "timestamp": "00:19.1",
+          "description": "Closer shot of the man in the dark sweater speaking intently."
+        }
+      ],
+      "detected_attributes": [
+        "video ad",
+        "talking head",
+        "apple laptop",
+        "office setting",
+        "software developer tool"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_503",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "element": "copy",
+        "proposed_change": "Retain the opening line 'Run the starter tests before submitting your first agent-change review.'",
+        "reason": "This addition correlates with the improved performance in the A/B test.",
+        "source_id": "ab-test_503"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_503",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line and CTA"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform, placement, media asset, offer, original body copy"
+        ],
+        "finding": "Arm_02 (ad_186) significantly outperformed arm_01, achieving a CPO of 3.12 USD versus 6.76 USD while maintaining a passing failure rate of 11.46%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_503",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-10-09, secondary first_exercise_test_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_246",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 125"
+      },
+      {
+        "source_id": "scope_247",
+        "detail": "Ineligible scope (West Coast, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Candidate ad variant in scope_246"
+      },
+      {
+        "source_id": "delivery_704",
+        "detail": "Delivery for ad_135 in scope_246 ($324.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_1464",
+        "detail": "Qualifying outcome snapshot for ad_135"
+      },
+      {
+        "source_id": "secondary-report_802",
+        "detail": "Secondary metric snapshot for ad_135"
+      },
+      {
+        "source_id": "ad_186",
+        "detail": "Candidate ad variant in scope_246"
+      },
+      {
+        "source_id": "delivery_705",
+        "detail": "Delivery for ad_186 in scope_246 ($324.68 spend)"
+      },
+      {
+        "source_id": "outcome-report_1466",
+        "detail": "Qualifying outcome snapshot for ad_186"
+      },
+      {
+        "source_id": "secondary-report_803",
+        "detail": "Secondary metric snapshot for ad_186"
+      },
+      {
+        "source_id": "delivery_706",
+        "detail": "Ineligible scope delivery (ad_136 in scope_247, count=124)"
+      },
+      {
+        "source_id": "ab-test_503",
+        "detail": "The addition of the starter test instruction and the 'Learn More' CTA in ad_186 resulted in a 53.8% reduction in cost_per_outcome."
+      }
+    ],
+    "rationale": "The A/B test confirms that ad_186 is the superior creative, delivering outcomes at 3.12 USD. We recommend scaling this version as it successfully meets the secondary failure rate limit of 12%."
+  }
+}

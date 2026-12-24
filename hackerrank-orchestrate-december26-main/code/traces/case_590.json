@@ -1,0 +1,153 @@
+{
+  "case_id": "case_590",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "decision_deadline": "2026-09-01",
+  "retrieved_scope_ids": [
+    "scope_640",
+    "scope_641"
+  ],
+  "eligible_scope_ids": [
+    "scope_640"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_590",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 210
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "Ad Copy",
+        "proposed_change": "Maintain current copy but emphasize the 'sandbox exercise' benefit to ensure continued performance.",
+        "reason": "ad_131 is currently the most cost-effective variant at $4.96 CPO while meeting the 10% failure rate cap.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_590",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-29, secondary first_sandbox_publish_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_640",
+        "detail": "Eligible scope (Texas, linkedin_feed); cap 120"
+      },
+      {
+        "source_id": "scope_641",
+        "detail": "Ineligible scope (New York, linkedin_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "ad_131 delivered a $4.96 CPO with a 10% failure rate, meeting the secondary rule."
+      },
+      {
+        "source_id": "delivery_1290",
+        "detail": "Delivery for ad_131 in scope_640 ($397.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_2712",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_1359",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Candidate ad variant in scope_640"
+      },
+      {
+        "source_id": "delivery_1291",
+        "detail": "Delivery for ad_132 in scope_640 ($397.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_2714",
+        "detail": "Qualifying outcome snapshot for ad_132"
+      },
+      {
+        "source_id": "secondary-report_1360",
+        "detail": "Secondary metric snapshot for ad_132"
+      },
+      {
+        "source_id": "delivery_1292",
+        "detail": "Ineligible scope delivery (ad_131 in scope_641, count=104)"
+      }
+    ],
+    "rationale": "ad_131 is the optimal creative for the $120 allocation, providing a significantly lower CPO of $4.96 compared to ad_132's $6.62. It successfully meets the secondary requirement of a 10% or lower sandbox publish failure rate."
+  }
+}

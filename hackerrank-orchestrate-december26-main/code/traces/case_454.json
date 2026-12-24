@@ -1,0 +1,238 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "decision_deadline": "2026-11-10",
+  "retrieved_scope_ids": [
+    "scope_1299",
+    "scope_1300"
+  ],
+  "eligible_scope_ids": [
+    "scope_1299"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1299",
+        "limit_id": "ad-limit_910",
+        "requirement_summary": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_214",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your current phone model and condition for an eligible trade-in estimate."
+      ],
+      "cta": "Check trade-in value",
+      "visual_summary": "Two black smartphones shown side-by-side. The phone on the left shows the back with a triple-camera module and the Apple logo. The phone on the right shows the front screen displaying an abstract dark grey and white curved pattern wallpaper.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black finish",
+        "smartphone",
+        "apple logo",
+        "trade-in",
+        "en"
+      ]
+    },
+    {
+      "ad_id": "ad_215",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check your current phone model and condition for an eligible trade-in estimate."
+      ],
+      "cta": "Check trade-in value",
+      "visual_summary": "Two white or silver iPhone devices shown against a plain white background. One device shows the back with a triple-lens camera bump and the Apple logo, while the other shows the front screen with an abstract white curved graphic wallpaper and a pill-shaped cutout at the top.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "silver",
+        "white finish",
+        "en",
+        "iphone",
+        "trade-in"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_454",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "ad_copy",
+        "proposed_change": "Test an explicit trade-in value headline while preserving the approved white/silver iPhone visual asset.",
+        "reference": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "reason": "ad_215 contains the required white/silver iPhone render with triple-lens camera bump and pill-shaped cutout, outperforming ad_214 in testing.",
+        "source_id": "ad_215"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Visual asset presentation (ad_215 white/silver iPhone render vs ad_214 black smartphones)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_215, deliveries delivery_2263): $703.52 spend, 100 outcomes ($7.04 CPO), secondary 5.97% (32/536, passes <= 8%) | arm_02 (ad_214, deliveries delivery_2262): $703.52 spend, 74 outcomes ($9.51 CPO), secondary 4.76% (24/504, passes <= 8%)"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_ad_215_control",
+          "arm_02_ad_215_variant"
+        ],
+        "varied": [
+          "Ad copy headline text"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, CTA, and visual iPhone render image"
+        ],
+        "decision_rule": "Select headline variant with lower CPO provided invalid_estimate_rate <= 8%"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_454",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-11-06, secondary invalid_estimate_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1299",
+        "detail": "Eligible scope (California, facebook_feed); cap 155"
+      },
+      {
+        "source_id": "scope_1300",
+        "detail": "Ineligible scope (New York, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_214",
+        "detail": "Candidate ad variant in scope_1299"
+      },
+      {
+        "source_id": "delivery_2262",
+        "detail": "Delivery for ad_214 in scope_1299 ($703.52 spend)"
+      },
+      {
+        "source_id": "outcome-report_5264",
+        "detail": "Qualifying outcome snapshot for ad_214"
+      },
+      {
+        "source_id": "secondary-report_2287",
+        "detail": "Secondary metric snapshot for ad_214"
+      },
+      {
+        "source_id": "ad-limit_909",
+        "detail": "Active ad limit for ad_214 in scope_1299"
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "ad_215 visual features white/silver iPhone devices with triple-lens camera bump and pill-shaped front cutout, meeting inventory requirements."
+      },
+      {
+        "source_id": "delivery_2263",
+        "detail": "Delivery for ad_215 in scope_1299 ($703.52 spend)"
+      },
+      {
+        "source_id": "outcome-report_5265",
+        "detail": "Qualifying outcome snapshot for ad_215"
+      },
+      {
+        "source_id": "secondary-report_2288",
+        "detail": "Secondary metric snapshot for ad_215"
+      },
+      {
+        "source_id": "ad-limit_910",
+        "detail": "Active ad limit for ad_215 in scope_1299"
+      },
+      {
+        "source_id": "delivery_2264",
+        "detail": "Ineligible scope delivery (ad_40 in scope_1300, count=171)"
+      },
+      {
+        "source_id": "ab-test_454",
+        "detail": "A/B test ab-test_454 showed ad_215 (arm_01) achieved $7.04 CPO versus ad_214 (arm_02) at $9.51 CPO."
+      }
+    ],
+    "rationale": "ad_215 is selected for immediate rollout with the $155 allocation because it displays the required white/silver iPhone render and defeated ad_214 in ab-test_454 ($7.04 CPO vs $9.51 CPO). Both variants passed the <=8% invalid estimate rate requirement (5.97% for ad_215). A follow-up test on headline copy is proposed while keeping the approved iPhone render fixed."
+  }
+}

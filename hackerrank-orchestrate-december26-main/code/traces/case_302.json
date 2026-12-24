@@ -1,0 +1,268 @@
+{
+  "case_id": "case_302",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "decision_deadline": "2026-07-20",
+  "retrieved_scope_ids": [
+    "scope_229",
+    "scope_230"
+  ],
+  "eligible_scope_ids": [
+    "scope_229"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_117",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Curious what open-ear clips look like on?",
+        "Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 43-second video featuring two women on a trip together, visiting an airport, driving at night, dancing in a restaurant, hanging out in a hotel room, and attending an outdoor concert/event featuring JBL branding.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman with curly hair walking through a bright airport terminal."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks in the airport."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging happily indoors."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Interior view from a car driving at night through a lit bridge/tunnel."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "The women dancing inside a room with patterned floral wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "One woman sitting on a hotel bed wearing a green and yellow Brazil crop top."
+        },
+        {
+          "timestamp": "00:22",
+          "description": "A photo of the two women posing in front of fireworks with a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "An outdoor daytime event with a DJ and a red JBL branded canopy tent."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway"
+      ]
+    },
+    {
+      "ad_id": "ad_181",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See how the clip sits around your ear before choosing a pair.",
+        "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "Video showing two women traveling, hugging at an airport, riding in a car at night, entering a room, and enjoying an outdoor party with JBL branding in the background. Open-ear clip headphones are featured.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walking excitedly through a brightly lit terminal with text overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the woman smiling as she walks."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "The two women hugging each other happily."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Nighttime car view looking through the windshield onto a bridge."
+        },
+        {
+          "timestamp": "00:07.7",
+          "description": "Women entering a boutique room with patterned wallpaper."
+        },
+        {
+          "timestamp": "00:14.9",
+          "description": "Woman sitting on a bed in a hotel room wearing a Brazil crop top."
+        },
+        {
+          "timestamp": "00:22.0",
+          "description": "Framed photo or screen showing both women together with fireworks behind them and a JBL logo in the corner."
+        },
+        {
+          "timestamp": "00:29.2",
+          "description": "Outdoor daytime party with a DJ booth, crowd, and a red JBL canopy tent overhead."
+        }
+      ],
+      "detected_attributes": [
+        "open-ear clips",
+        "JBL Soundgear Clips",
+        "lifestyle video",
+        "travel getaway",
+        "outdoor party"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_302",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 590
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 721
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_302",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the JBL control in California. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the JBL treatment in California. The caption opens with “See how the clip sits around your ear before choosing a pair.” The button reads “Shop now”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-07-03."
+        ],
+        "finding": "arm_01 (ad_117, deliveries delivery_678): $896.07 spend, 84 outcomes ($10.67 CPO), secondary 9.32% (55/590, passes <= 10%) | arm_02 (ad_181, deliveries delivery_679): $896.07 spend, 147 outcomes ($6.1 CPO), secondary pending (settles 2026-07-21)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_302",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-07-17, secondary eligible_soundgear_clips_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_229",
+        "detail": "Scope 229 in California records the return rate for ad_117 at 9.32% while ad_181 secondary metrics are pending until 2026-07-21."
+      },
+      {
+        "source_id": "scope_230",
+        "detail": "Ineligible scope (Florida, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Candidate ad variant in scope_229"
+      },
+      {
+        "source_id": "delivery_678",
+        "detail": "Delivery for ad_117 in scope_229 ($896.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_1412",
+        "detail": "Qualifying outcome snapshot for ad_117"
+      },
+      {
+        "source_id": "secondary-report_773",
+        "detail": "Secondary metric snapshot for ad_117"
+      },
+      {
+        "source_id": "ad_181",
+        "detail": "Candidate ad variant in scope_229"
+      },
+      {
+        "source_id": "delivery_679",
+        "detail": "Delivery for ad_181 in scope_229 ($896.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_1414",
+        "detail": "Qualifying outcome snapshot for ad_181"
+      },
+      {
+        "source_id": "secondary-report_774",
+        "detail": "Secondary metric snapshot for ad_181"
+      },
+      {
+        "source_id": "delivery_680",
+        "detail": "Ineligible scope delivery (ad_118 in scope_230, count=182)"
+      },
+      {
+        "source_id": "ab-test_302",
+        "detail": "A/B test ab-test_302 compares ad_117 control and ad_181 treatment in California."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit in California before the next flight because the secondary return rate metric for treatment arm ad_181 is still pending and scheduled to settle on 2026-07-21. Therefore, the return rate condition remains unverified for the new variant."
+  }
+}

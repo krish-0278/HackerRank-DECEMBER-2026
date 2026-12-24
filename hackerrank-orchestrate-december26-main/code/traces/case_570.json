@@ -1,0 +1,278 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "decision_deadline": "2026-06-06",
+  "retrieved_scope_ids": [
+    "scope_1335",
+    "scope_1336"
+  ],
+  "eligible_scope_ids": [
+    "scope_1335"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1335",
+        "limit_id": "ad-limit_635",
+        "requirement_summary": "Caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+      },
+      {
+        "scope_id": "scope_1335",
+        "limit_id": "ad-limit_632",
+        "requirement_summary": "Caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+      },
+      {
+        "scope_id": "scope_1335",
+        "limit_id": "ad-limit_634",
+        "requirement_summary": "Motion placement that would show the app selector."
+      },
+      {
+        "scope_id": "scope_1335",
+        "limit_id": "ad-limit_631",
+        "requirement_summary": "Motion placement that would show the app selector."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_12",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store"
+      ],
+      "cta": "Install Now",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "starbucks app",
+        "mobile ordering"
+      ]
+    },
+    {
+      "ad_id": "ad_13",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "On a tight break?",
+        "Order in the Starbucks app",
+        "choose a pickup time at a participating store."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A video featuring a smiling woman holding a green iced beverage in a plastic cup with a straw, transitioning to a scene of hands holding a smartphone and car keys outdoors. White text overlays include 'STARBUCKS REWARDS', '[FUNKY MUSIC]', 'Coffee', 'Coffee break? We've got you.', and 'Order ahead in the app'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Smiling woman holding a green iced Starbucks cup, with text 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Coffee' overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'Coffee break? We've'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Coffee break? We've got you.'"
+        },
+        {
+          "timestamp": "00:02.2",
+          "description": "Scene cuts to a person holding a smartphone and car keys outdoors in front of a natural background."
+        },
+        {
+          "timestamp": "00:02.8",
+          "description": "Text overlay 'Order ahead in the app' appears over the outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Continuation of outdoor phone scene with 'Order ahead in the app' text."
+        },
+        {
+          "timestamp": "00:03.2",
+          "description": "Continuation of outdoor phone scene."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Final frame of outdoor phone scene with text overlay."
+        }
+      ],
+      "detected_attributes": [
+        "green iced beverage",
+        "smartphone",
+        "car keys",
+        "outdoor setting",
+        "app promotion",
+        "English language"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_570",
+    "allocations_json": [],
+    "unallocated_budget_usd": 130,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 322
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "element": "ad_copy",
+        "proposed_change": "Add 'Order ahead' to the opening hook to increase clarity on the pickup benefit.",
+        "source_id": "ad_12"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_12",
+          "ad_13"
+        ],
+        "varied": [
+          "media_format"
+        ],
+        "held_fixed": [
+          "cta",
+          "region"
+        ],
+        "decision_rule": "Test ad_12 (text-only) against ad_13 (video) to determine if the lower uninstall rate of 6.52% persists with higher volume."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_570",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-06-04, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1335",
+        "detail": "Ad_12 has a lower seven-day uninstall rate of 6.52% compared to ad_13's 7.84%."
+      },
+      {
+        "source_id": "scope_1336",
+        "detail": "Ineligible scope (Boston, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Candidate ad variant in scope_1335"
+      },
+      {
+        "source_id": "delivery_2312",
+        "detail": "Delivery for ad_13 in scope_1335 ($732.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_4857",
+        "detail": "Qualifying outcome snapshot for ad_13"
+      },
+      {
+        "source_id": "secondary-report_2329",
+        "detail": "Secondary metric snapshot for ad_13"
+      },
+      {
+        "source_id": "ad-limit_635",
+        "detail": "Active ad limit for ad_13 in scope_1335"
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Candidate ad variant in scope_1335"
+      },
+      {
+        "source_id": "delivery_2313",
+        "detail": "Delivery for ad_12 in scope_1335 ($732.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_4859",
+        "detail": "Qualifying outcome snapshot for ad_12"
+      },
+      {
+        "source_id": "secondary-report_2330",
+        "detail": "Secondary metric snapshot for ad_12"
+      },
+      {
+        "source_id": "ad-limit_632",
+        "detail": "Active ad limit for ad_12 in scope_1335"
+      },
+      {
+        "source_id": "delivery_2314",
+        "detail": "Ineligible scope delivery (ad_146 in scope_1336, count=152)"
+      },
+      {
+        "source_id": "video-segment_460",
+        "detail": "Segment 0-3000ms: 12736->7911 playbacks, 54 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_461",
+        "detail": "Segment 3000-4000ms: 7911->7231 playbacks, 83 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_462",
+        "detail": "Segment 4000-7800ms: 7231->4583 playbacks, 149 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_499",
+        "detail": "Segment 7800-10005ms: 4583->3907 playbacks, 40 CTA clicks"
+      }
+    ],
+    "rationale": "Ad_12 is the preferred version for the Seattle placement because it maintains a lower uninstall rate of 6.52% while matching the cost per outcome of ad_13. We recommend a controlled test to validate if the text-only format continues to outperform the video asset."
+  }
+}

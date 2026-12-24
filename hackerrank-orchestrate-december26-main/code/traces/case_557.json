@@ -1,0 +1,285 @@
+{
+  "case_id": "case_557",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_1017",
+    "scope_1018"
+  ],
+  "eligible_scope_ids": [
+    "scope_1017",
+    "scope_1018"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1017",
+        "limit_id": "ad-limit_428",
+        "requirement_summary": "Provisional allocation before review of playset SKU stock before the gift-delivery promise."
+      },
+      {
+        "scope_id": "scope_1017",
+        "limit_id": "ad-limit_429",
+        "requirement_summary": "Updated operations approval for playset SKU stock before the gift-delivery promise. Availability is local and cannot be transferred."
+      },
+      {
+        "scope_id": "scope_1017",
+        "limit_id": "ad-limit_430",
+        "requirement_summary": "Next release for playset SKU stock before the gift-delivery promise."
+      },
+      {
+        "scope_id": "scope_1018",
+        "limit_id": "ad-limit_431",
+        "requirement_summary": "Approved local backup capacity."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_50",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping for a Calico Critters fan?",
+        "Take a closer look at the Cozy Cottage playset",
+        "check delivery before you order"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 15-second video ad featuring Calico Critters animal figurines and the Red Roof Cozy Cottage playset. Children are shown playing with the house and figures, and the packaging box is displayed at the end.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Wide shot of the Calico Critters Red Roof Cozy Cottage with a large group of animal figurines standing in front on green grass."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Calico Critters logo appears on the top left over the cottage scene."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Continued shot of the family of critter figurines gathered in front of the house."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young boy playing with the Cozy Cottage toy, opening the front door while holding a figurine."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Exterior view of the Calico Critters house in a sunny outdoor setting."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Split screen showing close-up details of the front entrance on the left and interior furniture with a figurine on the right."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A young girl smiling and holding up a Calico Critter figurine next to the playset."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Final product shot showing the Calico Critters Red Roof Cozy Cottage Starter Home packaging box on the left and the open interior layout on the right."
+        }
+      ],
+      "detected_attributes": [
+        "product: Calico Critters Red Roof Cozy Cottage Starter Home",
+        "brand: Barnes & Noble",
+        "opening_shot: Wide outdoor scene with multiple critter figurines and house",
+        "featured_elements: Animal figurines,Dollhouse playset,Children playing,Product packaging"
+      ]
+    },
+    {
+      "ad_id": "ad_51",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Set the scene for a new story with the Calico Critters Country Home playset",
+        "See what comes in the set at Barnes & Noble",
+        "Each set sold separately."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A video advertisement featuring the Calico Critters Country Home playset. A young girl plays with the detailed dollhouse and miniature animal figures in a cozy living room setting. The video showcases various rooms, furniture, and numerous flocked animal characters dressed in miniature outfits, with a disclaimer stating 'Each set sold separately.' The framing includes a festive red border with white snowflakes at the top and bottom, and the 'Calico Critters' logo centered at the top.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Blurred shot of the Calico Critters Country Home playset on a wooden surface inside a room."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Camera focuses slightly closer on the multi-level dollhouse with red roofs."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Clear view of the closed Country Home playset showing windows, doors, and a balcony."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young girl with a white bow in her hair touches and interacts with the playset."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The playset opens up to reveal furnished interior rooms with multiple Calico Critters figures and accessories; text overlay reads 'Each set sold separately.'"
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Close-up of two rabbit Calico Critters figures standing in front of a miniature wooden door."
+        },
+        {
+          "timestamp": "00:15.5",
+          "description": "Multiple Calico Critters animal figures gathered inside a decorated room next to a miniature Christmas tree and piano."
+        },
+        {
+          "timestamp": "00:20.5",
+          "description": "Wider shot of various animal characters gathered around the Christmas tree and furniture in the playset's interior."
+        }
+      ],
+      "detected_attributes": [
+        "toy",
+        "dollhouse",
+        "calico critters",
+        "barnes and noble",
+        "holiday theme",
+        "children's toy"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_557",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1017"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 6260.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 675
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 4232.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 558
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "element": "copy",
+        "proposed_change": "Add a specific 'Order by' date to the copy to emphasize the gift-delivery promise.",
+        "reference": "ad_51",
+        "reason": "The current copy focuses on the playset features; adding a sense of urgency regarding the delivery cutoff could improve conversion rates for the remaining budget.",
+        "source_id": "ad_51"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_557",
+        "detail": "The total unallocated budget is $63, with a primary objective of net_value."
+      },
+      {
+        "source_id": "scope_1017",
+        "detail": "Eligible scope (Northeast, instagram_feed); cap 125"
+      },
+      {
+        "source_id": "scope_1018",
+        "detail": "Eligible scope (Midwest, instagram_feed); cap 125"
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_1017"
+      },
+      {
+        "source_id": "delivery_1864",
+        "detail": "Delivery for ad_50 in scope_1017 ($1175.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_3919",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1933",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad-limit_429",
+        "detail": "Ad variant ad_50 is ineligible due to a zero capacity limit in scope_1017."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_1018"
+      },
+      {
+        "source_id": "delivery_1865",
+        "detail": "Delivery for ad_51 in scope_1018 ($1175.07 spend)"
+      },
+      {
+        "source_id": "outcome-report_3921",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1934",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "ad-limit_431",
+        "detail": "Ad variant ad_51 is eligible for additional spend in scope_1018."
+      }
+    ],
+    "rationale": "There is $63 of unallocated budget available for use. Ad variant ad_50 is currently ineligible due to a zero capacity limit in its scope, while ad_51 remains eligible for additional spend in the Midwest region. You should allocate the remaining $63 to ad_51 to maximize net contribution from retained playset orders."
+  }
+}

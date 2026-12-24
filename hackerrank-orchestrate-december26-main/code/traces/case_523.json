@@ -1,0 +1,232 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "decision_deadline": "2026-11-20",
+  "retrieved_scope_ids": [
+    "scope_1439",
+    "scope_1440"
+  ],
+  "eligible_scope_ids": [
+    "scope_1439",
+    "scope_1440"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_85",
+          "ad_86"
+        ],
+        "max_spend_usd": 105,
+        "effective_on": "2026-11-16"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_85",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black Nike short-sleeve polo shirt and dark trousers against a plain light gray background, viewed from the waist up.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "male model",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_86",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Start with something for your home.",
+        "Check delivery to your PIN code",
+        "review the first-order offer in the Flipkart app."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A red plastic waist twist disc board for exercise, featuring textured footprints on the surface, magnetic nodes, and a white base against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "red",
+        "fitness equipment",
+        "twist disc",
+        "white background",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_523",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 140,
+          "denominator": 1757
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 770
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Add explicit PIN-code verification call-to-action to the headline to reduce mismatched clicks.",
+        "reference": "Draft creative question: would stating PIN-code eligibility reduce mismatched clicks?",
+        "reason": "The current copy mentions PIN code delivery, but emphasizing it as a pre-click filter may improve the quality of traffic and reduce delivery failures.",
+        "source_id": "ad_85"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_85 (Control)",
+          "ad_85_variant (PIN-code focused)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "creative_visuals"
+        ],
+        "decision_rule": "If the variant achieves a lower first_order_delivery_failure_rate while maintaining cost_per_outcome parity, it will be adopted."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_523",
+        "detail": "Total budget is $120 with a shared cap of $105 for ad_85 and ad_86."
+      },
+      {
+        "source_id": "scope_1439",
+        "detail": "Eligible scope (Hyderabad, facebook_feed); cap 120"
+      },
+      {
+        "source_id": "scope_1440",
+        "detail": "Eligible scope (Pune, facebook_feed); cap 120"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Current cost_per_outcome is $2.19 with a delivery failure rate of 7.97%."
+      },
+      {
+        "source_id": "delivery_2447",
+        "detail": "Delivery for ad_85 in scope_1439 ($591.4 spend)"
+      },
+      {
+        "source_id": "outcome-report_5130",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_2458",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad-limit_602",
+        "detail": "Active ad limit for ad_85 in scope_1439"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Current cost_per_outcome is $2.82 with a delivery failure rate of 7.79%."
+      },
+      {
+        "source_id": "delivery_2448",
+        "detail": "Delivery for ad_86 in scope_1440 ($591.4 spend)"
+      },
+      {
+        "source_id": "outcome-report_5132",
+        "detail": "Qualifying outcome snapshot for ad_86"
+      },
+      {
+        "source_id": "secondary-report_2459",
+        "detail": "Secondary metric snapshot for ad_86"
+      },
+      {
+        "source_id": "ad-limit_603",
+        "detail": "Active ad limit for ad_86 in scope_1440"
+      }
+    ],
+    "rationale": "You have $120 total, but the shared cap for ad_85 and ad_86 is $105, meaning $105 can be allocated to these ads for next week. Ad_85 is currently performing more efficiently with a cost_per_outcome of $2.19 compared to $2.82 for ad_86. I recommend testing the PIN-code copy variant on ad_85 to see if it further optimizes delivery failure rates while staying within the $105 shared cap."
+  }
+}

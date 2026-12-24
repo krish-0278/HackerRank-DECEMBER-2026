@@ -1,0 +1,221 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "decision_deadline": "2026-11-23",
+  "retrieved_scope_ids": [
+    "scope_204",
+    "scope_205"
+  ],
+  "eligible_scope_ids": [
+    "scope_204"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_172",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check delivery for your PIN code",
+        "first-order offer",
+        "New to Flipkart?",
+        "shop styles"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A male model wearing a black Nike polo shirt and dark trousers against a plain light grey background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "male model",
+        "Nike"
+      ]
+    },
+    {
+      "ad_id": "ad_85",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black Nike short-sleeve polo shirt and dark trousers against a plain light gray background, viewed from the waist up.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "male model",
+        "still image"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_112",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_172",
+        "element": "headline and CTA",
+        "proposed_change": "Repeat the winning edit (adding 'Check delivery for your PIN code before browsing the first-order offer' and updating CTA to 'Learn More') to improve first-order delivery performance.",
+        "source_id": "ab-test_112"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_112",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening caption line",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "arm_01 (ad_85) yielded $7.71 CPO with 9.09% failure rate, while arm_02 (ad_172) achieved a superior $3.85 CPO with an 8.85% failure rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_112",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-20, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_204",
+        "detail": "Eligible scope (Hyderabad, google_display); cap 120"
+      },
+      {
+        "source_id": "scope_205",
+        "detail": "Ineligible scope (Pune, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Candidate ad variant in scope_204"
+      },
+      {
+        "source_id": "delivery_640",
+        "detail": "Delivery for ad_85 in scope_204 ($863.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_1336",
+        "detail": "Qualifying outcome snapshot for ad_85"
+      },
+      {
+        "source_id": "secondary-report_734",
+        "detail": "Secondary metric snapshot for ad_85"
+      },
+      {
+        "source_id": "ad_172",
+        "detail": "Candidate ad variant in scope_204"
+      },
+      {
+        "source_id": "delivery_641",
+        "detail": "Delivery for ad_172 in scope_204 ($863.12 spend)"
+      },
+      {
+        "source_id": "outcome-report_1338",
+        "detail": "Qualifying outcome snapshot for ad_172"
+      },
+      {
+        "source_id": "secondary-report_735",
+        "detail": "Secondary metric snapshot for ad_172"
+      },
+      {
+        "source_id": "delivery_642",
+        "detail": "Ineligible scope delivery (ad_86 in scope_205, count=264)"
+      },
+      {
+        "source_id": "ab-test_112",
+        "detail": "Analysed test ab-test_112 proved that the single creative edit in ad_172 lowered CPO to $3.85 compared to $7.71 for ad_85."
+      }
+    ],
+    "rationale": "We can claim that adding the PIN code delivery check line and updating the CTA to 'Learn More' successfully halved the cost per outcome to $3.85. This winning edit from ab-test_112 can be repeated across matching regional scopes."
+  }
+}

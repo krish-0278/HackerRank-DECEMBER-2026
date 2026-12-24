@@ -1,0 +1,226 @@
+{
+  "case_id": "case_366",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "decision_deadline": "2026-03-15",
+  "retrieved_scope_ids": [
+    "scope_517",
+    "scope_518"
+  ],
+  "eligible_scope_ids": [
+    "scope_517"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_29",
+        "scope_id": "scope_517",
+        "quote_usd": 72,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_517",
+        "limit_id": "ad-limit_106",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_28",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Bring four eligible phones",
+        "AT&T unlimited plan",
+        "Review the terms before transferring your numbers"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "Solid blue background with white AT&T logo and white/blue text overlays stating 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'. Four hands hold four different colored smartphones (yellow, white, teal, orange) in the lower half of the image.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue background",
+        "four smartphones",
+        "AT&T logo",
+        "pricing text",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_29",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Moving four lines to AT&T?",
+        "Check which of your household's unlocked phones work with the offer before you switch."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Solid blue background with AT&T logo and promotional text overlays. Short video clips show hands holding multiple smartphones with colorful cases, and final end-card displays promotional pricing of AT&T unlimited starting at $25/mo per line for 4 lines.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "AT&T blue background with a light blue globe icon appearing in the center."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay on blue background reading 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Hand holding a stack of colorful smartphones (white, green, purple, yellow cases)."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "End card with AT&T logo, text 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines', legal disclaimers at the bottom, and multiple hands holding phones below."
+        }
+      ],
+      "detected_attributes": [
+        "en",
+        "blue background",
+        "animated globe",
+        "smartphones",
+        "promotional offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_366",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 518.6,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 635
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 615.8,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 530
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "ad_copy",
+        "proposed_change": "Revise copy to more clearly highlight the transition terms and device compatibility requirements before switching.",
+        "reference": "outcome-report_2295",
+        "reason": "ad_28 currently has a pending primary status and no positive qualifying outcomes.",
+        "source_id": "case_366"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_366",
+        "detail": "Committed $72 to ad_29 in scope_517 with $73 unallocated."
+      },
+      {
+        "source_id": "scope_517",
+        "detail": "Eligible scope (Dallas–Fort Worth, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_518",
+        "detail": "Ineligible scope (Houston, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Candidate ad variant in scope_517"
+      },
+      {
+        "source_id": "delivery_1101",
+        "detail": "Delivery for ad_28 in scope_517 ($518.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_2291",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_1170",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Candidate ad variant in scope_517"
+      },
+      {
+        "source_id": "delivery_1102",
+        "detail": "Delivery for ad_29 in scope_517 ($615.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_2290",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_1171",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "ad-limit_106",
+        "detail": "Active ad limit for ad_29 in scope_517"
+      },
+      {
+        "source_id": "delivery_1103",
+        "detail": "Ineligible scope delivery (ad_28 in scope_518, count=10)"
+      }
+    ],
+    "rationale": "We can commit $72 to the working variant ad_29, leaving $73 unallocated. Because ad_28 has a settled count of zero and pending primary status with no positive qualifying outcomes, we recommend a follow-up creative test for ad_28."
+  }
+}

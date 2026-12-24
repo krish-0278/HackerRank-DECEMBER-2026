@@ -1,0 +1,209 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "decision_deadline": "2026-03-19",
+  "retrieved_scope_ids": [
+    "scope_1219",
+    "scope_1220",
+    "scope_1221"
+  ],
+  "eligible_scope_ids": [
+    "scope_1220"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_28",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Bring four eligible phones",
+        "AT&T unlimited plan",
+        "Review the terms before transferring your numbers"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "Solid blue background with white AT&T logo and white/blue text overlays stating 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'. Four hands hold four different colored smartphones (yellow, white, teal, orange) in the lower half of the image.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "blue background",
+        "four smartphones",
+        "AT&T logo",
+        "pricing text",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_29",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Moving four lines to AT&T?",
+        "Check which of your household's unlocked phones work with the offer before you switch."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Solid blue background with AT&T logo and promotional text overlays. Short video clips show hands holding multiple smartphones with colorful cases, and final end-card displays promotional pricing of AT&T unlimited starting at $25/mo per line for 4 lines.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "AT&T blue background with a light blue globe icon appearing in the center."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay on blue background reading 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Hand holding a stack of colorful smartphones (white, green, purple, yellow cases)."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "End card with AT&T logo, text 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines', legal disclaimers at the bottom, and multiple hands holding phones below."
+        }
+      ],
+      "detected_attributes": [
+        "en",
+        "blue background",
+        "animated globe",
+        "smartphones",
+        "promotional offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_288",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "spend_usd": 566.5,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "spend_usd": 566.5,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_288",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-03-15, secondary number_transfer_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1220",
+        "detail": "Eligible scope (Dallas–Fort Worth, facebook_feed); cap 145"
+      },
+      {
+        "source_id": "scope_1219",
+        "detail": "Ineligible scope (Dallas–Fort Worth, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1221",
+        "detail": "Ineligible scope (Houston, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Candidate ad variant in scope_1220"
+      },
+      {
+        "source_id": "delivery_2152",
+        "detail": "Delivery for ad_28 in scope_1220 ($566.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_4520",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_2194",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Candidate ad variant in scope_1220"
+      },
+      {
+        "source_id": "delivery_2153",
+        "detail": "Delivery for ad_29 in scope_1220 ($566.5 spend)"
+      },
+      {
+        "source_id": "outcome-report_4522",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_2195",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "delivery_2154",
+        "detail": "Ineligible scope delivery (ad_29 in scope_1221, count=155)"
+      },
+      {
+        "source_id": "delivery_2155",
+        "detail": "Reference extract delivery_2155 confirms the allocation of $145 for households with four active lines and completed ports."
+      }
+    ],
+    "rationale": "Based on delivery_2155, past campaign reports do not provide a usable benchmark. We should allocate the $145 budget to ad variant ad_28 in Dallas–Fort Worth (scope_1220), achieving a cost per outcome of $5.40 and a number transfer failure rate of 6.67%."
+  }
+}

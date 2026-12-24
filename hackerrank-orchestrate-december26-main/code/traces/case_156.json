@@ -1,0 +1,201 @@
+{
+  "case_id": "case_156",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_725",
+    "scope_726"
+  ],
+  "eligible_scope_ids": [
+    "scope_725",
+    "scope_726"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_156",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_726"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "spend_usd": 1090.65,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 187,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 913
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "spend_usd": 1090.65,
+        "qualifying_outcomes": 121,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 121,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 1404
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_726"
+        },
+        "spend_usd": 1158.85,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 88,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 638
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "ad_copy",
+        "proposed_change": "Highlight Apple Watch Series 12 savings and Target Circle Card perks.",
+        "source_id": "case_156"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_156",
+        "detail": "Funded ad_09 with $62 in Twin Cities (scope_725) and ad_11 with $35 in Chicago (scope_726)."
+      },
+      {
+        "source_id": "scope_725",
+        "detail": "Eligible scope (Twin Cities, instagram_stories); cap 62"
+      },
+      {
+        "source_id": "scope_726",
+        "detail": "Eligible scope (Chicago, instagram_stories); cap 35"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_725"
+      },
+      {
+        "source_id": "delivery_1417",
+        "detail": "Delivery for ad_09 in scope_725 ($1090.65 spend)"
+      },
+      {
+        "source_id": "outcome-report_2984",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_1486",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad-limit_186",
+        "detail": "Active ad limit for ad_09 in scope_725"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_725"
+      },
+      {
+        "source_id": "delivery_1418",
+        "detail": "Delivery for ad_11 in scope_725 ($1090.65 spend)"
+      },
+      {
+        "source_id": "outcome-report_2986",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1487",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "ad-limit_187",
+        "detail": "Active ad limit for ad_11 in scope_725"
+      },
+      {
+        "source_id": "delivery_1419",
+        "detail": "Delivery for ad_11 in scope_726 ($1158.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_2988",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_1488",
+        "detail": "Secondary metric snapshot for ad_11"
+      }
+    ],
+    "rationale": "We fund ad_09 with $62 in Twin Cities and ad_11 with $35 in Chicago based on confirmed outcomes and low late fulfillment rates. The remaining $28 can be allocated to support the top-performing creative ad_09 where delivery-level results allow."
+  }
+}

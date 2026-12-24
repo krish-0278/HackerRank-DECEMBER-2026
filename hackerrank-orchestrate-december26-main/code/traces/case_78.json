@@ -1,0 +1,230 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "decision_deadline": "2026-09-28",
+  "retrieved_scope_ids": [
+    "scope_1104",
+    "scope_1105"
+  ],
+  "eligible_scope_ids": [
+    "scope_1104"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1104",
+        "limit_id": "ad-limit_928",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1104",
+        "limit_id": "ad-limit_927",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "scope_id": "scope_1104",
+        "limit_id": "ad-limit_925",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking."
+      },
+      {
+        "scope_id": "scope_1104",
+        "limit_id": "ad-limit_923",
+        "requirement_summary": "Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_218",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See available sizes for the Nike Air Monarch IV before ordering."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single all-black Nike Air Monarch IV sneaker shown from a side profile against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "black",
+        "sneaker",
+        "footwear",
+        "product shot",
+        "studio background"
+      ]
+    },
+    {
+      "ad_id": "ad_219",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "See available sizes for the Nike Air Monarch IV before ordering."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single still image of a white and navy blue Nike Air Monarch IV sneaker shown from the side against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "still image",
+        "product shot",
+        "en"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_78",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "ad_copy",
+        "proposed_change": "Test an updated CTA or headline variation while keeping the approved white and navy blue Air Monarch IV product image fixed.",
+        "reference": "ad_219",
+        "reason": "ad_219 outperformed ad_218 with a lower CPO of $5.57 and a passing return rate of 7.02%, making it the optimal rollout-ready variant.",
+        "source_id": "case_78"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_218, deliveries delivery_1993): $518.14 spend, 69 outcomes ($7.51 CPO), secondary 7.14% (23/322, passes <= 10%) | arm_02 (ad_219, deliveries delivery_1992): $518.14 spend, 93 outcomes ($5.57 CPO), secondary 7.02% (28/399, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_78",
+        "detail": "California Air Monarch IV test analyzed with ad_219 yielding $5.57 CPO and 7.02% return rate."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Eligible scope (California, google_display); cap 125"
+      },
+      {
+        "source_id": "scope_1105",
+        "detail": "Ineligible scope (New York, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Candidate ad variant in scope_1104"
+      },
+      {
+        "source_id": "delivery_1992",
+        "detail": "Delivery for ad_219 in scope_1104 ($518.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "Qualifying outcome snapshot for ad_219"
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "Secondary metric snapshot for ad_219"
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Active ad limit for ad_219 in scope_1104"
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Candidate ad variant in scope_1104"
+      },
+      {
+        "source_id": "delivery_1993",
+        "detail": "Delivery for ad_218 in scope_1104 ($518.14 spend)"
+      },
+      {
+        "source_id": "outcome-report_5271",
+        "detail": "Qualifying outcome snapshot for ad_218"
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "Secondary metric snapshot for ad_218"
+      },
+      {
+        "source_id": "ad-limit_928",
+        "detail": "Active ad limit for ad_218 in scope_1104"
+      },
+      {
+        "source_id": "delivery_1994",
+        "detail": "Ineligible scope delivery (ad_173 in scope_1105, count=154)"
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B test ab-test_78 compared ad_218 (arm_01) and ad_219 (arm_02) under identical targeting and duration."
+      }
+    ],
+    "rationale": "The completed A/B test showed that arm_02 (ad_219 featuring the white and navy blue Nike Air Monarch IV) achieved a superior CPO of $5.57 and a passing return rate of 7.02% compared to ad_218. We can go live today with ad_219 preserving the approved SKU presentation. A follow-up A/B test is proposed on this rollout-ready creative keeping audience and placement fixed."
+  }
+}

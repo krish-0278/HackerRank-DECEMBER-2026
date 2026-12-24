@@ -1,0 +1,225 @@
+{
+  "case_id": "case_169",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "decision_deadline": "2026-08-25",
+  "retrieved_scope_ids": [
+    "scope_732",
+    "scope_733",
+    "scope_734"
+  ],
+  "eligible_scope_ids": [
+    "scope_732",
+    "scope_733"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_169",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_733"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_732"
+        },
+        "spend_usd": 231.81,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 189
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_732"
+        },
+        "spend_usd": 231.81,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 144
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_733"
+        },
+        "spend_usd": 231.81,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 426
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_733"
+        },
+        "spend_usd": 231.81,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 429
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_169",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-22, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_732",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_733",
+        "detail": "Scope 733 has valid qualified delivery where ad_47 achieved a cost per outcome of 3.68 USD with a failed guide delivery rate of 6.29%."
+      },
+      {
+        "source_id": "scope_734",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Candidate ad variant in scope_732"
+      },
+      {
+        "source_id": "delivery_1428",
+        "detail": "Delivery for ad_46 in scope_732 ($231.81 spend)"
+      },
+      {
+        "source_id": "outcome-report_3007",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_1497",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "ad_47 in scope_733 yields the most efficient qualified delivery for unique confirmed AI factory guide downloads at 3.68 USD."
+      },
+      {
+        "source_id": "delivery_1429",
+        "detail": "Delivery for ad_47 in scope_732 ($231.81 spend)"
+      },
+      {
+        "source_id": "outcome-report_3009",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1498",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "delivery_1430",
+        "detail": "Delivery for ad_46 in scope_733 ($231.81 spend)"
+      },
+      {
+        "source_id": "outcome-report_3011",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_1499",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "delivery_1431",
+        "detail": "Delivery for ad_47 in scope_733 ($231.81 spend)"
+      },
+      {
+        "source_id": "outcome-report_3013",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1500",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "delivery_1433",
+        "detail": "Ineligible scope delivery (ad_47 in scope_734, count=87)"
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_47 in scope_733, which achieved an efficient cost per outcome of 3.68 USD while satisfying the secondary rule limit with a 6.29% failed guide delivery rate. The breakdown that matters is the variant-by-scope performance in scope_733, where ad_47 significantly outperformed its alternative ad_46 (9.66 USD) and lower-scope counterparts."
+  }
+}

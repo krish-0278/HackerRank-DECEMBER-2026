@@ -1,0 +1,225 @@
+{
+  "case_id": "case_608",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "decision_deadline": "2026-03-18",
+  "retrieved_scope_ids": [
+    "scope_1055",
+    "scope_1056",
+    "scope_1057"
+  ],
+  "eligible_scope_ids": [
+    "scope_1055",
+    "scope_1056"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_608",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1055"
+        },
+        "spend_usd": 771,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 210
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1055"
+        },
+        "spend_usd": 771,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 414
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "spend_usd": 771,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1056"
+        },
+        "spend_usd": 771,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 696
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_608",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-03-14, secondary number_transfer_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1055",
+        "detail": "Eligible scope (Dallas–Fort Worth, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_1056",
+        "detail": "Ad_29 in scope_1056 achieved a cost_per_outcome of $4.94, the most efficient metric across all tested variants."
+      },
+      {
+        "source_id": "scope_1057",
+        "detail": "Ineligible scope (Houston, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Candidate ad variant in scope_1055"
+      },
+      {
+        "source_id": "delivery_1920",
+        "detail": "Delivery for ad_28 in scope_1055 ($771 spend)"
+      },
+      {
+        "source_id": "outcome-report_4037",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_1989",
+        "detail": "Secondary metric snapshot for ad_28"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Candidate ad variant in scope_1055"
+      },
+      {
+        "source_id": "delivery_1921",
+        "detail": "Delivery for ad_29 in scope_1055 ($771 spend)"
+      },
+      {
+        "source_id": "outcome-report_4039",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_1990",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "delivery_1922",
+        "detail": "Delivery for ad_28 in scope_1056 ($771 spend)"
+      },
+      {
+        "source_id": "outcome-report_4041",
+        "detail": "Qualifying outcome snapshot for ad_28"
+      },
+      {
+        "source_id": "secondary-report_1991",
+        "detail": "The number_transfer_failure_rate for ad_29 in scope_1056 is 7.47%, meeting the 10% threshold."
+      },
+      {
+        "source_id": "delivery_1923",
+        "detail": "Delivery for ad_29 in scope_1056 ($771 spend)"
+      },
+      {
+        "source_id": "outcome-report_4043",
+        "detail": "Qualifying outcome snapshot for ad_29"
+      },
+      {
+        "source_id": "secondary-report_1992",
+        "detail": "Secondary metric snapshot for ad_29"
+      },
+      {
+        "source_id": "delivery_1925",
+        "detail": "Ineligible scope delivery (ad_29 in scope_1057, count=204)"
+      }
+    ],
+    "rationale": "The most efficient qualified delivery is achieved by ad_29 in scope_1056, with a cost_per_outcome of $4.94. This breakdown matters because it demonstrates that specific messaging regarding unlocked phone compatibility significantly reduces acquisition costs while maintaining a safe transfer failure rate."
+  }
+}

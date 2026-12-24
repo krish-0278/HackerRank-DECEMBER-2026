@@ -1,0 +1,202 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "decision_deadline": "2026-01-18",
+  "retrieved_scope_ids": [
+    "scope_996",
+    "scope_997"
+  ],
+  "eligible_scope_ids": [
+    "scope_996",
+    "scope_997"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_537",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 256
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 135
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "spend_usd": 510.15,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "Copy",
+        "proposed_change": "Maintain current copy as it is performing efficiently across both regions.",
+        "reason": "Ad_55 shows strong performance in the Northeast ($7.39 CPO) and is the only viable option for the West Coast.",
+        "source_id": "case_537"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_537",
+        "detail": "Ad_55 in the Northeast achieved a $7.39 CPO with a 15.56% no-show rate, meeting the <20% requirement."
+      },
+      {
+        "source_id": "scope_996",
+        "detail": "Eligible scope (Northeast, linkedin_feed); cap 65"
+      },
+      {
+        "source_id": "scope_997",
+        "detail": "Eligible scope (West Coast, linkedin_feed); cap 35"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Candidate ad variant in scope_996"
+      },
+      {
+        "source_id": "delivery_1829",
+        "detail": "Delivery for ad_54 in scope_996 ($480.15 spend)"
+      },
+      {
+        "source_id": "outcome-report_3844",
+        "detail": "Qualifying outcome snapshot for ad_54"
+      },
+      {
+        "source_id": "secondary-report_1898",
+        "detail": "Secondary metric snapshot for ad_54"
+      },
+      {
+        "source_id": "ad-limit_414",
+        "detail": "Active ad limit for ad_54 in scope_996"
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Candidate ad variant in scope_996"
+      },
+      {
+        "source_id": "delivery_1830",
+        "detail": "Delivery for ad_55 in scope_996 ($480.15 spend)"
+      },
+      {
+        "source_id": "outcome-report_3846",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_1899",
+        "detail": "Secondary metric snapshot for ad_55"
+      },
+      {
+        "source_id": "ad-limit_415",
+        "detail": "Active ad limit for ad_55 in scope_996"
+      },
+      {
+        "source_id": "delivery_1831",
+        "detail": "Delivery for ad_55 in scope_997 ($510.15 spend)"
+      },
+      {
+        "source_id": "outcome-report_3848",
+        "detail": "Qualifying outcome snapshot for ad_55"
+      },
+      {
+        "source_id": "secondary-report_1900",
+        "detail": "Secondary metric snapshot for ad_55"
+      }
+    ],
+    "rationale": "Ad_55 should be funded in the Northeast where it achieves a highly efficient $7.39 CPO. The remaining $30 budget can be allocated to the West Coast, where ad_55 also meets the secondary no-show rate requirement."
+  }
+}

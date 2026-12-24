@@ -1,0 +1,198 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "decision_deadline": "2026-05-23",
+  "retrieved_scope_ids": [
+    "scope_643",
+    "scope_644",
+    "scope_645"
+  ],
+  "eligible_scope_ids": [
+    "scope_643",
+    "scope_644"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_71",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "In Panchvati, Nashik?",
+        "Visit the Amul Scooping Parlour",
+        "pick a flavour at the counter"
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An image showing the exterior and interior view of an Amul Ice-cream Parlour. The top shows the Amul logo and store storefront with glass windows, inside seating with orange armchairs and small tables. The lower half has a solid blue background with white text reading 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and an address at the bottom. Various icons of ice cream cups and popsicles are scattered around in pink, purple, and orange circles.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "ice cream parlour",
+        "storefront",
+        "english",
+        "still image",
+        "location-based"
+      ]
+    },
+    {
+      "ad_id": "ad_72",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Near a participating Amul parlour in Parbhani?",
+        "Drop in to see the scoops and treats available in store."
+      ],
+      "cta": "Learn more",
+      "visual_summary": "An illustrated blue sky background featuring an Amul parlour storefront in red and white. Text overlays read 'ALL OF AMUL. ALL IN ONE PLACE.' at the top, and 'AMUL PARLOR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' at the bottom near a red map pin icon. Two staff members in red shirts are visible inside the shop.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "retail",
+        "parlour",
+        "location-based",
+        "en",
+        "still image",
+        "storefront"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_604",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "element": "ad_copy",
+        "proposed_change": "Update copy to emphasize the specific parlour location and store hours to align with the higher conversion efficiency seen in Nashik.",
+        "reason": "The Nashik campaign (ad_71) achieved a lower cost_per_outcome of $3.93 compared to Parbhani's $5.51, suggesting that more direct location-based messaging improves performance.",
+        "source_id": "ad_72"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_604",
+        "detail": "cost_per_outcome budget $150, cutoff 2026-05-21, secondary invalid_campaign_code_rate <= 10%"
+      },
+      {
+        "source_id": "scope_643",
+        "detail": "Ad_72 in Parbhani resulted in a cost_per_outcome of $5.51 with an invalid_campaign_code_rate of 8%."
+      },
+      {
+        "source_id": "scope_644",
+        "detail": "Ad_71 in Nashik achieved a cost_per_outcome of $3.93 with an invalid_campaign_code_rate of 6.67%."
+      },
+      {
+        "source_id": "scope_645",
+        "detail": "Ineligible scope (nonparticipating parlour catchment, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Candidate ad variant in scope_643"
+      },
+      {
+        "source_id": "delivery_1295",
+        "detail": "Delivery for ad_72 in scope_643 ($165.21 spend)"
+      },
+      {
+        "source_id": "outcome-report_2726",
+        "detail": "Qualifying outcome snapshot for ad_72"
+      },
+      {
+        "source_id": "secondary-report_1364",
+        "detail": "Secondary metric snapshot for ad_72"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Candidate ad variant in scope_644"
+      },
+      {
+        "source_id": "delivery_1296",
+        "detail": "Delivery for ad_71 in scope_644 ($165.21 spend)"
+      },
+      {
+        "source_id": "outcome-report_2725",
+        "detail": "Qualifying outcome snapshot for ad_71"
+      },
+      {
+        "source_id": "secondary-report_1365",
+        "detail": "Secondary metric snapshot for ad_71"
+      },
+      {
+        "source_id": "delivery_1297",
+        "detail": "Ineligible scope delivery (ad_72 in scope_645, count=75)"
+      }
+    ],
+    "rationale": "The discrepancy between parlour directions and results is driven by the higher efficiency of the Nashik campaign. The next $150 should be allocated to Nashik (ad_71) to capitalize on its lower cost_per_outcome of $3.93, which outperforms the Parbhani campaign."
+  }
+}

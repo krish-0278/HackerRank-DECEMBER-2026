@@ -1,0 +1,251 @@
+{
+  "case_id": "case_314",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "decision_deadline": "2026-11-18",
+  "retrieved_scope_ids": [
+    "scope_1234",
+    "scope_1235",
+    "scope_1236"
+  ],
+  "eligible_scope_ids": [
+    "scope_1235"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_139",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Try the release-notes workflow in the GitHub Copilot app",
+        "Run the assigned steps",
+        "check the result in your practice organization"
+      ],
+      "cta": "Download",
+      "visual_summary": "A video demonstration of the GitHub Copilot app interface on a computer screen. Text overlays read 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.' The mouse cursor clicks 'New automation', opens configuration settings for 'Changelog Draft' with weekly triggers, and runs the automated task generating release notes.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Shows GitHub Copilot app UI for automations with header 'Put repetitive work on...'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Mouse cursor clicks the 'New automation' button in the top right."
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "New automation configuration modal appears with fields for Name, Trigger, and Prompt."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Automation view opens showing the saved Changelog draft task and prompt summary."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "Copilot generates automated response steps and filters merged pull requests for the release-note draft."
+        }
+      ],
+      "detected_attributes": [
+        "software demo",
+        "desktop UI",
+        "workflow automation",
+        "GitHub Copilot app",
+        "release notes generator",
+        "light mode interface"
+      ]
+    },
+    {
+      "ad_id": "ad_140",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Install the GitHub Copilot app",
+        "open the assigned workflow in your practice organization",
+        "verify its output"
+      ],
+      "cta": "Download",
+      "visual_summary": "A video demonstrating the GitHub Copilot app UI on a computer screen. The background is a soft gradient with a dotted pattern at the bottom. Text overlays read 'GITHUB COPILOT APP' and 'A single change, scaled across the stack.' The interface shows repository selections, chat sessions, and automated workflow outputs.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Text overlay 'GITHUB COPILOT APP' and 'A single' with GitHub Copilot desktop interface visible below."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Text overlay updates to 'A single change, scaled across'."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text reads 'A single change, scaled across the stack.' with cursor selecting repositories in the UI."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Cursor selects 'github/release-dashboard' from the repository dropdown."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Input box showing prompt 'Add saved views to the release dashboard. Let user'."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Interface updates showing saved dashboard views and orchestration progress."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Session log displays coordination across repositories and completed changes on separate branches."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Cursor clicks 'Saved views UI' showing code changes, file edits, and a 'Create PR' button."
+        }
+      ],
+      "detected_attributes": [
+        "product: GitHub Copilot app",
+        "language: en",
+        "ui_element: desktop app interface",
+        "opening_shot: GitHub Copilot desktop application window"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_314",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 152
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 224
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_314",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-11-15, secondary workflow_verification_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1235",
+        "detail": "Northeast allocation is $130 using ad_139 with a cost per outcome of $4.53 and workflow verification failure rate of 10.53%."
+      },
+      {
+        "source_id": "scope_1234",
+        "detail": "Ineligible scope (Northeast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1236",
+        "detail": "Ineligible scope (West Coast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Candidate ad variant in scope_1235"
+      },
+      {
+        "source_id": "delivery_2173",
+        "detail": "Delivery for ad_139 in scope_1235 ($290.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_4564",
+        "detail": "Qualifying outcome snapshot for ad_139"
+      },
+      {
+        "source_id": "secondary-report_2212",
+        "detail": "Secondary metric snapshot for ad_139"
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Candidate ad variant in scope_1235"
+      },
+      {
+        "source_id": "delivery_2174",
+        "detail": "Delivery for ad_140 in scope_1235 ($290.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_4566",
+        "detail": "Qualifying outcome snapshot for ad_140"
+      },
+      {
+        "source_id": "secondary-report_2213",
+        "detail": "Secondary metric snapshot for ad_140"
+      },
+      {
+        "source_id": "delivery_2175",
+        "detail": "Ineligible scope delivery (ad_140 in scope_1236, count=104)"
+      },
+      {
+        "source_id": "delivery_2176",
+        "detail": "Delivery extract delivery_2176 serves as the reference benchmark report."
+      }
+    ],
+    "rationale": "Based on delivery_2176 as the reference extract, past campaign metrics provide a usable benchmark for this client. Spend all $130 in the Northeast market using ad_139 for first verified assigned workflows after install."
+  }
+}

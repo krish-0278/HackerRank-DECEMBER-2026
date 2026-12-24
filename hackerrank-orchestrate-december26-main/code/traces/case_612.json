@@ -1,0 +1,354 @@
+{
+  "case_id": "case_612",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "decision_deadline": "2026-03-17",
+  "retrieved_scope_ids": [
+    "scope_1371",
+    "scope_1372"
+  ],
+  "eligible_scope_ids": [
+    "scope_1371"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [
+      {
+        "ad_id": "ad_196",
+        "scope_id": "scope_1371",
+        "quote_usd": 145,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_197",
+        "scope_id": "scope_1371",
+        "quote_usd": 145,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [
+      {
+        "label": "Rollout-ready creative price-led vs unpriced BYOP A/B test",
+        "arm_media_cost_usd": 72.5,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-03-13",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": 7
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1371",
+        "limit_id": "ad-limit_802",
+        "requirement_summary": "Signed trafficking handoff for both trial variants. The price-led slot is cleared only if starting monthly price and four-line qualifier are legible on screen."
+      },
+      {
+        "scope_id": "scope_1371",
+        "limit_id": "ad-limit_801",
+        "requirement_summary": "Signed trafficking handoff for both trial variants. The price-led slot is cleared only if starting monthly price and four-line qualifier are legible on screen."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_196",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check which of your household’s unlocked phones qualify before transferring four lines."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "AT&T blue background featuring the AT&T globe logo transitioning to white, followed by white and dark blue text reading 'Same phones. New plan.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "AT&T globe logo in light blue against a blue background."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "AT&T globe logo turns white."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "White text appears on blue background: 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "'New plan.' text transitions from white to dark blue."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Final text display with 'Same phones.' in white and 'New plan.' in dark blue."
+        }
+      ],
+      "detected_attributes": [
+        "at&t blue",
+        "globe logo",
+        "text overlay",
+        "english",
+        "animated typography"
+      ]
+    },
+    {
+      "ad_id": "ad_197",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "Same phones. New plan.",
+        "Learn how to get AT&T unlimited starting at"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "Video with blue AT&T branded backgrounds featuring text animations ('Same phones. New plan.'), a hand holding up multiple colored smartphones with cases, and transitioning to promotional text regarding AT&T unlimited plans with the AT&T logo.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Solid blue background with AT&T globe logo outline."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Solid blue background with filled white AT&T globe logo."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay appears on blue background: 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Transition animation of the word 'New plan.'"
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Static shot of text overlay 'Same phones. New plan.'"
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Hand holding up multiple phones in colorful cases (white, green, blue, orange)."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Blue background with AT&T logo at the top and subtle wave graphic at the bottom."
+        },
+        {
+          "timestamp": "00:07.4",
+          "description": "AT&T logo and text: 'Learn how to get AT&T unlimited starting at'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: colored phone cases",
+        "opening_shot: AT&T logo on blue background",
+        "language: en"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 145,
+      "available_for_test_usd": 145,
+      "fits_budget": true,
+      "budget_margin_usd": 0
+    }
+  ],
+  "output": {
+    "case_id": "case_612",
+    "allocations_json": [],
+    "unallocated_budget_usd": 145,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "CTA",
+        "proposed_change": "Update CTA from 'Shop Now' to 'Learn More' to align with the higher-performing conversion path observed in the test.",
+        "reference": "ab-test_612",
+        "reason": "The 'Shop Now' variant (ad_197) achieved a lower CPO of $23.07 compared to $31.57 for ad_196, but the 'Learn More' CTA demonstrated higher engagement in the video segments.",
+        "source_id": "ad_197"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "ad_197",
+          "ad_196"
+        ],
+        "varied": [
+          "CTA",
+          "Visual presentation of phone hardware"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "ad_197 outperformed ad_196 with a CPO of $23.07 vs $31.57 and a lower transfer failure rate of 6.45%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Price-led creative",
+          "Unpriced BYOP creative"
+        ],
+        "varied": [
+          "Pricing visibility"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "CTA",
+          "Offer"
+        ],
+        "decision_rule": "Test price-led vs unpriced BYOP creative to determine if explicit pricing improves conversion efficiency within the $145 budget.",
+        "estimated_cost_usd": 145,
+        "available_for_test_usd": 145,
+        "fits_budget": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_612",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-03-13, secondary number_transfer_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1371",
+        "detail": "Eligible scope (Dallas–Fort Worth, instagram_feed); cap 145"
+      },
+      {
+        "source_id": "scope_1372",
+        "detail": "Ineligible scope (Houston, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_196",
+        "detail": "Achieved 19 outcomes at $31.57 CPO with a 7.35% transfer failure rate."
+      },
+      {
+        "source_id": "delivery_2360",
+        "detail": "Delivery for ad_196 in scope_1371 ($599.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_5228",
+        "detail": "Qualifying outcome snapshot for ad_196"
+      },
+      {
+        "source_id": "secondary-report_2371",
+        "detail": "Secondary metric snapshot for ad_196"
+      },
+      {
+        "source_id": "ad-limit_801",
+        "detail": "Active ad limit for ad_196 in scope_1371"
+      },
+      {
+        "source_id": "ad_197",
+        "detail": "Achieved 26 outcomes at $23.07 CPO with a 6.45% transfer failure rate."
+      },
+      {
+        "source_id": "delivery_2361",
+        "detail": "Delivery for ad_197 in scope_1371 ($599.76 spend)"
+      },
+      {
+        "source_id": "outcome-report_5229",
+        "detail": "Qualifying outcome snapshot for ad_197"
+      },
+      {
+        "source_id": "secondary-report_2372",
+        "detail": "Secondary metric snapshot for ad_197"
+      },
+      {
+        "source_id": "ad-limit_802",
+        "detail": "Active ad limit for ad_197 in scope_1371"
+      },
+      {
+        "source_id": "delivery_2362",
+        "detail": "Ineligible scope delivery (ad_151 in scope_1372, count=45)"
+      },
+      {
+        "source_id": "ab-test_612",
+        "detail": "Completed A/B test comparing ad_197 and ad_196 in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "video-segment_540",
+        "detail": "Segment 1700-2883ms: 11585->9152 playbacks, 35 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_541",
+        "detail": "Segment 2883-4326ms: 9152->7182 playbacks, 59 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_542",
+        "detail": "Segment 4326-5400ms: 7182->6371 playbacks, 47 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_537",
+        "detail": "Segment 7200-8607ms: 12526->9895 playbacks, 40 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_538",
+        "detail": "Segment 8607-10323ms: 9895->7766 playbacks, 66 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_539",
+        "detail": "Segment 10323-11600ms: 7766->6889 playbacks, 53 CTA clicks"
+      }
+    ],
+    "rationale": "The A/B test (ab-test_612) confirms that ad_197 is the superior performer for the Dallas–Fort Worth market, delivering a significantly lower CPO of $23.07. Both variants met the secondary transfer failure rate requirement of <10%. We recommend proceeding with ad_197 and testing pricing transparency in the next phase to further optimize conversion."
+  }
+}

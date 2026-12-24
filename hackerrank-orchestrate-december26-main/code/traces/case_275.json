@@ -1,0 +1,281 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "decision_deadline": "2026-04-30",
+  "retrieved_scope_ids": [
+    "scope_257",
+    "scope_258"
+  ],
+  "eligible_scope_ids": [
+    "scope_257"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_75",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Could the Kangoo E-Tech electric work for your next route?",
+        "Get a closer line at the van before you book a test drive."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A white Renault Kangoo Van parked against a grey studio background. Text overlay at the top left reads \"RENAULT KANGOO VAN\". The Renault diamond logo watermark is visible at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "studio background",
+        "renault logo",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_76",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run a small fleet?",
+        "Book a Kangoo E-Tech electric test drive",
+        "with a participating Renault dealer",
+        "and see how it fits your workday."
+      ],
+      "cta": "Book Now",
+      "visual_summary": "A white Renault Kangoo E-Tech Electric van parked outdoors on a street next to a blue brick building and a green wall under a clear blue sky. Text overlay reads 'RENAULT KANGOO E-TECH ELECTRIC' in the top left, and the Renault diamond logo appears in white at the bottom right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "Renault",
+        "automotive",
+        "fleet",
+        "test drive",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_77",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Take the road less paved.",
+        "Experience a 72-hour test drive in the Ranger Plug-In Hybrid."
+      ],
+      "cta": "Book Now",
+      "visual_summary": "An orange Ford Ranger Plug-In Hybrid parked on wet ground against a backdrop of green mountains and overcast skies. Two award badges are visible on the upper left. The lower half of the image is black with blue text reading 'DO MORE. BOOK A 72HR TEST DRIVE.' and white text reading 'FORD RANGER PLUG-IN HYBRID' and 'READY SET Ford'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "orange pickup truck",
+        "plug-in hybrid",
+        "automotive",
+        "mountain landscape",
+        "english"
+      ]
+    },
+    {
+      "ad_id": "ad_78",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "The E-Transit Custom is the ultimate electrified workhorse.",
+        "Eligible for the £5,000 Gov Plug-in Van Grant.",
+        "Find out more today"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A still image showing a white Ford E-Transit Custom parked on a city street with its rear doors open, illuminating the cargo area filled with boxes. Two people are standing near the back, unloading items. The bottom half of the image features a black background with blue text overlay reading \"CLOCK IN, FULLY CHARGED\", white text reading \"Discover more today\", \"ALL-ELECTRIC FORD E-TRANSIT CUSTOM\", and the \"READY SET Ford\" logo.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white van",
+        "electric vehicle",
+        "commercial vehicle",
+        "still image",
+        "text overlay",
+        "blue text"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_275",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 22
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "Visual and Copy",
+        "proposed_change": "Maintain the outdoor street setting showing the white Renault Kangoo E-Tech van with clear branding, and use the direct call to book a test drive as seen in ad_76.",
+        "reference": "ad_76",
+        "reason": "Ad_76 successfully meets the secondary dealer no-show rate rule with a 13.64% rate, whereas ad_75 failed.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_275",
+        "detail": "cost_per_outcome budget $155, cutoff 2026-04-26, secondary dealer_no_show_rate <= 18%"
+      },
+      {
+        "source_id": "scope_257",
+        "detail": "Greater London scope allocated $130 to ad_76 with $25 remaining unallocated."
+      },
+      {
+        "source_id": "scope_258",
+        "detail": "Ineligible scope (West Midlands, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Candidate ad variant in scope_257"
+      },
+      {
+        "source_id": "delivery_719",
+        "detail": "Delivery for ad_75 in scope_257 ($120 spend)"
+      },
+      {
+        "source_id": "outcome-report_1494",
+        "detail": "Qualifying outcome snapshot for ad_75"
+      },
+      {
+        "source_id": "secondary-report_816",
+        "detail": "Secondary metric snapshot for ad_75"
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Ad 76 achieved a cost per outcome of $6.32 and met the secondary no-show rate limit at 13.64%."
+      },
+      {
+        "source_id": "delivery_720",
+        "detail": "Delivery for ad_76 in scope_257 ($120 spend)"
+      },
+      {
+        "source_id": "outcome-report_1496",
+        "detail": "Qualifying outcome snapshot for ad_76"
+      },
+      {
+        "source_id": "secondary-report_817",
+        "detail": "Secondary metric snapshot for ad_76"
+      },
+      {
+        "source_id": "delivery_721",
+        "detail": "Ineligible scope delivery (ad_76 in scope_258, count=25)"
+      },
+      {
+        "source_id": "ad_78",
+        "detail": "Peer benchmark ad (Ford Pro UK)"
+      },
+      {
+        "source_id": "delivery_2211",
+        "detail": "Peer benchmark delivery in scope_1260"
+      },
+      {
+        "source_id": "scope_1260",
+        "detail": "Peer benchmark scope (Greater London)"
+      },
+      {
+        "source_id": "ad_77",
+        "detail": "Peer benchmark ad (Ford Pro UK)"
+      },
+      {
+        "source_id": "delivery_730",
+        "detail": "Peer benchmark delivery in scope_267"
+      },
+      {
+        "source_id": "scope_267",
+        "detail": "Peer benchmark scope (Greater London)"
+      },
+      {
+        "source_id": "delivery_731",
+        "detail": "Peer benchmark delivery in scope_268"
+      },
+      {
+        "source_id": "scope_268",
+        "detail": "Peer benchmark scope (West Midlands)"
+      },
+      {
+        "source_id": "delivery_732",
+        "detail": "Peer benchmark delivery in scope_269"
+      },
+      {
+        "source_id": "scope_269",
+        "detail": "Peer benchmark scope (Greater London)"
+      },
+      {
+        "source_id": "delivery_733",
+        "detail": "Peer benchmark delivery in scope_270"
+      },
+      {
+        "source_id": "scope_270",
+        "detail": "Peer benchmark scope (West Midlands)"
+      }
+    ],
+    "rationale": "For Greater London, fund ad_76 with $130 as it successfully meets the dealer no-show rate threshold (13.64% <= 18%) with a cost per outcome of $6.32, while ad_75 failed the secondary rule. Borrow the outdoor setting and clear fleet-focused call-to-action from ad_76 to drive eligible Kangoo E-Tech test drives. Count one attended test drive in the featured trim per eligible business."
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "case_id": "case_268",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "decision_deadline": "2026-11-16",
+  "retrieved_scope_ids": [
+    "scope_1196",
+    "scope_1197"
+  ],
+  "eligible_scope_ids": [
+    "scope_1196"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_202",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "Put repetitive work on auto-repeat."
+      ],
+      "cta": "Download",
+      "visual_summary": "A video displaying the GitHub Copilot App interface on a desktop window with light background and a gradient bottom border. The top text reads 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.'. The cursor clicks on 'New automation', opening a modal configuration window to set up a new workflow with trigger options.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "GitHub Copilot App interface showing the Automations dashboard with a cursor hovering over the 'New automation' button."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Top text updates to 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Cursor clicks on the 'New automation' green button."
+        },
+        {
+          "timestamp": "00:03.3",
+          "description": "A 'New automation' modal dialog pops up over the main app window with name, trigger, time, day, and prompt settings."
+        },
+        {
+          "timestamp": "00:03.6",
+          "description": "Modal field fills in with 'Changelog Dr' as the automation name."
+        }
+      ],
+      "detected_attributes": [
+        "desktop UI",
+        "software application",
+        "GitHub Copilot",
+        "automation workflow",
+        "light mode"
+      ]
+    },
+    {
+      "ad_id": "ad_203",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization."
+      ],
+      "cta": "Download",
+      "visual_summary": "A video demonstrating the GitHub Copilot App desktop interface on a Mac window. Text overlays at the top read \"GITHUB COPILOT APP\" and \"Put repetitive work on auto-repeat.\" The mouse cursor navigates through the automations screen, creates a new automation named \"Changelog Draft\", configures weekly triggers, and runs the workflow to summarize merged PRs into a release-note draft.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Initial view of GitHub Copilot App automations dashboard with text \"Put repetitive...\""
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Dashboard view showing existing automations like Issue triage, Changelog draft, Repo audit."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Headline updates to \"Put repetitive work on auto-repeat.\""
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Mouse cursor hovers over and clicks the green \"New automation\" button."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Transition showing the creation modal opening."
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Modal filled out with automation name \"Changelog Draft\", weekly trigger set to Friday at 10:00 AM."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Automation created view showing the changelog workflow configuration."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "Workflow execution showing Copilot reviewing merged PRs and drafting release notes."
+        }
+      ],
+      "detected_attributes": [
+        "github copilot app",
+        "desktop interface",
+        "automation workflow",
+        "changelog draft",
+        "software development tool"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_268",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "workflow video cut",
+        "proposed_change": "Keep the workflow execution segment visible and refine the desktop interface display around timestamp 08.5 to maintain high engagement.",
+        "source_id": "delivery_2123"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_268",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Different video cuts and interaction segments tested under delivery_2123 (ad_203) and delivery_2122 (ad_202)."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_203, deliveries delivery_2123): $419.46 spend, 64 outcomes ($6.55 CPO), secondary 8.16% (24/294, passes <= 12%) | arm_02 (ad_202, deliveries delivery_2122): $419.46 spend, 47 outcomes ($8.92 CPO), secondary 8.2% (25/305, passes <= 12%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_268",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-11-13, secondary workflow_verification_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1196",
+        "detail": "Scope 1196 in the Northeast is allocated 130 USD for ad_203."
+      },
+      {
+        "source_id": "scope_1197",
+        "detail": "Ineligible scope (West Coast, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_202",
+        "detail": "Candidate ad variant in scope_1196"
+      },
+      {
+        "source_id": "delivery_2122",
+        "detail": "Delivery for ad_202 in scope_1196 ($419.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5238",
+        "detail": "Qualifying outcome snapshot for ad_202"
+      },
+      {
+        "source_id": "secondary-report_2170",
+        "detail": "Secondary metric snapshot for ad_202"
+      },
+      {
+        "source_id": "ad-limit_831",
+        "detail": "Active ad limit for ad_202 in scope_1196"
+      },
+      {
+        "source_id": "ad_203",
+        "detail": "Candidate ad variant in scope_1196"
+      },
+      {
+        "source_id": "delivery_2123",
+        "detail": "Delivery for ad_203 in scope_1196 ($419.46 spend)"
+      },
+      {
+        "source_id": "outcome-report_5239",
+        "detail": "Qualifying outcome snapshot for ad_203"
+      },
+      {
+        "source_id": "secondary-report_2171",
+        "detail": "Secondary metric snapshot for ad_203"
+      },
+      {
+        "source_id": "ad-limit_832",
+        "detail": "Active ad limit for ad_203 in scope_1196"
+      },
+      {
+        "source_id": "delivery_2124",
+        "detail": "Ineligible scope delivery (ad_141 in scope_1197, count=102)"
+      },
+      {
+        "source_id": "ab-test_268",
+        "detail": "Analyzed comparison ab-test_268 shows arm_01 (ad_203) achieving a $6.55 CPO versus arm_02 (ad_202) at $8.92 CPO."
+      },
+      {
+        "source_id": "video-segment_570",
+        "detail": "Segment 2700-3819ms: 6659->5260 playbacks, 26 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_571",
+        "detail": "Segment 3819-5184ms: 5260->4128 playbacks, 44 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_572",
+        "detail": "Segment 5184-6200ms: 4128->3662 playbacks, 35 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_567",
+        "detail": "Segment 8700-9627ms: 7468->5899 playbacks, 30 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_568",
+        "detail": "Segment 9627-10758ms: 5899->4630 playbacks, 50 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_569",
+        "detail": "Segment 10758-11600ms: 4630->4107 playbacks, 40 CTA clicks"
+      }
+    ],
+    "rationale": "Ad_203 can go live today with its proven $6.55 CPO and 8.16% failure rate, outperforming ad_202's $8.92 CPO in the completed A/B test. The winning creative features the GitHub Copilot App desktop interface and workflow execution, verified through delivery_2123."
+  }
+}

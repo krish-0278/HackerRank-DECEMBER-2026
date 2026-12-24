@@ -1,0 +1,225 @@
+{
+  "case_id": "case_211",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieved_scope_ids": [
+    "scope_769",
+    "scope_770",
+    "scope_771"
+  ],
+  "eligible_scope_ids": [
+    "scope_769",
+    "scope_770"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_211",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": 6437.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 728
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": 3525.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 714
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 3161.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1992
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 364,
+        "primary": {
+          "name": "net_value",
+          "value": 7893.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 924
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_211",
+        "detail": "Ad variant ad_51 in scope_770 generated a net value of 7893.62 USD with a late gift delivery rate of 4.55%."
+      },
+      {
+        "source_id": "scope_769",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 0"
+      },
+      {
+        "source_id": "scope_770",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 125"
+      },
+      {
+        "source_id": "scope_771",
+        "detail": "Ineligible scope (Midwest, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_769"
+      },
+      {
+        "source_id": "delivery_1490",
+        "detail": "Delivery for ad_50 in scope_769 ($1570.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3135",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1559",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_769"
+      },
+      {
+        "source_id": "delivery_1491",
+        "detail": "Delivery for ad_51 in scope_769 ($1570.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3137",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1560",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "delivery_1492",
+        "detail": "Delivery for ad_50 in scope_770 ($1570.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3139",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1561",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "delivery_1493",
+        "detail": "Delivery for ad_51 in scope_770 ($1570.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3141",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1562",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "delivery_1495",
+        "detail": "Ineligible scope delivery (ad_51 in scope_771, count=476)"
+      }
+    ],
+    "rationale": "The next spend should be backed by scope_770 using ad_51, which achieved 7893.62 USD in net value and a late gift delivery rate of 4.55% meeting the <=8% secondary rule. The breakdown by ad variant and scope matters most to isolate high-performing regional playsets."
+  }
+}

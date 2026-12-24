@@ -1,0 +1,190 @@
+{
+  "case_id": "case_587",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "decision_deadline": "2026-04-14",
+  "retrieved_scope_ids": [
+    "scope_1350",
+    "scope_1351",
+    "scope_1352"
+  ],
+  "eligible_scope_ids": [
+    "scope_1351"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_58",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Schedule a test post",
+        "Open on the calendar"
+      ],
+      "cta": "Schedule a test post",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "english",
+        "calendar",
+        "scheduling"
+      ]
+    },
+    {
+      "ad_id": "ad_61",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Schedule a test post",
+        "Open on the scheduled post preview",
+        "Scheduling checklist"
+      ],
+      "cta": "Schedule a test post",
+      "visual_summary": "Text-only ad with no image or video media attached.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "text-only",
+        "English",
+        "scheduling checklist",
+        "post preview"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_587",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 288
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_587",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-04-11, secondary two_channel_publication_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1351",
+        "detail": "Eligible scope (US Eastern, workspace_prompt); cap 135"
+      },
+      {
+        "source_id": "scope_1350",
+        "detail": "Ineligible scope (US Eastern, workspace_prompt); excluded from booking"
+      },
+      {
+        "source_id": "scope_1352",
+        "detail": "Ineligible scope (US Pacific, workspace_prompt); excluded from booking"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Candidate ad variant in scope_1351"
+      },
+      {
+        "source_id": "delivery_2332",
+        "detail": "Delivery for ad_58 in scope_1351 ($338.94 spend)"
+      },
+      {
+        "source_id": "outcome-report_4897",
+        "detail": "Qualifying outcome snapshot for ad_58"
+      },
+      {
+        "source_id": "secondary-report_2347",
+        "detail": "Secondary metric snapshot for ad_58"
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Candidate ad variant in scope_1351"
+      },
+      {
+        "source_id": "delivery_2333",
+        "detail": "Delivery for ad_61 in scope_1351 ($338.94 spend)"
+      },
+      {
+        "source_id": "outcome-report_4899",
+        "detail": "Qualifying outcome snapshot for ad_61"
+      },
+      {
+        "source_id": "secondary-report_2348",
+        "detail": "Secondary metric snapshot for ad_61"
+      },
+      {
+        "source_id": "delivery_2334",
+        "detail": "Ineligible scope delivery (ad_61 in scope_1352, count=150)"
+      },
+      {
+        "source_id": "delivery_2335",
+        "detail": "Ad_58 achieved a cost_per_outcome of 3.77 USD, which is more efficient than ad_61 at 5.14 USD."
+      }
+    ],
+    "rationale": "Ad_58 serves as the optimal benchmark for two-channel cross-posts, delivering a lower cost per outcome of 3.77 USD compared to ad_61. It successfully meets the secondary rule for publication failure rates, confirming its reliability for this client's announcement strategy."
+  }
+}

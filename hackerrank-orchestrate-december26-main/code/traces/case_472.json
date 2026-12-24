@@ -1,0 +1,227 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "decision_deadline": "2026-12-20",
+  "retrieved_scope_ids": [
+    "scope_949",
+    "scope_950"
+  ],
+  "eligible_scope_ids": [
+    "scope_949",
+    "scope_950"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": true,
+    "unit_values": [
+      {
+        "ad_id": "ad_50",
+        "value_usd": 26,
+        "effective_on": null
+      },
+      {
+        "ad_id": "ad_51",
+        "value_usd": 26,
+        "effective_on": null
+      }
+    ],
+    "block_quotes": [
+      {
+        "ad_id": "ad_51",
+        "scope_id": "scope_949",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      },
+      {
+        "ad_id": "ad_50",
+        "scope_id": "scope_949",
+        "quote_usd": 62,
+        "whole_outcome_projection": false
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_472",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 510
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "spend_usd": 588.16,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "element": "ad_copy",
+        "proposed_change": "Use copy 'Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.' with 'Shop Now' CTA.",
+        "reference": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+        "reason": "ad_51 yielded higher net value than ad_50 in scope_949 ($4,230.40 vs $2,982.40) while passing the late gift delivery limit.",
+        "source_id": "ad_51"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_472",
+        "detail": "net_value budget $125, cutoff 2026-12-17, secondary late_gift_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_949",
+        "detail": "ad_51 delivered $4,230.40 net value in Northeast (scope_949) with a 5.45% late gift delivery rate."
+      },
+      {
+        "source_id": "scope_950",
+        "detail": "ad_51 delivered $2,323.84 net value in Midwest (scope_950) with a 5.43% late gift delivery rate."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_949"
+      },
+      {
+        "source_id": "delivery_1766",
+        "detail": "Delivery for ad_50 in scope_949 ($553.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_3711",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_1835",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad-limit_368",
+        "detail": "Active ad limit for ad_50 in scope_949"
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Candidate ad variant in scope_949"
+      },
+      {
+        "source_id": "delivery_1767",
+        "detail": "Delivery for ad_51 in scope_949 ($553.6 spend)"
+      },
+      {
+        "source_id": "outcome-report_3713",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1836",
+        "detail": "Secondary metric snapshot for ad_51"
+      },
+      {
+        "source_id": "ad-limit_369",
+        "detail": "Active ad limit for ad_51 in scope_949"
+      },
+      {
+        "source_id": "delivery_1768",
+        "detail": "Delivery for ad_51 in scope_950 ($588.16 spend)"
+      },
+      {
+        "source_id": "outcome-report_3715",
+        "detail": "Qualifying outcome snapshot for ad_51"
+      },
+      {
+        "source_id": "secondary-report_1837",
+        "detail": "Secondary metric snapshot for ad_51"
+      }
+    ],
+    "rationale": "The team should fund creative ad_51, allocating $62 in the Northeast (scope_949) and $35 in the Midwest (scope_950). In scope_949, ad_51 generated $4,230.40 in net value outperforming ad_50 ($2,982.40), while maintaining a 5.45% late gift delivery rate. In scope_950, ad_51 produced $2,323.84 in net value with a 5.43% late gift delivery rate, meeting all secondary criteria."
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "case_id": "case_396",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "decision_deadline": "2026-08-23",
+  "retrieved_scope_ids": [
+    "scope_898",
+    "scope_899"
+  ],
+  "eligible_scope_ids": [
+    "scope_898",
+    "scope_899"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_396",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 462
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 822
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "spend_usd": 508.27,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 434
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "proposed_change": "Fund ad_46 for the Northeast market to drive unique confirmed AI factory guide downloads.",
+        "reference": "ad_46",
+        "reason": "Ad_46 yields a strong cost per outcome of $3.60 with a failed guide delivery rate of 6.06%, comfortably below the 8% limit.",
+        "source_id": "scope_898"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_396",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-20, secondary failed_guide_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_898",
+        "detail": "Ad_46 in the Northeast market achieved a CPO of $3.60 and a failed guide delivery rate of 6.06%."
+      },
+      {
+        "source_id": "scope_899",
+        "detail": "Eligible scope (West Coast, linkedin_feed); cap 35"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Candidate ad variant in scope_898"
+      },
+      {
+        "source_id": "delivery_1693",
+        "detail": "Delivery for ad_46 in scope_898 ($478.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3558",
+        "detail": "Qualifying outcome snapshot for ad_46"
+      },
+      {
+        "source_id": "secondary-report_1762",
+        "detail": "Secondary metric snapshot for ad_46"
+      },
+      {
+        "source_id": "ad-limit_318",
+        "detail": "Active ad limit for ad_46 in scope_898"
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Candidate ad variant in scope_898"
+      },
+      {
+        "source_id": "delivery_1694",
+        "detail": "Delivery for ad_47 in scope_898 ($478.38 spend)"
+      },
+      {
+        "source_id": "outcome-report_3560",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1763",
+        "detail": "Secondary metric snapshot for ad_47"
+      },
+      {
+        "source_id": "ad-limit_319",
+        "detail": "Active ad limit for ad_47 in scope_898"
+      },
+      {
+        "source_id": "delivery_1695",
+        "detail": "Delivery for ad_47 in scope_899 ($508.27 spend)"
+      },
+      {
+        "source_id": "outcome-report_3562",
+        "detail": "Qualifying outcome snapshot for ad_47"
+      },
+      {
+        "source_id": "secondary-report_1764",
+        "detail": "Secondary metric snapshot for ad_47"
+      }
+    ],
+    "rationale": "Ad_46 should be funded in the Northeast market where it delivers a lower cost per outcome of $3.60 while keeping the failed guide delivery rate well under the 8% threshold."
+  }
+}

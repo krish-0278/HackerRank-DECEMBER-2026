@@ -1,0 +1,215 @@
+{
+  "case_id": "case_449",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "decision_deadline": "2026-09-29",
+  "retrieved_scope_ids": [
+    "scope_206",
+    "scope_207"
+  ],
+  "eligible_scope_ids": [
+    "scope_206"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_173",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check available Air Monarch IV sizes before ordering.",
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single still image displaying a white Nike Air Monarch IV sneaker with dark navy blue accents and swoosh logo on a clean white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "footwear",
+        "sneaker",
+        "white and navy",
+        "Nike",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_92",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "A trainer for days on and off the field.",
+        "See available sizes for the Nike Air Monarch IV."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A single Nike Air Monarch IV athletic shoe in white with navy blue accents displayed against a plain white background, viewed from the side.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "white and navy",
+        "sneaker",
+        "footwear",
+        "studio shot"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_449",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 545
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “Check available Air Monarch IV sizes before ordering.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "arm_01 (ad_92, deliveries delivery_643): $638.85 spend, 65 outcomes ($9.83 CPO), secondary 9.35% (50/535, passes <= 10%) | arm_02 (ad_173, deliveries delivery_644,delivery_645): $638.85 spend, 120 outcomes ($5.32 CPO), secondary 9.17% (50/545, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_449",
+        "detail": "cost_per_outcome budget $125, cutoff 2026-09-26, secondary eligible_air_monarch_iv_return_rate <= 10%"
+      },
+      {
+        "source_id": "scope_206",
+        "detail": "scope_206 in California is the targeted market for the Air Monarch IV sizing messaging test."
+      },
+      {
+        "source_id": "scope_207",
+        "detail": "Ineligible scope (New York, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant in scope_206"
+      },
+      {
+        "source_id": "delivery_643",
+        "detail": "Delivery for ad_92 in scope_206 ($638.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1342",
+        "detail": "Qualifying outcome snapshot for ad_92"
+      },
+      {
+        "source_id": "secondary-report_737",
+        "detail": "Secondary metric snapshot for ad_92"
+      },
+      {
+        "source_id": "ad_173",
+        "detail": "ad_173 achieved a CPO of $5.32 and an eligible Air Monarch IV return rate of 9.17% in scope_206."
+      },
+      {
+        "source_id": "delivery_644",
+        "detail": "Delivery for ad_173 in scope_206 ($638.85 spend)"
+      },
+      {
+        "source_id": "delivery_645",
+        "detail": "Delivery for ad_173 in scope_206 ($638.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1344",
+        "detail": "Qualifying outcome snapshot for ad_173"
+      },
+      {
+        "source_id": "outcome-report_1346",
+        "detail": "Qualifying outcome snapshot for ad_173"
+      },
+      {
+        "source_id": "secondary-report_738",
+        "detail": "Secondary metric snapshot for ad_173"
+      },
+      {
+        "source_id": "secondary-report_739",
+        "detail": "Secondary metric snapshot for ad_173"
+      },
+      {
+        "source_id": "delivery_646",
+        "detail": "Ineligible scope delivery (ad_93 in scope_207, count=174)"
+      },
+      {
+        "source_id": "ab-test_449",
+        "detail": "A/B test ab-test_449 confirmed arm_02 (ad_173) reduced CPO to $5.32 compared to $9.83 for arm_01 (ad_92)."
+      }
+    ],
+    "rationale": "Completed test ab-test_449 confirms that adding the size check copy in ad_173 (arm_02) significantly improves outcome efficiency ($5.32 CPO vs $9.83 for ad_92). Additionally, ad_173 complies with the secondary constraint with a 9.17% return rate (<= 10%). The $125 budget is therefore allocated to deploy ad_173 in scope_206."
+  }
+}

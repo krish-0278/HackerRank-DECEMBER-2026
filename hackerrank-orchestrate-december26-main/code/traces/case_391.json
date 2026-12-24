@@ -1,0 +1,336 @@
+{
+  "case_id": "case_391",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "decision_deadline": "2026-07-07",
+  "retrieved_scope_ids": [
+    "scope_1275",
+    "scope_1276"
+  ],
+  "eligible_scope_ids": [
+    "scope_1275"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Atlanta first-basket creative follow-up A/B test",
+        "arm_media_cost_usd": 80,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-07-04",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1275",
+        "limit_id": "ad-limit_940",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+      },
+      {
+        "scope_id": "scope_1275",
+        "limit_id": "ad-limit_939",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_220",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check delivery for your ZIP code before building your first Amazon Grocery basket."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman stands outside her front door near Amazon Grocery paper bags, then holds a smartphone displaying the Amazon app with green overlay text 'Low prices, every day', and later leans against a kitchen counter next to a white ceramic mug.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman opening front door with Amazon Grocery paper bags placed on the porch."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Woman stepping out from the front door holding a smartphone."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up of the woman speaking outdoors."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Close-up of smartphone screen showing the Amazon app interface with green text overlay 'Low prices, every day'."
+        },
+        {
+          "timestamp": "00:05.1",
+          "description": "Woman leaning on a wooden kitchen counter next to a white coffee mug."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Woman speaking in the kitchen while gesturing near the white mug."
+        },
+        {
+          "timestamp": "00:05.8",
+          "description": "Woman continuing to talk in the kitchen."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Woman gesturing with her hand near the white mug on the kitchen counter."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "smartphone ui",
+        "grocery bags",
+        "kitchen setting",
+        "female talent"
+      ]
+    },
+    {
+      "ad_id": "ad_221",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "Low prices, every day."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out of a house entrance where multiple Amazon Grocery paper bags are placed on the porch. The scene transitions to a smartphone screen displaying the Amazon app with 'Low prices, every day.' and an Amazon Grocery bag. Then, the woman stands inside a kitchen with two children surrounded by a table full of fresh produce, sandwiches, and snacks.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walks out of a front door toward Amazon Grocery paper bags placed on the porch."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Woman continues walking on the porch past the Amazon Grocery bags."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up of the woman speaking outdoors."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A hand holds a smartphone displaying the Amazon app interface with text 'Low prices, every day.' and an Amazon Grocery bag illustration."
+        },
+        {
+          "timestamp": "00:05.1",
+          "description": "Close-up on the smartphone screen showing the Amazon Grocery app screen."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Woman stands in a kitchen with children at a table laden with food items including sandwiches, fruits, and vegetables."
+        },
+        {
+          "timestamp": "00:05.8",
+          "description": "Woman talking in the kitchen while kids prepare food."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Kitchen scene showing assortment of fresh groceries on the counter."
+        }
+      ],
+      "detected_attributes": [
+        "amazon grocery",
+        "delivery",
+        "mobile app ui",
+        "fresh produce",
+        "household",
+        "english"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 160,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -160
+    }
+  ],
+  "output": {
+    "case_id": "case_391",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "visual_summary",
+        "proposed_change": "Adopt the visual sequence from ad_220 showing the woman leaning against a kitchen counter next to a white ceramic mug, which achieved a lower cost per outcome of 6.04 USD.",
+        "source_id": "case_391"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_221, deliveries delivery_2229): $664.08 spend, 82 outcomes ($8.1 CPO), secondary 6.38% (24/376, passes <= 10%) | arm_02 (ad_220, deliveries delivery_2230): $664.08 spend, 110 outcomes ($6.04 CPO), secondary 7.41% (32/432, passes <= 10%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_391",
+        "detail": "Ad ad_220 ran in arm_02 and achieved a cost per outcome of 6.04 USD with a 7.41% substitution rate."
+      },
+      {
+        "source_id": "scope_1275",
+        "detail": "Eligible scope (Atlanta, instagram_feed); cap 160"
+      },
+      {
+        "source_id": "scope_1276",
+        "detail": "Ineligible scope (Chicago, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_221",
+        "detail": "Candidate ad variant in scope_1275"
+      },
+      {
+        "source_id": "delivery_2229",
+        "detail": "Delivery for ad_221 in scope_1275 ($664.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_5274",
+        "detail": "Qualifying outcome snapshot for ad_221"
+      },
+      {
+        "source_id": "secondary-report_2257",
+        "detail": "Secondary metric snapshot for ad_221"
+      },
+      {
+        "source_id": "ad-limit_939",
+        "detail": "Active ad limit for ad_221 in scope_1275"
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Candidate ad variant in scope_1275"
+      },
+      {
+        "source_id": "delivery_2230",
+        "detail": "Delivery for ad_220 in scope_1275 ($664.08 spend)"
+      },
+      {
+        "source_id": "outcome-report_5275",
+        "detail": "Qualifying outcome snapshot for ad_220"
+      },
+      {
+        "source_id": "secondary-report_2258",
+        "detail": "Secondary metric snapshot for ad_220"
+      },
+      {
+        "source_id": "ad-limit_940",
+        "detail": "Active ad limit for ad_220 in scope_1275"
+      },
+      {
+        "source_id": "delivery_2231",
+        "detail": "Ineligible scope delivery (ad_83 in scope_1276, count=200)"
+      },
+      {
+        "source_id": "ab-test_391",
+        "detail": "Completed A/B comparison reported 2026-07-02"
+      },
+      {
+        "source_id": "video-segment_615",
+        "detail": "Segment 4900-6700ms: 11128->8791 playbacks, 42 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_616",
+        "detail": "Segment 6700-8895ms: 8791->6899 playbacks, 70 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_617",
+        "detail": "Segment 8895-10500ms: 6899->6120 playbacks, 56 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_618",
+        "detail": "Segment 4900-6700ms: 10902->8612 playbacks, 50 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_619",
+        "detail": "Segment 6700-8895ms: 8612->6759 playbacks, 83 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_620",
+        "detail": "Segment 8895-10500ms: 6759->5996 playbacks, 66 CTA clicks"
+      }
+    ],
+    "rationale": "Ad ad_220 can go live today as it outperformed ad_221 with a lower cost per outcome of 6.04 USD versus 8.10 USD while keeping the substitution rate under the 10% limit. The trial compared ad_221 and ad_220 under identical audiences and delivery dates. A clean follow-up test can isolate the kitchen counter scene at timestamp 00:05.1."
+  }
+}

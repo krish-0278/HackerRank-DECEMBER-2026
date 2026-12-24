@@ -1,0 +1,276 @@
+{
+  "case_id": "case_237",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "decision_deadline": "2026-12-13",
+  "retrieved_scope_ids": [
+    "scope_1181",
+    "scope_1182"
+  ],
+  "eligible_scope_ids": [
+    "scope_1181"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1181",
+        "limit_id": "ad-limit_677",
+        "requirement_summary": "Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "scope_id": "scope_1181",
+        "limit_id": "ad-limit_674",
+        "requirement_summary": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "scope_id": "scope_1181",
+        "limit_id": "ad-limit_676",
+        "requirement_summary": "The initial request was for the live postal booth cut."
+      },
+      {
+        "scope_id": "scope_1181",
+        "limit_id": "ad-limit_673",
+        "requirement_summary": "The initial request was for the live postal booth cut."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    },
+    {
+      "ad_id": "ad_23",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Cadbury Secret Santa vertical ad featuring a purple textured background with white dotted snowflake graphics and stitched border. Text at the top reads 'Send a free gift secretly to someone special.'. The 'Cadbury Secret Santa' logo is centered near the bottom with 'Search Cadbury Secret Santa' underneath. From around 00:01.4, an illustrated Santa Claus peeks in from the right side with a finger pressed to his lips in a shushing gesture.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white snowflake dots, top headline text, and Cadbury Secret Santa logo."
+        },
+        {
+          "timestamp": "00:01.4",
+          "description": "An illustrated Santa Claus peeks into the frame from the right side, holding a finger to his mouth to shush."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Santa continues peeking from the right side against the purple branded background."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte",
+        "flavor: chocolate",
+        "language: en",
+        "opening_shot: purple background with text and snowflakes",
+        "ui_element: logo and text footer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_237",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "on_screen_wording",
+        "proposed_change": "Retain the on-screen wording 'Send a free gift secretly' on the purple sign held by the postal worker.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_237",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-12-11, secondary rejected_eligible_area_claim_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1181",
+        "detail": "Eligible scope (Greater London, instagram_reels); cap 135"
+      },
+      {
+        "source_id": "scope_1182",
+        "detail": "Ineligible scope (West Midlands, instagram_reels); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "ad_21 shows a postal worker revealing a purple sign that says 'Send a free gift secretly' and meets the secondary rule with a 5% rejection rate."
+      },
+      {
+        "source_id": "delivery_2100",
+        "detail": "Delivery for ad_21 in scope_1181 ($554.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4412",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_2149",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad-limit_677",
+        "detail": "Active ad limit for ad_21 in scope_1181"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "ad_23 features an animated Santa graphic on a purple snowflake background with a cost of $5.14 USD per outcome."
+      },
+      {
+        "source_id": "delivery_2101",
+        "detail": "Delivery for ad_23 in scope_1181 ($554.64 spend)"
+      },
+      {
+        "source_id": "outcome-report_4414",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_2150",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "ad-limit_674",
+        "detail": "Active ad limit for ad_23 in scope_1181"
+      },
+      {
+        "source_id": "delivery_2102",
+        "detail": "Ineligible scope delivery (ad_18 in scope_1182, count=144)"
+      },
+      {
+        "source_id": "video-segment_452",
+        "detail": "Segment 0-1500ms: 13986->11730 playbacks, 68 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_453",
+        "detail": "Segment 1500-3300ms: 11730->10744 playbacks, 91 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_454",
+        "detail": "Segment 3300-4800ms: 10744->9897 playbacks, 153 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_476",
+        "detail": "Segment 4800-6059ms: 9897->9180 playbacks, 54 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_455",
+        "detail": "Segment 0-1200ms: 9186->7936 playbacks, 118 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_456",
+        "detail": "Segment 1200-4000ms: 7936->7103 playbacks, 78 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_477",
+        "detail": "Segment 4000-10005ms: 7103->4271 playbacks, 304 CTA clicks"
+      }
+    ],
+    "rationale": "For the London Secret Santa placement working without sound, ad_21 is bookable as it visibly demonstrates the core message. We must retain the on-screen wording 'Send a free gift secretly' from its opening sequence."
+  }
+}

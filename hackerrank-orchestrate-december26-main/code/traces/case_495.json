@@ -1,0 +1,215 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "decision_deadline": "2026-08-28",
+  "retrieved_scope_ids": [
+    "scope_1433",
+    "scope_1434"
+  ],
+  "eligible_scope_ids": [
+    "scope_1433",
+    "scope_1434"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1433",
+        "limit_id": "ad-limit_590",
+        "requirement_summary": "Shared cap covers ad_131 and ad_132 together, published and effective on 2026-08-24 is $120."
+      }
+    ],
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_131",
+          "ad_132"
+        ],
+        "max_spend_usd": 120,
+        "effective_on": "2026-08-24"
+      }
+    ]
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_131",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to LinkedIn Campaign Manager?",
+        "Use the sandbox exercise to take your first campaign from draft to published."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A man wearing a red sweater and dark trousers is sitting comfortably inside a unique, curved light-green cushioned seat in an office setting. He has his feet propped up on the edge of the seat and is holding a laptop. Large white text overlay reads 'Cut the bull$pend.' with the LinkedIn logo positioned below it.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "man",
+        "red sweater",
+        "laptop",
+        "green chair",
+        "office setting",
+        "text overlay",
+        "LinkedIn logo"
+      ]
+    },
+    {
+      "ad_id": "ad_132",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "3M+ views and no conversions?",
+        "Smells a lot like bullspend.",
+        "LinkedIn Ads"
+      ],
+      "cta": "Try the campaign exercise",
+      "visual_summary": "A woman wearing a reddish-brown sweater stands indoors holding a white mug, looking perplexed at smoke rising from a small beaker on a wooden tray with coffee beans. White text overlays read 'Cut the bull$pend.' and the LinkedIn logo.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "en",
+        "woman",
+        "smoke",
+        "coffee mug",
+        "LinkedIn logo",
+        "text overlay"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_495",
+    "allocations_json": [],
+    "unallocated_budget_usd": 120,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131 (Benefit-First)",
+          "ad_132 (Draft-to-Publish-First)"
+        ],
+        "varied": [
+          "Copy structure"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "CTA"
+        ],
+        "decision_rule": "Adopt the structure that yields the lowest cost_per_outcome while keeping the first_sandbox_publish_failure_rate below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_495",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-08-25, secondary first_sandbox_publish_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1433",
+        "detail": "Ad_131 shows a cost_per_outcome of 6.50 USD with an 8.33% failure rate."
+      },
+      {
+        "source_id": "scope_1434",
+        "detail": "Ad_132 shows a cost_per_outcome of 9.10 USD with a 6.94% failure rate."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Candidate ad variant in scope_1433"
+      },
+      {
+        "source_id": "delivery_2441",
+        "detail": "Delivery for ad_131 in scope_1433 ($546 spend)"
+      },
+      {
+        "source_id": "outcome-report_5118",
+        "detail": "Qualifying outcome snapshot for ad_131"
+      },
+      {
+        "source_id": "secondary-report_2452",
+        "detail": "Secondary metric snapshot for ad_131"
+      },
+      {
+        "source_id": "ad-limit_590",
+        "detail": "Active ad limit for ad_131 in scope_1433"
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Candidate ad variant in scope_1434"
+      },
+      {
+        "source_id": "delivery_2442",
+        "detail": "Delivery for ad_132 in scope_1434 ($546 spend)"
+      },
+      {
+        "source_id": "outcome-report_5120",
+        "detail": "Qualifying outcome snapshot for ad_132"
+      },
+      {
+        "source_id": "secondary-report_2453",
+        "detail": "Secondary metric snapshot for ad_132"
+      },
+      {
+        "source_id": "ad-limit_591",
+        "detail": "Active ad limit for ad_132 in scope_1434"
+      }
+    ],
+    "rationale": "The full $120 budget is available for next week's sandbox campaign support. A comparison test between ad_131 and ad_132 is recommended to determine if the draft-to-publish step should precede the high-level benefit, as the current budget comfortably covers the $60 estimated test cost."
+  }
+}

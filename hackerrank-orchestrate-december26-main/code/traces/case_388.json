@@ -1,0 +1,249 @@
+{
+  "case_id": "case_388",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "decision_deadline": "2026-11-22",
+  "retrieved_scope_ids": [
+    "scope_1273",
+    "scope_1274"
+  ],
+  "eligible_scope_ids": [
+    "scope_1273"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [
+      {
+        "label": "Hyderabad first-order follow-up A/B test",
+        "arm_media_cost_usd": 60,
+        "setup_fee_usd": 0,
+        "slot_start_date": "2026-11-20",
+        "min_recipients_per_arm": null,
+        "available_recipients_per_arm": null,
+        "daily_capacity_per_arm": null,
+        "review_days": null
+      }
+    ],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1273",
+        "limit_id": "ad-limit_916",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking."
+      },
+      {
+        "scope_id": "scope_1273",
+        "limit_id": "ad-limit_915",
+        "requirement_summary": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_216",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "New to Flipkart?",
+        "Check the first-order offer in the app",
+        "shop styles that can be delivered to your PIN code"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model with dark hair wearing a black short-sleeved Nike polo shirt and dark pants against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "Nike branding",
+        "studio shot"
+      ]
+    },
+    {
+      "ad_id": "ad_217",
+      "copy_language": "te",
+      "key_copy_elements": [
+        "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?",
+        "యాప్‌లో మొదటి ఆర్డర్ ఆఫర్",
+        "మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A male model wearing a black short-sleeve Nike polo shirt and dark pants against a plain white background.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apparel",
+        "polo shirt",
+        "black",
+        "male model",
+        "nike",
+        "telugu"
+      ]
+    }
+  ],
+  "test_feasibilities": [
+    {
+      "estimated_cost_usd": 120,
+      "available_for_test_usd": 0,
+      "fits_budget": false,
+      "budget_margin_usd": -120
+    }
+  ],
+  "output": {
+    "case_id": "case_388",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "proposed_change": "Maintain English caption ad_216 as the live rollout variant while exploring localized refinements.",
+        "source_id": "scope_1273"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_388",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The captions are written in different languages (English vs. Telugu)."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination."
+        ],
+        "finding": "arm_01 (ad_217) resulted in $509.04 spend, 69 outcomes ($7.38 CPO), secondary failure rate 7.81%; arm_02 (ad_216) resulted in $509.04 spend, 93 outcomes ($5.47 CPO), secondary failure rate 7.46%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_388",
+        "detail": "cost_per_outcome budget $120, cutoff 2026-11-19, secondary first_order_delivery_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1273",
+        "detail": "ad_216 achieves a lower cost per outcome of $5.47 compared to ad_217 at $7.38."
+      },
+      {
+        "source_id": "scope_1274",
+        "detail": "Ineligible scope (Pune, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_216",
+        "detail": "Candidate ad variant in scope_1273"
+      },
+      {
+        "source_id": "delivery_2226",
+        "detail": "Delivery for ad_216 in scope_1273 ($509.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5266",
+        "detail": "Qualifying outcome snapshot for ad_216"
+      },
+      {
+        "source_id": "secondary-report_2254",
+        "detail": "Secondary metric snapshot for ad_216"
+      },
+      {
+        "source_id": "ad-limit_915",
+        "detail": "Active ad limit for ad_216 in scope_1273"
+      },
+      {
+        "source_id": "ad_217",
+        "detail": "Candidate ad variant in scope_1273"
+      },
+      {
+        "source_id": "delivery_2227",
+        "detail": "Delivery for ad_217 in scope_1273 ($509.04 spend)"
+      },
+      {
+        "source_id": "outcome-report_5267",
+        "detail": "Qualifying outcome snapshot for ad_217"
+      },
+      {
+        "source_id": "secondary-report_2255",
+        "detail": "Secondary metric snapshot for ad_217"
+      },
+      {
+        "source_id": "ad-limit_916",
+        "detail": "Active ad limit for ad_217 in scope_1273"
+      },
+      {
+        "source_id": "delivery_2228",
+        "detail": "Ineligible scope delivery (ad_90 in scope_1274, count=154)"
+      },
+      {
+        "source_id": "ab-test_388",
+        "detail": "Analyzed A/B test comparing ad_216 and ad_217 in Hyderabad."
+      }
+    ],
+    "rationale": "The analyzed comparison demonstrates that the English variant ad_216 outperforms the Telugu variant ad_217 with a lower CPO of $5.47 and 93 outcomes. Therefore, ad_216 goes live today with its deterministic allocation of $120. A follow-up A/B test can explore specific visual enhancements within the approved studio shot featuring the male model in the black Nike polo."
+  }
+}

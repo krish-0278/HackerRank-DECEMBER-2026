@@ -1,0 +1,200 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "decision_deadline": "2026-07-24",
+  "retrieved_scope_ids": [
+    "scope_574",
+    "scope_575"
+  ],
+  "eligible_scope_ids": [
+    "scope_574"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_101",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "A promotional still image for CHAGEE featuring two plastic cups of tiramisu tea inside a polaroid-style frame. Top text says 'CHAGEE' with logo. Inside the frame, cup 1 shows a matcha tea base with a tiramisu base. Cup 2 shows a layered drink with a silky cap. Hand-written style text annotations point to 'tiramisu base', 'Matcha tea base', and 'silky cap'. Outside the frame, text lists '1 tea’ramisu Matcha Latte (earthy, creamy, smooth)' and '2 tea’ramisu Matcha Latte with Cap (layered, creamy, indulgent)'.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "tiramisu tea",
+        "matcha",
+        "Da Hong Pao oolong",
+        "beverage",
+        "still image",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_102",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Which tiramisu tea are you picking up?",
+        "Choose Da Hong Pao oolong or matcha",
+        "at a participating CHAGEE shop"
+      ],
+      "cta": null,
+      "visual_summary": "An ad graphic featuring two polaroid-style image cutouts on a textured light grey background. The main polaroid shows a CHAGEE branded cup of Tiramisu Da Hong Pao Milk Tea with a brown cocoa dusting on top, with handwritten text pointing to \"layered, creamy, indulgent\", \"silky cap & cocoa dusting\", and \"tiramisu base\". A smaller overlapping polaroid shows a close-up of \"Da Hong Pao tea\". The CHAGEE logo is at the top center, and handwritten text at the bottom reads \"tearamisu Da Hong Pao Milk tea with Cap\".",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "beverage",
+        "milk tea",
+        "tiramisu",
+        "Da Hong Pao",
+        "english",
+        "still image",
+        "product showcase"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_482",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 540,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 303
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "cta",
+        "proposed_change": "Add an explicit Call-To-Action button and clarify pickup redemption steps for Da Hong Pao tiramisu tea.",
+        "reference": "Which tiramisu tea are you picking up?",
+        "reason": "ad_102 recorded zero settled outcomes during launch, triggering the condition for a creative recommendation revision.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_482",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-07-22, secondary paid_pickup_cancellation_rate <= 8%"
+      },
+      {
+        "source_id": "scope_574",
+        "detail": "ad_101 achieved a confirmed cost_per_outcome of $11.25 and a paid_pickup_cancellation_rate of 5.94%."
+      },
+      {
+        "source_id": "scope_575",
+        "detail": "Ineligible scope (Orange County, google_display); excluded from booking"
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "ad_102 had unavailable primary cost_per_outcome due to zero positive qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1187",
+        "detail": "Delivery for ad_102 in scope_574 ($454.72 spend)"
+      },
+      {
+        "source_id": "outcome-report_2484",
+        "detail": "Qualifying outcome snapshot for ad_102"
+      },
+      {
+        "source_id": "secondary-report_1256",
+        "detail": "Secondary metric snapshot for ad_102"
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Candidate ad variant in scope_574"
+      },
+      {
+        "source_id": "delivery_1188",
+        "detail": "Delivery for ad_101 in scope_574 ($540 spend)"
+      },
+      {
+        "source_id": "outcome-report_2482",
+        "detail": "Qualifying outcome snapshot for ad_101"
+      },
+      {
+        "source_id": "secondary-report_1257",
+        "detail": "Secondary metric snapshot for ad_101"
+      },
+      {
+        "source_id": "ad-limit_113",
+        "detail": "Active ad limit for ad_101 in scope_574"
+      },
+      {
+        "source_id": "delivery_1189",
+        "detail": "Ineligible scope delivery (ad_102 in scope_575, count=8)"
+      }
+    ],
+    "rationale": "ad_101 receives the active budget allocation of $67 in scope_574 because it delivered a confirmed cost per outcome of $11.25 while meeting the cancellation rate cap of 8% at 5.94%. Since ad_102 recorded zero settled outcomes, a follow-up creative revision is proposed for ad_102 per account instructions."
+  }
+}

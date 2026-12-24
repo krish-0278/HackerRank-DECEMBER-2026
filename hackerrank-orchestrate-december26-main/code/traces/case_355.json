@@ -1,0 +1,278 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "decision_deadline": "2026-11-17",
+  "retrieved_scope_ids": [
+    "scope_248",
+    "scope_249"
+  ],
+  "eligible_scope_ids": [
+    "scope_248"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": true,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_139",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Try the release-notes workflow in the GitHub Copilot app",
+        "Run the assigned steps",
+        "check the result in your practice organization"
+      ],
+      "cta": "Download",
+      "visual_summary": "A video demonstration of the GitHub Copilot app interface on a computer screen. Text overlays read 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.' The mouse cursor clicks 'New automation', opens configuration settings for 'Changelog Draft' with weekly triggers, and runs the automated task generating release notes.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Shows GitHub Copilot app UI for automations with header 'Put repetitive work on...'"
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Mouse cursor clicks the 'New automation' button in the top right."
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "New automation configuration modal appears with fields for Name, Trigger, and Prompt."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Automation view opens showing the saved Changelog draft task and prompt summary."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "Copilot generates automated response steps and filters merged pull requests for the release-note draft."
+        }
+      ],
+      "detected_attributes": [
+        "software demo",
+        "desktop UI",
+        "workflow automation",
+        "GitHub Copilot app",
+        "release notes generator",
+        "light mode interface"
+      ]
+    },
+    {
+      "ad_id": "ad_187",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Verify the assigned workflow result before finishing the exercise.",
+        "Try the release-notes workflow in the GitHub Copilot app.",
+        "Run the assigned steps and check the result in your practice organization.",
+        "GITHUB COPILOT APP",
+        "Put repetitive work on auto-repeat."
+      ],
+      "cta": "Download",
+      "visual_summary": "A screencast demonstrating the GitHub Copilot app interface on a computer screen. The UI displays an 'Automations' dashboard where users can set up recurring tasks, such as creating a 'Changelog draft' weekly. Text overlays read 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.' Background is a soft pastel gradient.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Initial view of the GitHub Copilot app interface showing the Automations dashboard with 'Put repetitive' text overlay."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Continuation of the dashboard view with cursor visible on the right."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Text overlay updates to 'Put repetitive work on auto-repeat.'"
+        },
+        {
+          "timestamp": "00:02.5",
+          "description": "Cursor hovers over the 'New automation' button."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Transition animation opening the new automation setup form."
+        },
+        {
+          "timestamp": "00:04.5",
+          "description": "Modal for 'New automation' is displayed with fields for Name, Trigger, Time of day, Day of week, and Prompt."
+        },
+        {
+          "timestamp": "00:06.5",
+          "description": "Automation configuration saved, showing the new changelog draft automation view."
+        },
+        {
+          "timestamp": "00:08.5",
+          "description": "The automated workflow executes, showing generated pull request summaries and release-notes progress."
+        }
+      ],
+      "detected_attributes": [
+        "GitHub Copilot app",
+        "software UI screencast",
+        "automation workflow",
+        "changelog draft generator",
+        "developer tools"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_355",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 525
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence.",
+          "The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "arm_01 (ad_139, deliveries delivery_707): $425.85 spend, 65 outcomes ($6.55 CPO), secondary 10.87% (30/276, passes <= 12%) | arm_02 (ad_187, deliveries delivery_708,delivery_709): $425.85 spend, 120 outcomes ($3.55 CPO), secondary 10.48% (55/525, passes <= 12%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_355",
+        "detail": "Both arms met the secondary rule for workflow verification failure rate <= 12% (10.48% for ad_187 and 10.87% for ad_139)."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Eligible scope (Northeast, youtube_in_feed); cap 130"
+      },
+      {
+        "source_id": "scope_249",
+        "detail": "Ineligible scope (West Coast, youtube_in_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Candidate ad variant in scope_248"
+      },
+      {
+        "source_id": "delivery_707",
+        "detail": "Delivery for ad_139 in scope_248 ($425.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1470",
+        "detail": "Qualifying outcome snapshot for ad_139"
+      },
+      {
+        "source_id": "secondary-report_805",
+        "detail": "Secondary metric snapshot for ad_139"
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Candidate ad variant in scope_248"
+      },
+      {
+        "source_id": "delivery_708",
+        "detail": "Delivery for ad_187 in scope_248 ($425.85 spend)"
+      },
+      {
+        "source_id": "delivery_709",
+        "detail": "Delivery for ad_187 in scope_248 ($425.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_1472",
+        "detail": "Qualifying outcome snapshot for ad_187"
+      },
+      {
+        "source_id": "outcome-report_1474",
+        "detail": "Qualifying outcome snapshot for ad_187"
+      },
+      {
+        "source_id": "secondary-report_806",
+        "detail": "Secondary metric snapshot for ad_187"
+      },
+      {
+        "source_id": "secondary-report_807",
+        "detail": "Secondary metric snapshot for ad_187"
+      },
+      {
+        "source_id": "delivery_710",
+        "detail": "Ineligible scope delivery (ad_140 in scope_249, count=87)"
+      },
+      {
+        "source_id": "ab-test_355",
+        "detail": "Completed A/B comparison reported 2026-11-14"
+      }
+    ],
+    "rationale": "The new opening line in ad_187 successfully improved verified completion and lowered cost per outcome to $3.55 while maintaining a compliant workflow verification failure rate of 10.48%. Since the current test results are conclusive and favorable for arm_02, no design changes are needed for this winning variant."
+  }
+}

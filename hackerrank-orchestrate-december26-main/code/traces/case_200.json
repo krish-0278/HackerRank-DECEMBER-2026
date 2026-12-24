@@ -1,0 +1,270 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "decision_deadline": "2026-07-08",
+  "retrieved_scope_ids": [
+    "scope_200",
+    "scope_201"
+  ],
+  "eligible_scope_ids": [
+    "scope_200"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_170",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check grocery delivery for your ZIP code before building a basket.",
+        "Planning dinners for the week?",
+        "Build your first Amazon Grocery basket and check delivery for your ZIP code."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out of a house door toward three Amazon Grocery paper bags on the porch. A smartphone displays the Amazon app with 'Low prices, everyday.' and an Amazon Grocery bag image. The woman stands at a dining table laden with fresh fruits, vegetables, and sandwiches while children sit beside her. A final shot shows an Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, herbs, bread) with text overlay 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Woman walks out front door toward three Amazon Grocery paper bags on the porch."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close up of the woman walking towards the camera."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Medium close up of the woman talking while walking."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "Smartphone screen showing Amazon app interface with green promotional banner and 'Low prices, every day.'"
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Woman and children gathered around a dining table full of sandwiches and fresh fruit."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Woman smiling and speaking at the dining table with family."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "Family members reaching for food items at the table."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Amazon Grocery paper bag filled with fresh produce on a wooden table with text overlay 'Spend less. Smile more.'"
+        }
+      ],
+      "detected_attributes": [
+        "grocery delivery",
+        "Amazon app UI",
+        "family scene",
+        "fresh produce",
+        "paper bags",
+        "English"
+      ]
+    },
+    {
+      "ad_id": "ad_81",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Planning dinners for the week?",
+        "Build your first Amazon Grocery basket",
+        "check delivery for your ZIP code"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A woman walks out of a front door where Amazon Grocery paper bags are waiting on the porch. Later scenes show her holding a smartphone displaying Amazon Grocery with 'Low prices, every day', and serving a table spread filled with fresh produce and sandwiches to children. The ad concludes with an Amazon Grocery paper bag filled with fresh vegetables and bread, and the text 'Spend less. Smile more.'",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A woman walks out of a front door toward Amazon Grocery bags on the porch."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "A smartphone held in hand displays the Amazon Grocery app interface with green promotional overlay."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "The woman stands at a dining table laden with food items, surrounded by children."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Close up of an Amazon Grocery paper bag with fresh vegetables, topped with text 'Spend less. Smile more.'"
+        }
+      ],
+      "detected_attributes": [
+        "video format",
+        "Amazon branding",
+        "fresh produce",
+        "smartphone UI",
+        "grocery bags",
+        "family scene"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_200",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 528
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "Opening line and caption hook",
+        "proposed_change": "Update caption to open with 'Check grocery delivery for your ZIP code before building a basket.'",
+        "reason": "Arm 2 (ad_170) achieved a lower cost per outcome of $5.99 compared to $10.13 for ad_81, but secondary metrics are still pending settlement until 2026-07-09.",
+        "source_id": "ab-test_200"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_81) generated 78 outcomes at $10.13 CPO with 8.85% substitution rate; arm_02 (ad_170) generated 132 outcomes at $5.99 CPO with secondary metrics pending settlement."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_200",
+        "detail": "The team cannot apply the proposed creative edit before the next flight because the secondary substitution rate for ad_170 is pending until 2026-07-09."
+      },
+      {
+        "source_id": "scope_200",
+        "detail": "Eligible scope (Atlanta, instagram_feed); cap 160"
+      },
+      {
+        "source_id": "scope_201",
+        "detail": "Ineligible scope (Chicago, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Candidate ad variant in scope_200"
+      },
+      {
+        "source_id": "delivery_634",
+        "detail": "Delivery for ad_81 in scope_200 ($790.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_1324",
+        "detail": "Qualifying outcome snapshot for ad_81"
+      },
+      {
+        "source_id": "secondary-report_727",
+        "detail": "Secondary metric snapshot for ad_81"
+      },
+      {
+        "source_id": "ad_170",
+        "detail": "Candidate ad variant in scope_200"
+      },
+      {
+        "source_id": "delivery_635",
+        "detail": "Delivery for ad_170 in scope_200 ($790.32 spend)"
+      },
+      {
+        "source_id": "outcome-report_1326",
+        "detail": "Qualifying outcome snapshot for ad_170"
+      },
+      {
+        "source_id": "secondary-report_728",
+        "detail": "Secondary metric snapshot for ad_170"
+      },
+      {
+        "source_id": "delivery_636",
+        "detail": "Ineligible scope delivery (ad_82 in scope_201, count=162)"
+      },
+      {
+        "source_id": "ab-test_200",
+        "detail": "Arm 2 (ad_170) yielded 132 outcomes at $5.99 CPO while arm 1 (ad_81) yielded 78 outcomes at $10.13 CPO."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit in Atlanta before the next flight because the secondary substitution rate for ad_170 is pending and settles on 2026-07-09. Although ad_170 achieved a superior cost per outcome of $5.99 versus $10.13 for ad_81, we must wait for final secondary verification."
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "decision_deadline": "2026-04-11",
+  "retrieved_scope_ids": [
+    "scope_1031",
+    "scope_1032"
+  ],
+  "eligible_scope_ids": [
+    "scope_1031",
+    "scope_1032"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1031",
+        "limit_id": "ad-limit_454",
+        "requirement_summary": "Next release for workspaces that can connect both assigned test channels."
+      },
+      {
+        "scope_id": "scope_1032",
+        "limit_id": "ad-limit_455",
+        "requirement_summary": "Approved local backup capacity."
+      },
+      {
+        "scope_id": "scope_1031",
+        "limit_id": "ad-limit_453",
+        "requirement_summary": "Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred."
+      },
+      {
+        "scope_id": "scope_1031",
+        "limit_id": "ad-limit_452",
+        "requirement_summary": "Provisional allocation before review of workspaces that can connect both assigned test channels."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_576",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "budget_allocation",
+        "proposed_change": "Allocate the remaining 68 USD to Ad 61 in scope 1032.",
+        "reason": "Ad 61 is the only eligible candidate for additional spend as Ad 58 is currently ineligible due to capacity limits.",
+        "source_id": "ad_61"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_576",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-04-08, secondary two_channel_publication_failure_rate <= 12%"
+      },
+      {
+        "source_id": "scope_1031",
+        "detail": "Eligible scope (US Eastern, composer_setup_prompt); cap 135"
+      },
+      {
+        "source_id": "scope_1032",
+        "detail": "Eligible scope (US Pacific, composer_setup_prompt); cap 135"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Candidate ad variant in scope_1031"
+      },
+      {
+        "source_id": "delivery_1880",
+        "detail": "Delivery for ad_58 in scope_1031 ($465.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_3953",
+        "detail": "Qualifying outcome snapshot for ad_58"
+      },
+      {
+        "source_id": "secondary-report_1949",
+        "detail": "Secondary metric snapshot for ad_58"
+      },
+      {
+        "source_id": "ad-limit_453",
+        "detail": "Active ad limit for ad_58 in scope_1031"
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Candidate ad variant in scope_1032"
+      },
+      {
+        "source_id": "delivery_1881",
+        "detail": "Delivery for ad_61 in scope_1032 ($465.85 spend)"
+      },
+      {
+        "source_id": "outcome-report_3955",
+        "detail": "Qualifying outcome snapshot for ad_61"
+      },
+      {
+        "source_id": "secondary-report_1950",
+        "detail": "Ad 61 maintains a two-channel publication failure rate of 9.21%, meeting the 12% limit."
+      },
+      {
+        "source_id": "ad-limit_455",
+        "detail": "Active ad limit for ad_61 in scope_1032"
+      }
+    ],
+    "rationale": "Ad 61 is the only viable option for the remaining 68 USD budget, as Ad 58 is restricted by capacity limits. Ad 61 meets all performance criteria for two-channel cross-post verification."
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "decision_deadline": "2026-05-12",
+  "retrieved_scope_ids": [
+    "scope_237",
+    "scope_238"
+  ],
+  "eligible_scope_ids": [
+    "scope_237"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_127",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order",
+        "Check availability at a participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A 15-second video set inside a moving subway train featuring multiple stylish women in trendy outfits dancing and holding/eating Hershey's Creme Bars. The final frame shows two hands holding up different Hershey's Creme Bars with text overlay reading 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A blonde woman in a yellow top and black skirt pulls a Hershey's Creme Bar out of her black bag inside a subway car."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The blonde woman looks at the HERSHEY'S chocolate bar in her hand."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up shot of the blonde woman taking a bite of the chocolate bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "The blonde woman dances while holding the opened chocolate bar in the subway."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to a brunette woman with bangs wearing a white top and black jacket dancing inside the subway."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Low-angle shot of a woman looking down toward the camera in the subway train."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A woman with dark hair and a black leather jacket poses on a subway platform with a train passing by."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Two hands hold up two different Hershey's Creme Bars with text overlay 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: glossy wrappers",
+        "flavor: Affogato HERSHEY'S Creme Bar",
+        "language: en",
+        "opening_shot: subway train interior",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_183",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Look for the Affogato Creme Bar in your retailer’s current stock.",
+        "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order.",
+        "Check availability at a participating retailer."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A video advertisement featuring stylish people dancing and enjoying Hershey's Creme Bars inside a subway train and station, highlighting the new product packaging.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A blonde woman in a yellow top pulls a Hershey's bar out of her bag inside a subway car."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The woman looks at and displays the HERSHEY'S Creme Bar."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up of the woman biting into the chocolate bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "The blonde woman dances on the moving subway train holding the bar."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to another woman with dark hair and bangs in a white outfit and leather jacket dancing on the subway."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Dynamic overhead angle of a woman dancing inside the subway car."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A woman in a turquoise dress and black jacket poses on a subway platform."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "End screen showing two hands holding up two different Hershey's Creme Bars with text overlay 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "Hershey's Creme Bars",
+        "Affogato flavor",
+        "subway setting",
+        "English",
+        "product close-up",
+        "people dancing"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_437",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 728
+        }
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 798
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Hershey’s control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”.",
+          "This is the Hershey’s treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Look for the Affogato Creme Bar in your retailer’s current stock.” The button reads “Shop Now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s control ran on Facebook feed in Northeast on 2026-04-25."
+        ],
+        "finding": "arm_01 (ad_127, deliveries delivery_690): $652.88 spend, 112 outcomes ($5.83 CPO), secondary 8.79% (64/728, passes <= 10%) | arm_02 (ad_183, deliveries delivery_691): $652.88 spend, 184 outcomes ($3.55 CPO), secondary pending (settles 2026-05-13)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_437",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-05-08, secondary featured_bar_substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_237",
+        "detail": "Ad ad_127 in Northeast (scope_237) remains confirmed with a CPO of $5.83 and an 8.79% substitution rate, meeting the <= 10% threshold."
+      },
+      {
+        "source_id": "scope_238",
+        "detail": "Ineligible scope (Midwest, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Candidate ad variant in scope_237"
+      },
+      {
+        "source_id": "delivery_690",
+        "detail": "Delivery for ad_127 in scope_237 ($652.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_1436",
+        "detail": "Qualifying outcome snapshot for ad_127"
+      },
+      {
+        "source_id": "secondary-report_787",
+        "detail": "Secondary metric snapshot for ad_127"
+      },
+      {
+        "source_id": "ad_183",
+        "detail": "Candidate ad variant in scope_237"
+      },
+      {
+        "source_id": "delivery_691",
+        "detail": "Delivery for ad_183 in scope_237 ($652.88 spend)"
+      },
+      {
+        "source_id": "outcome-report_1438",
+        "detail": "Qualifying outcome snapshot for ad_183"
+      },
+      {
+        "source_id": "secondary-report_788",
+        "detail": "Secondary metric snapshot for ad_183"
+      },
+      {
+        "source_id": "delivery_692",
+        "detail": "Ineligible scope delivery (ad_128 in scope_238, count=224)"
+      },
+      {
+        "source_id": "ab-test_437",
+        "detail": "In test ab-test_437, treatment arm_02 (ad_183) generated a lower CPO ($3.55 vs $5.83), but its secondary metric is pending settlement until 2026-05-13."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_183) in Northeast before the decision deadline of 2026-05-12 because its secondary substitution rate remains pending settlement until 2026-05-13. Consequently, ad_127 remains the only confirmed eligible variant in scope_237 and maintains the full $160 allocation."
+  }
+}

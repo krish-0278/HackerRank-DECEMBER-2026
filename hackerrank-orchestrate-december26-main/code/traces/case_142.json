@@ -1,0 +1,262 @@
+{
+  "case_id": "case_142",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "decision_deadline": "2026-05-13",
+  "retrieved_scope_ids": [
+    "scope_1135",
+    "scope_1136",
+    "scope_1137"
+  ],
+  "eligible_scope_ids": [
+    "scope_1136"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_127",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order",
+        "Check availability at a participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A 15-second video set inside a moving subway train featuring multiple stylish women in trendy outfits dancing and holding/eating Hershey's Creme Bars. The final frame shows two hands holding up different Hershey's Creme Bars with text overlay reading 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "A blonde woman in a yellow top and black skirt pulls a Hershey's Creme Bar out of her black bag inside a subway car."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "The blonde woman looks at the HERSHEY'S chocolate bar in her hand."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Close-up shot of the blonde woman taking a bite of the chocolate bar."
+        },
+        {
+          "timestamp": "00:03",
+          "description": "The blonde woman dances while holding the opened chocolate bar in the subway."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Cut to a brunette woman with bangs wearing a white top and black jacket dancing inside the subway."
+        },
+        {
+          "timestamp": "00:08",
+          "description": "Low-angle shot of a woman looking down toward the camera in the subway train."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A woman with dark hair and a black leather jacket poses on a subway platform with a train passing by."
+        },
+        {
+          "timestamp": "00:13",
+          "description": "Two hands hold up two different Hershey's Creme Bars with text overlay 'NEW HERSHEY'S Creme Bars'."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: glossy wrappers",
+        "flavor: Affogato HERSHEY'S Creme Bar",
+        "language: en",
+        "opening_shot: subway train interior",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_128",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "HERSHEY’S Creme Bars",
+        "Salted Caramel",
+        "Affogato",
+        "participating retailer"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A close-up shot of a hand holding a Hershey's Salted Caramel Creme bar, followed by a hand holding an Affogato flavor bar, transitioning to multiple young women dancing inside a moving subway train, with a final text overlay displaying 'NEW HERSHEY'S Creme Bars'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Hand holding a Hershey's Salted Caramel Creme King Size bar."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Close-up of the Salted Caramel Creme bar packaging."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Hand switching to display the Hershey's Affogato King Size bar."
+        },
+        {
+          "timestamp": "00:02.0",
+          "description": "Close-up of the Affogato flavor bar packaging."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "Group of women dancing inside a subway train car."
+        },
+        {
+          "timestamp": "00:03.5",
+          "description": "Continuation of the group dancing in the subway car."
+        },
+        {
+          "timestamp": "00:05.0",
+          "description": "Final frame with text overlay reading 'NEW HERSHEY'S Creme Bars' over the dancing women."
+        }
+      ],
+      "detected_attributes": [
+        "food product",
+        "chocolate bar",
+        "Salted Caramel Creme",
+        "Affogato",
+        "King Size",
+        "English",
+        "subway setting",
+        "dancing"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_142",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 555
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 960
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_142",
+        "detail": "cost_per_outcome budget $160, cutoff 2026-05-09, secondary featured_bar_substitution_rate <= 10%"
+      },
+      {
+        "source_id": "scope_1136",
+        "detail": "Eligible scope (Northeast, facebook_feed); cap 160"
+      },
+      {
+        "source_id": "scope_1135",
+        "detail": "Ineligible scope (Northeast, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "scope_1137",
+        "detail": "Ineligible scope (Midwest, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Candidate ad variant in scope_1136"
+      },
+      {
+        "source_id": "delivery_2036",
+        "detail": "Delivery for ad_127 in scope_1136 ($1563.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_4279",
+        "detail": "Qualifying outcome snapshot for ad_127"
+      },
+      {
+        "source_id": "secondary-report_2095",
+        "detail": "Secondary metric snapshot for ad_127"
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Candidate ad variant in scope_1136"
+      },
+      {
+        "source_id": "delivery_2037",
+        "detail": "Delivery for ad_128 in scope_1136 ($1563.3 spend)"
+      },
+      {
+        "source_id": "outcome-report_4281",
+        "detail": "Qualifying outcome snapshot for ad_128"
+      },
+      {
+        "source_id": "secondary-report_2096",
+        "detail": "Secondary metric snapshot for ad_128"
+      },
+      {
+        "source_id": "delivery_2038",
+        "detail": "Ineligible scope delivery (ad_128 in scope_1137, count=480)"
+      },
+      {
+        "source_id": "delivery_2039",
+        "detail": "Delivery extract confirms the allocation of $160 to ad_127 in scope_1136."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Past campaign report provides usable benchmark data for cost per outcome and substitution rates."
+      }
+    ],
+    "rationale": "Delivery report delivery_2039 serves as the reference extract showing ad_127 with a cost per outcome of $4.74 and a featured bar substitution rate of 8.11%, meeting the secondary rule of <= 10%. Past campaign campaign_27 provides a usable benchmark for this client context. Spend should be allocated entirely to ad_127 within scope_1136 for retained orders containing a featured Creme Bar."
+  }
+}

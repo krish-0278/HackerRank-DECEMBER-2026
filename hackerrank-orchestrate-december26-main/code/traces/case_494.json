@@ -1,0 +1,252 @@
+{
+  "case_id": "case_494",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieved_scope_ids": [
+    "scope_1318",
+    "scope_1319"
+  ],
+  "eligible_scope_ids": [
+    "scope_1318"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": true,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_09",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Apple Watch Series 12",
+        "Buy now & save 5% with Target Circle Card",
+        "Restrictions apply",
+        "See Target.com/CircleCard for details",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "An advertisement for Apple Watch Series 12 against a light grey background. At the top, a red banner reads 'New'. Main text reads 'The most accurate heart rate sensing in a wearable.'. Two brown Apple Watches with dark metallic mesh bands are displayed floating in the center, showing the front screen with a red heart rate interface (displaying 62 bpm) and the rear sensor glowing with green lights. Below the watches, the logo and text 'watch SERIES 12' appear, followed by legal fine print regarding heart rate accuracy studies.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "Apple Watch Series 12",
+        "brown mesh band",
+        "heart rate sensor",
+        "English",
+        "Target"
+      ]
+    },
+    {
+      "ad_id": "ad_10",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "When you give a Garmin, they get new ways to track their health and wellness.",
+        "And new reasons for holiday joy.",
+        "Garmin fēnix 8 Smartwatch."
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A dark Garmin fēnix 8 smartwatch is centrally displayed against a bright blue background featuring faint holiday line art patterns. A yellow price tag shape is behind the watch. White text in the upper left reads 'Save $250'. Two yellow paper ornaments hang from the top right.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "smartwatch",
+        "garmin fenix 8",
+        "holiday",
+        "discount",
+        "save $250"
+      ]
+    },
+    {
+      "ad_id": "ad_11",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Listening. Remastered.",
+        "Shop AirPods Max 2 and save 5% with Target Circle Card.",
+        "Restrictions apply.",
+        "See Target.com/CircleCard for details.",
+        "Available at Target"
+      ],
+      "cta": "Shop Now",
+      "visual_summary": "A still image on a white background showing multiple pairs of Apple AirPods Max 2 headphones nested inside one another in a wave-like arch formation, in colors beige/gold, peach, white, and dark blue/grey. The text 'Apple AirPods Max 2' with the Apple logo appears centered above the headphones.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "apple airpods max 2",
+        "headphones",
+        "multi-color",
+        "nested arches",
+        "white background",
+        "target circle card offer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_494",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "spend_usd": 1195.36,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 320,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 592
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "spend_usd": 1195.36,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 256,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "Copy",
+        "proposed_change": "Incorporate a 'Holiday Wellness' theme inspired by the Garmin fēnix 8 peer creative.",
+        "reference": "Best Buy peer creative (ad_10) uses holiday-themed wellness messaging.",
+        "reason": "The Garmin peer creative successfully leverages holiday joy to drive engagement, which could improve Apple Watch Series 12 performance."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_494",
+        "detail": "max_confirmed_outcomes budget $125, cutoff 2026-12-20, secondary late_gift_fulfillment_rate <= 6%"
+      },
+      {
+        "source_id": "scope_1318",
+        "detail": "Eligible scope (Twin Cities, facebook_feed); cap 125"
+      },
+      {
+        "source_id": "scope_1319",
+        "detail": "Ineligible scope (Chicago, facebook_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Candidate ad variant in scope_1318"
+      },
+      {
+        "source_id": "delivery_2287",
+        "detail": "Delivery for ad_09 in scope_1318 ($1195.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4803",
+        "detail": "Qualifying outcome snapshot for ad_09"
+      },
+      {
+        "source_id": "secondary-report_2308",
+        "detail": "Secondary metric snapshot for ad_09"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Candidate ad variant in scope_1318"
+      },
+      {
+        "source_id": "delivery_2288",
+        "detail": "Delivery for ad_11 in scope_1318 ($1195.36 spend)"
+      },
+      {
+        "source_id": "outcome-report_4805",
+        "detail": "Qualifying outcome snapshot for ad_11"
+      },
+      {
+        "source_id": "secondary-report_2309",
+        "detail": "Secondary metric snapshot for ad_11"
+      },
+      {
+        "source_id": "delivery_2289",
+        "detail": "Ineligible scope delivery (ad_11 in scope_1319, count=480)"
+      },
+      {
+        "source_id": "ad_10",
+        "detail": "Peer benchmark ad (Best Buy)"
+      },
+      {
+        "source_id": "delivery_2024",
+        "detail": "Peer benchmark delivery in scope_1124"
+      },
+      {
+        "source_id": "scope_1124",
+        "detail": "Peer benchmark scope (Twin Cities)"
+      },
+      {
+        "source_id": "delivery_2290",
+        "detail": "Confirmed 320 outcomes for ad_09 in Twin Cities with a 2.7% late fulfillment rate."
+      },
+      {
+        "source_id": "scope_1317",
+        "detail": "Peer benchmark scope (Twin Cities)"
+      },
+      {
+        "source_id": "delivery_722",
+        "detail": "Peer benchmark delivery in scope_259"
+      },
+      {
+        "source_id": "scope_259",
+        "detail": "Peer benchmark scope (Twin Cities)"
+      },
+      {
+        "source_id": "delivery_723",
+        "detail": "Peer benchmark delivery in scope_260"
+      },
+      {
+        "source_id": "scope_260",
+        "detail": "Peer benchmark scope (Chicago)"
+      }
+    ],
+    "rationale": "Ad_09 is the most efficient performer for Apple units in the Twin Cities, achieving 320 outcomes within the 6% late fulfillment limit. The $125 budget is fully allocated to this variant. Future creative tests should adopt the holiday-wellness messaging strategy observed in the Best Buy peer benchmarks."
+  }
+}

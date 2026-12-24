@@ -1,0 +1,146 @@
+{
+  "case_id": "case_129",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "decision_deadline": "2026-02-21",
+  "retrieved_scope_ids": [
+    "scope_383"
+  ],
+  "eligible_scope_ids": [
+    "scope_383"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_383",
+        "limit_id": "ad-limit_84",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_129",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_129",
+        "detail": "Campaign budget is $140 with a target of unique intended PDF downloads."
+      },
+      {
+        "source_id": "scope_383",
+        "detail": "Eligible scope (United States, instagram_feed); cap 140"
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Variant ad_24 has a pending primary status and zero qualifying outcomes, making it an unproven option that cannot be funded per the 9 outcome rule."
+      },
+      {
+        "source_id": "delivery_896",
+        "detail": "Delivery for ad_24 in scope_383 ($108.27 spend)"
+      },
+      {
+        "source_id": "outcome-report_1820",
+        "detail": "Qualifying outcome snapshot for ad_24"
+      },
+      {
+        "source_id": "secondary-report_965",
+        "detail": "Secondary metric snapshot for ad_24"
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Variant ad_25 achieved 11 confirmed outcomes, satisfying the requirement for at least 9 confirmed outcomes before funding."
+      },
+      {
+        "source_id": "delivery_897",
+        "detail": "Delivery for ad_25 in scope_383 ($108.27 spend)"
+      },
+      {
+        "source_id": "outcome-report_1819",
+        "detail": "Qualifying outcome snapshot for ad_25"
+      },
+      {
+        "source_id": "secondary-report_966",
+        "detail": "Secondary metric snapshot for ad_25"
+      },
+      {
+        "source_id": "ad-limit_84",
+        "detail": "Ad variant ad_25 has a max spend limit of $70 in scope_383, leaving $70 unallocated and un-fundable on this proven option today."
+      }
+    ],
+    "rationale": "We cannot commit the full $140 today because variant ad_25 has reached its approved ad limit cap of $70 in scope_383, even though it successfully met the requirement with 11 confirmed outcomes. Meanwhile, variant ad_24 is unproven with pending status and zero qualifying outcomes, failing the requirement of at least 9 confirmed outcomes for unproven options. Consequently, only $70 can be allocated to ad_25, leaving the remaining budget unspent."
+  }
+}

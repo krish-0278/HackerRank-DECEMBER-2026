@@ -1,0 +1,146 @@
+{
+  "case_id": "case_139",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "decision_deadline": "2026-03-27",
+  "retrieved_scope_ids": [
+    "scope_386"
+  ],
+  "eligible_scope_ids": [
+    "scope_386"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_386",
+        "limit_id": "ad-limit_85",
+        "requirement_summary": "Current approved ceiling for this delivery line."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_139",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 27
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_139",
+        "detail": "Ad variant ad_41 remains pending with no positive qualifying outcomes."
+      },
+      {
+        "source_id": "scope_386",
+        "detail": "Ad variant ad_42 achieved a confirmed cost per outcome of $6.62 with a 7.41% eligible Fold8 return rate."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Candidate ad variant in scope_386"
+      },
+      {
+        "source_id": "delivery_901",
+        "detail": "Delivery for ad_41 in scope_386 ($72.82 spend)"
+      },
+      {
+        "source_id": "outcome-report_1832",
+        "detail": "Qualifying outcome snapshot for ad_41"
+      },
+      {
+        "source_id": "secondary-report_970",
+        "detail": "Secondary metric snapshot for ad_41"
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Candidate ad variant in scope_386"
+      },
+      {
+        "source_id": "delivery_902",
+        "detail": "Delivery for ad_42 in scope_386 ($72.82 spend)"
+      },
+      {
+        "source_id": "outcome-report_1831",
+        "detail": "Qualifying outcome snapshot for ad_42"
+      },
+      {
+        "source_id": "secondary-report_971",
+        "detail": "Secondary metric snapshot for ad_42"
+      },
+      {
+        "source_id": "ad-limit_85",
+        "detail": "Active ad limit for ad_42 in scope_386"
+      }
+    ],
+    "rationale": "Ad variant ad_42 is the only qualified option meeting the secondary rule with a verified cost per outcome of $6.62 and a 7.41% return rate. Ad_41 is pending and has no positive qualifying outcomes, making ad_42 the correct choice for the remaining budget."
+  }
+}

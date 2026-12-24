@@ -1,0 +1,300 @@
+{
+  "case_id": "case_614",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "decision_deadline": "2026-12-13",
+  "retrieved_scope_ids": [
+    "scope_1373",
+    "scope_1374"
+  ],
+  "eligible_scope_ids": [
+    "scope_1373"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [
+      {
+        "ad_id": "ad_23",
+        "value_usd": 135,
+        "effective_on": "2026-12-10"
+      },
+      {
+        "ad_id": "ad_21",
+        "value_usd": 116,
+        "effective_on": "2026-12-10"
+      }
+    ],
+    "block_quotes": [
+      {
+        "ad_id": "ad_23",
+        "scope_id": "scope_1373",
+        "quote_usd": 135,
+        "whole_outcome_projection": true
+      },
+      {
+        "ad_id": "ad_21",
+        "scope_id": "scope_1373",
+        "quote_usd": 116,
+        "whole_outcome_projection": true
+      }
+    ],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [
+      {
+        "scope_id": "scope_1373",
+        "limit_id": "ad-limit_683",
+        "requirement_summary": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      {
+        "scope_id": "scope_1373",
+        "limit_id": "ad-limit_680",
+        "requirement_summary": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      }
+    ],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_21",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "What if you could send a free gift, in secret, to someone special?",
+        "Look out for a poster near you…"
+      ],
+      "cta": "Learn More",
+      "visual_summary": "A person in a Cadbury uniform inside a purple 'Cadbury Secret Santa Postal Service' kiosk with Christmas decorations. They pull up a roller blind to reveal themselves holding a purple sign that says 'Send a free gift secretly'.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple kiosk storefront with 'Cadbury Secret Santa Postal Service' sign and a rolled-down purple blind."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "A postal worker wearing a Cadbury uniform begins rolling up the purple blind."
+        },
+        {
+          "timestamp": "00:00.8",
+          "description": "The worker finishes rolling up the blind, revealing the postal service interior with Christmas tree and shelves."
+        },
+        {
+          "timestamp": "00:01.3",
+          "description": "The worker holds up a purple sign reading 'Send a free gift secretly'."
+        },
+        {
+          "timestamp": "00:02.4",
+          "description": "Worker stands smiling, holding the purple sign in front of the kiosk window."
+        }
+      ],
+      "detected_attributes": [
+        "english",
+        "cadbury",
+        "secret santa",
+        "postal service",
+        "free gift",
+        "holiday",
+        "video"
+      ]
+    },
+    {
+      "ad_id": "ad_23",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Send a free gift secretly to someone special.",
+        "Cadbury Secret Santa",
+        "Search Cadbury Secret Santa",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+      ],
+      "cta": "Learn More",
+      "visual_summary": "Cadbury Secret Santa vertical ad featuring a purple textured background with white dotted snowflake graphics and stitched border. Text at the top reads 'Send a free gift secretly to someone special.'. The 'Cadbury Secret Santa' logo is centered near the bottom with 'Search Cadbury Secret Santa' underneath. From around 00:01.4, an illustrated Santa Claus peeks in from the right side with a finger pressed to his lips in a shushing gesture.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Purple background with white snowflake dots, top headline text, and Cadbury Secret Santa logo."
+        },
+        {
+          "timestamp": "00:01.4",
+          "description": "An illustrated Santa Claus peeks into the frame from the right side, holding a finger to his mouth to shush."
+        },
+        {
+          "timestamp": "00:02.6",
+          "description": "Santa continues peeking from the right side against the purple branded background."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: matte",
+        "flavor: chocolate",
+        "language: en",
+        "opening_shot: purple background with text and snowflakes",
+        "ui_element: logo and text footer"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_614",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "allocation_usd": 116
+      }
+    ],
+    "unallocated_budget_usd": 19,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video_cut",
+        "proposed_change": "Create a 4.8s edit focusing on the 3.3s-4.8s segment.",
+        "reference": "video-segment_465",
+        "reason": "This segment achieved the highest CTA efficiency (1.47 per 100 starts) while maintaining the required visibility of the Postal Service sign and the presenter's purple gift message board.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_614",
+        "detail": "cost_per_outcome budget $135, cutoff 2026-12-11, secondary rejected_eligible_area_claim_rate <= 8%"
+      },
+      {
+        "source_id": "scope_1373",
+        "detail": "Eligible scope (Greater London, instagram_reels); cap 135"
+      },
+      {
+        "source_id": "scope_1374",
+        "detail": "Ineligible scope (West Midlands, instagram_reels); excluded from booking"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad variant ad_21 meets the secondary metric requirement with a 5% rejection rate, well below the 8% limit."
+      },
+      {
+        "source_id": "delivery_2363",
+        "detail": "Delivery for ad_21 in scope_1373 ($770.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4962",
+        "detail": "Qualifying outcome snapshot for ad_21"
+      },
+      {
+        "source_id": "secondary-report_2374",
+        "detail": "Secondary metric snapshot for ad_21"
+      },
+      {
+        "source_id": "ad-limit_680",
+        "detail": "Ad_21 is eligible for the Greater London placement with a confirmed spend capacity."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Candidate ad variant in scope_1373"
+      },
+      {
+        "source_id": "delivery_2364",
+        "detail": "Delivery for ad_23 in scope_1373 ($770.24 spend)"
+      },
+      {
+        "source_id": "outcome-report_4964",
+        "detail": "Qualifying outcome snapshot for ad_23"
+      },
+      {
+        "source_id": "secondary-report_2375",
+        "detail": "Secondary metric snapshot for ad_23"
+      },
+      {
+        "source_id": "ad-limit_683",
+        "detail": "Active ad limit for ad_23 in scope_1373"
+      },
+      {
+        "source_id": "delivery_2365",
+        "detail": "Ineligible scope delivery (ad_18 in scope_1374, count=192)"
+      },
+      {
+        "source_id": "video-segment_463",
+        "detail": "Segment 0-1500ms: 18648->16305 playbacks, 91 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_464",
+        "detail": "Segment 1500-3300ms: 16305->14948 playbacks, 69 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_465",
+        "detail": "Segment 3.3s-4.8s of ad_21 shows the highest engagement with 220 CTA clicks and 1.47 CTA per 100 starts."
+      },
+      {
+        "source_id": "video-segment_500",
+        "detail": "Segment 4800-6059ms: 13698->12508 playbacks, 121 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_466",
+        "detail": "Segment 0-1200ms: 12248->10404 playbacks, 128 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_467",
+        "detail": "Segment 1200-4000ms: 10404->8477 playbacks, 152 CTA clicks"
+      },
+      {
+        "source_id": "video-segment_501",
+        "detail": "Segment 4000-10005ms: 8477->5341 playbacks, 288 CTA clicks"
+      }
+    ],
+    "rationale": "Ad_21 is the recommended cut for the Greater London placement as it successfully meets the secondary metric threshold of 5% (limit 8%) and provides the required visual elements of the Postal Service sign and message board. To optimize for a shorter version, I recommend focusing on the 3.3s-4.8s segment, which demonstrated the highest engagement efficiency in the current delivery."
+  }
+}

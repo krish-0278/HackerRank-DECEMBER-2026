@@ -1,0 +1,145 @@
+{
+  "case_id": "case_548",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "decision_deadline": "2026-02-09",
+  "retrieved_scope_ids": [
+    "scope_609",
+    "scope_610"
+  ],
+  "eligible_scope_ids": [
+    "scope_609"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": false,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_548",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 1000
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_548",
+        "detail": "cost_per_outcome budget $145, cutoff 2026-02-06, secondary post_publish_verification_failure_rate <= 10%"
+      },
+      {
+        "source_id": "scope_609",
+        "detail": "Eligible scope (Northeast, instagram_feed); cap uncapped"
+      },
+      {
+        "source_id": "scope_610",
+        "detail": "Ineligible scope (Singapore, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Candidate ad variant in scope_609"
+      },
+      {
+        "source_id": "delivery_1242",
+        "detail": "Delivery for ad_113 in scope_609 ($638.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_2604",
+        "detail": "Ad_113 achieved a cost_per_outcome of 3.55 USD, outperforming ad_114."
+      },
+      {
+        "source_id": "secondary-report_1311",
+        "detail": "Ad_113 maintained a post_publish_verification_failure_rate of 7.29%, meeting the 10% limit."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Candidate ad variant in scope_609"
+      },
+      {
+        "source_id": "delivery_1243",
+        "detail": "Delivery for ad_114 in scope_609 ($638.8 spend)"
+      },
+      {
+        "source_id": "outcome-report_2606",
+        "detail": "Qualifying outcome snapshot for ad_114"
+      },
+      {
+        "source_id": "secondary-report_1312",
+        "detail": "Secondary metric snapshot for ad_114"
+      },
+      {
+        "source_id": "delivery_1244",
+        "detail": "Ineligible scope delivery (ad_113 in scope_610, count=230)"
+      }
+    ],
+    "rationale": "The next $145 should be allocated to ad_113 in scope_609. This variant is more cost-effective at 3.55 USD per outcome compared to 5.32 USD for ad_114, while successfully meeting the secondary verification failure rate requirement."
+  }
+}

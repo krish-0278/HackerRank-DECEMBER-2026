@@ -1,0 +1,221 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "decision_deadline": "2026-10-21",
+  "retrieved_scope_ids": [
+    "scope_211",
+    "scope_212"
+  ],
+  "eligible_scope_ids": [
+    "scope_211"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "greedy",
+    "require_positive_net_value": false,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_174",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check the PUMA app for products you can order during the drop.",
+        "Looking for early-access drops?",
+        "Check what’s available in the PUMA app before placing your first order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "An indoor scene with a retro aesthetic showing two models posing in a room with beige walls. A male model in a dark cap, patterned tracksuit, and red sneakers is seated on a red speaker. A female model in a dark top, red plaid skirt, and headband stands behind him. Props include a boombox on a wooden table, posters on the wall, a small fan on a rolling cart, and the white PUMA logo in the upper left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "app promotion",
+        "early-access",
+        "lifestyle",
+        "apparel",
+        "retro aesthetic",
+        "still image"
+      ]
+    },
+    {
+      "ad_id": "ad_97",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Looking for early-access drops?",
+        "Check what’s available in the PUMA app",
+        "before placing your first order."
+      ],
+      "cta": "Install Now",
+      "visual_summary": "A still image featuring two models posing in a retro-styled room with beige walls. A male model sits on a speaker box wearing a dark patterned tracksuit with orange stripes and red and white sneakers, alongside a cap and an orange t-shirt. A female model stands behind him wearing a long red plaid skirt, a dark patterned top, and a headband. The room contains a wooden table, a boombox, framed posters on the wall, a small fan on a rolling cart, and the white PUMA logo in the top left corner.",
+      "timeline_scenes": [],
+      "detected_attributes": [
+        "still image",
+        "PUMA logo",
+        "app download",
+        "fashion",
+        "retro aesthetic",
+        "apparel",
+        "footwear",
+        "en"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_528",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665
+        }
+      },
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 791
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "element": "ad_copy",
+        "proposed_change": "Retain the current winning copy structure which includes the specific drop-related opening line.",
+        "reference": "ab-test_528",
+        "reason": "The treatment (ad_174) significantly outperformed the control (ad_97) with a CPO of $3.31 compared to $5.80, while maintaining a healthy uninstall rate of 8.85%.",
+        "source_id": "ad_174"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line: 'Looking for early-access drops?'",
+          "Opening line: 'Check the PUMA app for products you can order during the drop.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Media asset",
+          "CTA label"
+        ],
+        "finding": "Arm 02 (ad_174) achieved a lower CPO of $3.31 versus $5.80 for Arm 01 (ad_97), both meeting the secondary uninstall rate threshold of <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_528",
+        "detail": "cost_per_outcome budget $130, cutoff 2026-10-17, secondary seven_day_uninstall_rate <= 10%"
+      },
+      {
+        "source_id": "scope_211",
+        "detail": "Eligible scope (Colorado, instagram_feed); cap 130"
+      },
+      {
+        "source_id": "scope_212",
+        "detail": "Ineligible scope (Texas, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Candidate ad variant in scope_211"
+      },
+      {
+        "source_id": "delivery_651",
+        "detail": "Delivery for ad_97 in scope_211 ($486.92 spend)"
+      },
+      {
+        "source_id": "outcome-report_1358",
+        "detail": "Qualifying outcome snapshot for ad_97"
+      },
+      {
+        "source_id": "secondary-report_745",
+        "detail": "Secondary metric snapshot for ad_97"
+      },
+      {
+        "source_id": "ad_174",
+        "detail": "ad_174 achieved a $3.31 CPO and 8.85% uninstall rate, meeting all performance criteria."
+      },
+      {
+        "source_id": "delivery_652",
+        "detail": "Delivery for ad_174 in scope_211 ($486.92 spend)"
+      },
+      {
+        "source_id": "outcome-report_1360",
+        "detail": "Qualifying outcome snapshot for ad_174"
+      },
+      {
+        "source_id": "secondary-report_746",
+        "detail": "Secondary metric snapshot for ad_174"
+      },
+      {
+        "source_id": "delivery_653",
+        "detail": "Ineligible scope delivery (ad_98 in scope_212, count=182)"
+      },
+      {
+        "source_id": "ab-test_528",
+        "detail": "The A/B test confirmed ad_174 as the superior variant for Colorado."
+      }
+    ],
+    "rationale": "The A/B test for Colorado (ab-test_528) is complete and shows that ad_174 is the high-performing variant with a $3.31 CPO. Since the team has already allocated the remaining $130 budget to ad_174, they should continue using this creative for the next flight. The variant meets all secondary metric requirements for uninstall rates."
+  }
+}

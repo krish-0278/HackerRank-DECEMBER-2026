@@ -1,0 +1,277 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieved_scope_ids": [
+    "scope_169",
+    "scope_170"
+  ],
+  "eligible_scope_ids": [
+    "scope_169"
+  ],
+  "parsed_rules": {
+    "allocation_mode": "single_block",
+    "require_positive_net_value": true,
+    "unit_values": [],
+    "block_quotes": [],
+    "proposed_test_specs": [],
+    "asks_creative_recommendation": true,
+    "asks_test_proposal": false,
+    "asks_peer_benchmark": false,
+    "slot_creative_constraints": [],
+    "shared_caps": []
+  },
+  "creative_analyses": [
+    {
+      "ad_id": "ad_159",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Check when the Cozy Cottage playset can arrive before ordering.",
+        "Shopping for a Calico Critters fan?",
+        "Take a closer look at the Cozy Cottage playset and check delivery before you order."
+      ],
+      "cta": "Shop now",
+      "visual_summary": "Video featuring the Calico Critters Red Roof Cozy Cottage Starter Home playset, numerous flocked animal figurines, children playing with the toy house and figures, and the product packaging.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Wide shot of the Calico Critters Red Roof Cozy Cottage playset surrounded by a large collection of various Calico Critters animal figurines outdoors."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Slight camera shift on the same scene featuring the Cozy Cottage and animal characters."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Continued display of the playset and figurines in an outdoor pastoral setting with the 'Calico Critters' logo in the upper left."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young boy playing with the Cozy Cottage playset indoors, opening the front door."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Exterior view of the Red Roof Cozy Cottage playset on a green lawn background."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Split screen showing a close-up of the front door with a figurine on the left, and the interior living room setup with a couch, table, and figurine on the right."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A young girl smiling while holding a Calico Critters figurine indoors."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Product packaging box on the left next to an open-view layout of the Red Roof Cozy Cottage Starter Home showing interior furniture, ladder, and bathtub on the right."
+        }
+      ],
+      "detected_attributes": [
+        "product_finish: plastic toy playset with flocked figurines",
+        "flavor: none",
+        "language: en",
+        "opening_shot: wide shot",
+        "ui_element: none"
+      ]
+    },
+    {
+      "ad_id": "ad_50",
+      "copy_language": "en",
+      "key_copy_elements": [
+        "Shopping for a Calico Critters fan?",
+        "Take a closer look at the Cozy Cottage playset",
+        "check delivery before you order"
+      ],
+      "cta": "Shop now",
+      "visual_summary": "A 15-second video ad featuring Calico Critters animal figurines and the Red Roof Cozy Cottage playset. Children are shown playing with the house and figures, and the packaging box is displayed at the end.",
+      "timeline_scenes": [
+        {
+          "timestamp": "00:00.2",
+          "description": "Wide shot of the Calico Critters Red Roof Cozy Cottage with a large group of animal figurines standing in front on green grass."
+        },
+        {
+          "timestamp": "00:00.5",
+          "description": "Calico Critters logo appears on the top left over the cottage scene."
+        },
+        {
+          "timestamp": "00:01.5",
+          "description": "Continued shot of the family of critter figurines gathered in front of the house."
+        },
+        {
+          "timestamp": "00:03.0",
+          "description": "A young boy playing with the Cozy Cottage toy, opening the front door while holding a figurine."
+        },
+        {
+          "timestamp": "00:05.5",
+          "description": "Exterior view of the Calico Critters house in a sunny outdoor setting."
+        },
+        {
+          "timestamp": "00:08.0",
+          "description": "Split screen showing close-up details of the front entrance on the left and interior furniture with a figurine on the right."
+        },
+        {
+          "timestamp": "00:10.5",
+          "description": "A young girl smiling and holding up a Calico Critter figurine next to the playset."
+        },
+        {
+          "timestamp": "00:13.0",
+          "description": "Final product shot showing the Calico Critters Red Roof Cozy Cottage Starter Home packaging box on the left and the open interior layout on the right."
+        }
+      ],
+      "detected_attributes": [
+        "product: Calico Critters Red Roof Cozy Cottage Starter Home",
+        "brand: Barnes & Noble",
+        "opening_shot: Wide outdoor scene with multiple critter figurines and house",
+        "featured_elements: Animal figurines,Dollhouse playset,Children playing,Product packaging"
+      ]
+    }
+  ],
+  "test_feasibilities": [],
+  "output": {
+    "case_id": "case_458",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "net_value",
+          "value": 1819.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "net_value",
+          "value": 3457.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 678
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "opening copy line",
+        "proposed_change": "Apply ad_159 copy opening with 'Check when the Cozy Cottage playset can arrive before ordering.' in the Northeast flight.",
+        "source_id": "ad_159"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_458",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Barnes & Noble control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”.",
+          "This is the Barnes & Noble treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026-12-02."
+        ],
+        "finding": "arm_01 (ad_50, deliveries delivery_587): $728.28 spend, 98 outcomes ($7.43 CPO), secondary 7.14% (43/602, passes <= 8%) | arm_02 (ad_159, deliveries delivery_588): $728.28 spend, 161 outcomes ($4.52 CPO), secondary 7.08% (48/678, passes <= 8%)"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_458",
+        "detail": "net_value budget $125, cutoff 2026-12-19, secondary late_gift_delivery_rate <= 8%"
+      },
+      {
+        "source_id": "scope_169",
+        "detail": "Eligible scope (Northeast, instagram_feed); cap 125"
+      },
+      {
+        "source_id": "scope_170",
+        "detail": "Ineligible scope (Midwest, instagram_feed); excluded from booking"
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Candidate ad variant in scope_169"
+      },
+      {
+        "source_id": "delivery_587",
+        "detail": "Delivery for ad_50 in scope_169 ($728.28 spend)"
+      },
+      {
+        "source_id": "outcome-report_1230",
+        "detail": "Qualifying outcome snapshot for ad_50"
+      },
+      {
+        "source_id": "secondary-report_678",
+        "detail": "Secondary metric snapshot for ad_50"
+      },
+      {
+        "source_id": "ad_159",
+        "detail": "Ad copy opens with 'Check when the Cozy Cottage playset can arrive before ordering.'"
+      },
+      {
+        "source_id": "delivery_588",
+        "detail": "Delivery for ad_159 in scope_169 ($728.28 spend)"
+      },
+      {
+        "source_id": "outcome-report_1232",
+        "detail": "Qualifying outcome snapshot for ad_159"
+      },
+      {
+        "source_id": "secondary-report_679",
+        "detail": "Secondary metric snapshot for ad_159"
+      },
+      {
+        "source_id": "delivery_589",
+        "detail": "Ineligible scope delivery (ad_51 in scope_170, count=196)"
+      },
+      {
+        "source_id": "ab-test_458",
+        "detail": "Arm_02 (ad_159) delivered $3,457.72 in net value compared to arm_01 (ad_50) at $1,819.72, with a late delivery rate of 7.08% passing the <=8% threshold."
+      }
+    ],
+    "rationale": "The team can apply the proposed creative edit ad_159 in Northeast prior to the next flight. In test ab-test_458, ad_159 achieved a net value of $3,457.72 compared to $1,819.72 for ad_50, while passing the secondary constraint with a 7.08% late delivery rate (limit <= 8%). The full $125 budget is allocated to ad_159 in scope_169."
+  }
+}
